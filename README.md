@@ -2,6 +2,10 @@
 
 > 导航系统 + 决策规则集——面向流行病与卫生统计的可验证科研助手
 
+**在线阅读版（脱敏公开站点）**：https://episkills-kb.app.workbuddy.host/?sharecode=RALP2I2BYT
+
+**当前状态**：`v0.8` · 知识库 201 张 MethodCard（200 张经人工方法学审核通过，1 张 `published`）· EpiBench 201/201 PASS · 引用真值 321 条锚点零未命中零页码不符 · 三道门禁全绿
+
 EpiSkills 把流行病与卫生统计专家的**判断力**做成可执行的 Skill，把**判断依据**做成可更新的知识库。它不替研究者做最终决定，但在"该用什么方法、这个结果可不可信、这么写会不会被质疑"这三个最耗时的判断点上，提供可追溯、可验证的协助。
 
 ## 设计原则
@@ -18,9 +22,9 @@ EpiSkills 把流行病与卫生统计专家的**判断力**做成可执行的 Sk
 | 目录 | 职责 | 状态 |
 |---|---|---|
 | `skills/` | 动态能力层：意图路由、方法卡查询、确定性计算 | 4 个 Skill |
-| `knowledge-base/` | 静态内容层：200 决策卡、锚点层、6 场景包、版本矩阵 | 已建成 |
+| `knowledge-base/` | 静态内容层：201 决策卡、锚点层、6 场景包、版本矩阵 | 已建成 |
 | `schemas/` | MethodCard + Scenario 标准定义 | 已冻结 v0.1 |
-| `benchmarks/` | EpiBench 200 个金标准任务 | 已建成 |
+| `benchmarks/` | EpiBench 201 个金标准任务 | 已建成 |
 | `scripts/` | 8 个 R 脚本 + 14 个治理工具（校验/逻辑审核/评测/门禁/预警/锚点核验/胶囊/更新） | 已建成 |
 | `docs/` | 设计文档、3 份端到端回放、方法学论文初稿 | 已建成 |
 | `examples/` | 示例数据与脚本真实输出 | 已建成 |
@@ -62,13 +66,11 @@ python scripts/repropack.py verify --manifest examples/repro_manifest.json
 python scripts/repropack.py run --manifest examples/repro_manifest.json --dir .
 ```
 
-当前状态：**KB 0 错误 0 警告 | 逻辑审核 0 ERROR | EpiBench 200/200 PASS | SkillGuard 0 CRITICAL | 计算契约 7/7 PASS | Radar HIGH=4（3 个 CRAN 归档包待用户终端补装） | ReproPack 三命令实测通过**。
+当前状态（2026-12-08 门禁实测）：**KB 0 错误 0 警告 | 逻辑审核 0 ERROR | EpiBench 201/201 PASS | SkillGuard 0 CRITICAL | 计算契约 7/7 PASS | ReproPack 三命令实测通过**。
 
-> **发布策略**：决策卡已扩至 200 张，全部 `draft`。达到数量门槛不等于可发布——
-> 本轮完成逻辑审核与 320 条锚点真值检索（逐条续跑后真值命中 38 条），
-> 发现 **7 条页码不符、33 条医学期刊引用疑似编造**，
-> 详见 `docs/引用核对待修清单_20261207.md` 与 `docs/方法学审核与内容检索核对_20261207.md`。
-> 在这些引用逐条修正 + 200 卡人工方法学审核完成前，不得 published。
+> **引用真值现状**：321 条锚点已完成三轮双源检索核验（PubMed + Crossref）+ 两轮人工逐条确认——
+> 88 条机器实检（42 PMID + 44 DOI）、232 条人工逐条核对、1 条图书豁免，**0 未命中、0 页码不符**。
+> 早期发现的 7 条页码不符与 33 条医学期刊引用错挂已全部修正落卡，过程留痕见 `docs/引用待决策清单_20261207.md` 与 `CHANGELOG.md`。
 > SkillGuard 已固化：带 `published` 卡且存在页码不符或真值核验率 <80% 时 CRITICAL 阻断。
 
 ### 计算脚本（数字唯一来源）
@@ -111,6 +113,14 @@ Skill（动）→ 按需加载 → 知识库（静）→ 变更触发 → Schema
 
 `docs/论文初稿_EpiSkills.md` — 初稿 v0.1，所有量化指标来自 `reports/` 真实运行输出。未发表、未经同行评议。
 
+## 公开版站点
+
+`scripts/build_public_site.py` 一键从知识库重建脱敏阅读版到 `publish/site/`（四页面：总览 / 决策卡 / 场景包 / 方法与治理）：
+
+```bash
+python scripts/build_public_site.py   # 含敏感信息残留自检，命中即构建失败
+```
+
 ## 许可与状态
 
-个人研发项目，v0.6 系统成型中。所有决策卡仍为 `draft`，按既定策略扩展至约 200 张成系统后再发布。详细进度见 `kanban.html`。
+个人研发项目，`v0.8` 已发布上线（阅读版站点 + GitHub 仓库双渠道）。知识库进入常青运营态：新文献经 `knowledge-base/pending/` 登记 → 双源核验 → kb_update 流水线入卡 → 门禁回归 → 重建公开版 → 同步线上。详细进度见 `kanban.html` 与 `CHANGELOG.md`。
