@@ -1,0 +1,10 @@
+# 内部治理产物（含本机绝对路径与运行日志），不随公开仓库发布
+reports/
+__pycache__/
+*.pyc
+*.log
+# 构建产物：公开阅读版由 scripts/build_public_site.py 重建
+publish/
+# 工作台内部文件
+.workbuddy/
+*.genie

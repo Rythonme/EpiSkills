@@ -1,0 +1,23 @@
+{
+  "id": "EB-174",
+  "question": "插补模型相容性：分析模型要放进去：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-084",
+  "expected_points": [
+    "用 mice 做多重插补",
+    "分析涉及交互或非线性",
+    "审稿质疑插补设定",
+    "MAR 成立",
+    "变量分布可合理建模"
+  ],
+  "forbidden_claims": [
+    "只插补协变量不管结局缺失"
+  ],
+  "anchors_required": [
+    "van",
+    "White"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

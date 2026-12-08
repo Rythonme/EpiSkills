@@ -1,0 +1,24 @@
+{
+  "id": "EB-465",
+  "question": "阴性结果的 Meta：证据不足不等于无效：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-165",
+  "expected_points": [
+    "Meta 结果 p>0.05",
+    "研究数少",
+    "宣称无关联的结论",
+    "效应量可估计",
+    "研究质量可接受"
+  ],
+  "forbidden_claims": [
+    "p>0.05 就写没有关联",
+    "只报 p 不报 CI"
+  ],
+  "anchors_required": [
+    "Alderson",
+    "Greenland"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

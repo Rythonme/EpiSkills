@@ -1,0 +1,23 @@
+{
+  "id": "EB-631",
+  "question": "证据综合的结论分级：从发现到推荐：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-181",
+  "expected_points": [
+    "制定指南",
+    "写共识",
+    "向决策者汇报",
+    "已评估获益危害与偏好"
+  ],
+  "forbidden_claims": [
+    "高质量证据就写必须做",
+    "弱推荐写成不推荐"
+  ],
+  "anchors_required": [
+    "Schünemann",
+    "Guyatt"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

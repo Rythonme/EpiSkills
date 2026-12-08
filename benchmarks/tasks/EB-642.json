@@ -1,0 +1,21 @@
+{
+  "id": "EB-642",
+  "question": "补充材料：不是垃圾抽屉：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-192",
+  "expected_points": [
+    "投稿准备",
+    "审稿要求附录",
+    "可复现性材料",
+    "材料组织有逻辑"
+  ],
+  "forbidden_claims": [
+    "把有用方法藏在附录不提"
+  ],
+  "anchors_required": [
+    "ICMJE",
+    "PRISMA"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

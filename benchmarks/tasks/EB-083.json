@@ -1,0 +1,24 @@
+{
+  "id": "EB-083",
+  "question": "负对照结局：识别偏倚而非证明因果：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-053",
+  "expected_points": [
+    "担心未测混杂或检测偏倚",
+    "有理论上不受暴露影响的结局",
+    "观察性研究结论需佐证",
+    "负对照确实不受暴露因果影响",
+    "偏倚机制在两类结局类似"
+  ],
+  "forbidden_claims": [
+    "负对照无关联就说因果成立",
+    "随便选一个结局当负对照"
+  ],
+  "anchors_required": [
+    "Arnold",
+    "Lipsitch"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

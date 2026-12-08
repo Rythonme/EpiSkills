@@ -1,0 +1,22 @@
+{
+  "id": "EB-470",
+  "question": "贝叶斯网络 Meta 的异质性先验：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-170",
+  "expected_points": [
+    "网络稀疏或研究数少",
+    "使用贝叶斯 NMA",
+    "审稿质疑先验",
+    "可设定有临床意义的先验范围"
+  ],
+  "forbidden_claims": [
+    "用默认先验不讨论",
+    "选让排名好看的先验"
+  ],
+  "anchors_required": [
+    "Dias",
+    "Gelman"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

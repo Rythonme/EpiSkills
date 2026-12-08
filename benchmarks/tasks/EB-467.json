@@ -1,0 +1,22 @@
+{
+  "id": "EB-467",
+  "question": "检索策略可复现：写全检索式：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-167",
+  "expected_points": [
+    "发表系统评价",
+    "他人想复现检索",
+    "审稿质疑检索不全",
+    "检索式可导出记录"
+  ],
+  "forbidden_claims": [
+    "只写使用了 PubMed 等",
+    "只查一个数据库"
+  ],
+  "anchors_required": [
+    "Cochrane",
+    "PRISMA-S"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

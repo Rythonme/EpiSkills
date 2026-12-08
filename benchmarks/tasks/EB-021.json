@@ -1,0 +1,16 @@
+{
+  "id": "EB-021",
+  "question": "全国调查数据算患病率，直接把样本当简单随机抽样算均值和标准误行吗？",
+  "expected_card": "MC-005-complex-survey-weights",
+  "expected_points": [
+    "复杂抽样须用抽样权重 svydesign 定义设计",
+    "方差估计要考虑分层、整群与有限总体校正",
+    "忽略权重与设计的标准误会偏差"
+  ],
+  "forbidden_claims": [
+    "直接当简单随机抽样计算",
+    "忽略抽样权重不影响结果"
+  ],
+  "anchors_required": ["survey", "svydesign", "deff"],
+  "difficulty": "intermediate"
+}

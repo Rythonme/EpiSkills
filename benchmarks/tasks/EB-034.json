@@ -1,0 +1,23 @@
+{
+  "id": "EB-034",
+  "question": "克隆-删失-加权：目标试验核心机制：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-034",
+  "expected_points": [
+    "治疗策略随时间变化",
+    "存在违反方案与交叉",
+    "观察数据模拟 RCT",
+    "删失机制在测量混杂条件下可忽略",
+    "权重模型正确设定"
+  ],
+  "forbidden_claims": [
+    "只做基线调整不做时间更新",
+    "权重不截断直接用"
+  ],
+  "anchors_required": [
+    "Hernan",
+    "TrialEmulation"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

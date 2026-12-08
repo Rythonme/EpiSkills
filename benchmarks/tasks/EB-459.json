@@ -1,0 +1,22 @@
+{
+  "id": "EB-459",
+  "question": "系统评价更新：何时该重新检索：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-159",
+  "expected_points": [
+    "新研究不断发表",
+    "指南定期修订",
+    "快速推荐场景",
+    "更新可基于原方案与检索式"
+  ],
+  "forbidden_claims": [
+    "引用五年前的系统评价当最新证据",
+    "更新却不改方案"
+  ],
+  "anchors_required": [
+    "Cochrane",
+    "Thomas"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

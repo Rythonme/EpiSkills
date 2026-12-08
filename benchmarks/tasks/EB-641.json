@@ -1,0 +1,22 @@
+{
+  "id": "EB-641",
+  "question": "图表规范：让读者一眼看懂：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-191",
+  "expected_points": [
+    "制作论文图表",
+    "审稿要求",
+    "结果汇报",
+    "图形准确反映分析数据"
+  ],
+  "forbidden_claims": [
+    "截断纵轴夸大差异",
+    "3D 效果"
+  ],
+  "anchors_required": [
+    "STROBE",
+    "National"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

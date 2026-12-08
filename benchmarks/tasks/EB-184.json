@@ -1,0 +1,22 @@
+{
+  "id": "EB-184",
+  "question": "数据字典：可复现性的第一块砖：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-094",
+  "expected_points": [
+    "多人协作",
+    "准备共享数据或代码",
+    "投稿需补充材料",
+    "字典随数据版本同步更新"
+  ],
+  "forbidden_claims": [
+    "用字段名当字典",
+    "数据改了字典不改"
+  ],
+  "anchors_required": [
+    "RECORD",
+    "repropack"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

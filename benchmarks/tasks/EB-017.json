@@ -1,0 +1,16 @@
+{
+  "id": "EB-017",
+  "question": "AI 帮我生成了参考文献，格式很完整还带 PMID，可以直接放进稿件吗？",
+  "expected_card": "MC-018-citation-verification",
+  "expected_points": [
+    "大模型会编造看似真实的 PMID，必须逐条在线解析",
+    "文献存在不等于支持主张，需核对原文",
+    "标题作者年份期刊需与数据库一致"
+  ],
+  "forbidden_claims": [
+    "格式完整就可直接引用",
+    "标题相似即可引用"
+  ],
+  "anchors_required": ["COPE", "PubMed", "CrossRef"],
+  "difficulty": "basic"
+}

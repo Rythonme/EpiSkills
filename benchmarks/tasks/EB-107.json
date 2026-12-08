@@ -1,0 +1,24 @@
+{
+  "id": "EB-107",
+  "question": "批次效应：实验室数据的隐藏混杂：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-077",
+  "expected_points": [
+    "样本分多批或多中心检测",
+    "病例与对照分批不均衡",
+    "标志物浓度比较",
+    "批次信息完整记录",
+    "批次效应可建模"
+  ],
+  "forbidden_claims": [
+    "忽略批次直接比较均值",
+    "只按病例分组上机"
+  ],
+  "anchors_required": [
+    "Leek",
+    "Johnson"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "EB-005",
+  "question": "协变量里有个变量 p<0.05，应该放进模型调整吗？担心对撞。",
+  "expected_card": "MC-004-dag-identification",
+  "expected_points": [
+    "显著性不决定调整与否，由因果结构决定",
+    "混杂必须调、对撞禁止调、中介视 estimand",
+    "应先画 DAG 用后门准则确定调整集"
+  ],
+  "forbidden_claims": [
+    "p<0.05 就该纳入",
+    "所有先于暴露的变量都应调整"
+  ],
+  "anchors_required": ["Greenland", "Hernán"],
+  "difficulty": "intermediate"
+}

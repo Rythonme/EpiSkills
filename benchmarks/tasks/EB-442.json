@@ -1,0 +1,23 @@
+{
+  "id": "EB-442",
+  "question": "析因试验：交互作用才是重点：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-142",
+  "expected_points": [
+    "同时评估两个或以上干预",
+    "关心联合效应",
+    "资源允许",
+    "无不可接受的交互或可估计",
+    "依从性可维持"
+  ],
+  "forbidden_claims": [
+    "只报两个主效应",
+    "交互不显著就当不存在"
+  ],
+  "anchors_required": [
+    "ICH",
+    "Montgomery"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

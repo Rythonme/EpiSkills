@@ -1,0 +1,22 @@
+{
+  "id": "EB-640",
+  "question": "参与者流程图：数字必须闭合：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-190",
+  "expected_points": [
+    "写 RCT 或队列论文",
+    "审稿要求",
+    "核对分析样本",
+    "筛选与随访有完整记录"
+  ],
+  "forbidden_claims": [
+    "流程图与分析 n 不一致",
+    "只画随机后"
+  ],
+  "anchors_required": [
+    "CONSORT",
+    "STROBE"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

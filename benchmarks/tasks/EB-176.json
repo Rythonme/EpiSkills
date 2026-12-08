@@ -1,0 +1,24 @@
+{
+  "id": "EB-176",
+  "question": "缺失指示变量：什么时候会坏事：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-086",
+  "expected_points": [
+    "缺失本身有信息（如未检测因病情轻）",
+    "作为敏感性",
+    "探索缺失模式",
+    "缺失状态有可解释含义",
+    "观测值需合理填补"
+  ],
+  "forbidden_claims": [
+    "把缺失指示系数当干预缺失的效应",
+    "用 0 填缺失再加指示"
+  ],
+  "anchors_required": [
+    "White",
+    "Little"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

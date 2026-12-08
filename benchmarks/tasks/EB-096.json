@@ -1,0 +1,22 @@
+{
+  "id": "EB-096",
+  "question": "因果结论分级：从关联到因果的语言：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-066",
+  "expected_points": [
+    "写讨论与摘要时",
+    "审稿要求避免因果措辞",
+    "向公众解释研究结果",
+    "研究设计与分析限制已如实评估"
+  ],
+  "forbidden_claims": [
+    "观察性研究写导致/ protective effect",
+    "用因果图作为因果已证的证据"
+  ],
+  "anchors_required": [
+    "Hernan",
+    "STROBE"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

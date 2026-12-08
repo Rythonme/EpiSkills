@@ -1,0 +1,24 @@
+{
+  "id": "EB-029",
+  "question": "自身对照病例系列 SCCS：时不变混杂的天然控制：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-029",
+  "expected_points": [
+    "研究短暂暴露触发的急性事件",
+    "个体有完整时间序列",
+    "时不变混杂强且难测",
+    "观察窗口预先设定且不以结局为条件",
+    "事件不影响后续暴露机会"
+  ],
+  "forbidden_claims": [
+    "把 SCCS 当普通队列分析",
+    "忽略事件后观察期"
+  ],
+  "anchors_required": [
+    "Whitaker",
+    "survival"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "EB-632",
+  "question": "STROBE：观察性研究报告清单：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-182",
+  "expected_points": [
+    "写队列/病例对照/横断面论文",
+    "投稿前自查",
+    "审稿要求",
+    "研究为观察性设计"
+  ],
+  "forbidden_claims": [
+    "把 STROBE 当质量评分工具",
+    "只填清单不改内容"
+  ],
+  "anchors_required": [
+    "von",
+    "STROBE"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

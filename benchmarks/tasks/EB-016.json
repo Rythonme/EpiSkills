@@ -1,0 +1,16 @@
+{
+  "id": "EB-016",
+  "question": "Meta 分析 I²=70%，男性亚组显著女性不显著，能说性别是效应修饰因素吗？",
+  "expected_card": "MC-017-heterogeneity-subgroup",
+  "expected_points": [
+    "先诊断异质性来源，I² 高需探究",
+    "判断亚组差异要看交互作用检验而非各组显著性",
+    "事后亚组只能是假设生成，需预设并防多重比较"
+  ],
+  "forbidden_claims": [
+    "一组显著一组不显著即有差异",
+    "探索多个亚组挑最显著报告"
+  ],
+  "anchors_required": ["Higgins", "metafor", "I²"],
+  "difficulty": "intermediate"
+}

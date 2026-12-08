@@ -1,0 +1,23 @@
+{
+  "id": "EB-310",
+  "question": "机器学习可解释性：关联不等于因果：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-130",
+  "expected_points": [
+    "用 ML 做预测并解释",
+    "向临床解释模型输出",
+    "审稿质疑特征重要性",
+    "模型预测可靠",
+    "解释方法适用于模型类型"
+  ],
+  "forbidden_claims": [
+    "把 SHAP 重要变量说成危险因素",
+    "忽略相关性结构"
+  ],
+  "anchors_required": [
+    "Lundberg",
+    "fastshap"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

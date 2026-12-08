@@ -1,0 +1,68 @@
+# 计算脚本注册表
+# 用途：epi-compute 技能据此选择脚本；skillguard 据此校验脚本契约
+# 契约铁律：所有统计数字只能由这些脚本产出，模型不得自行生成 p 值/HR/OR/CI
+version: "0.1.0"
+updated: "2026-12-07"
+
+defaults:
+  rscript: "D:/R/bin/x64/Rscript.exe"
+  output: "JSON (verdict/risk_flags/summary/details/recommendation)"
+
+scripts:
+  - id: tte_audit
+    file: scripts/tte_audit.R
+    name: 不朽时间偏倚审计
+    card: MC-003-immortal-time-bias
+    scenarios: [observational-causal, survival-cohort]
+    trigger: "按治疗/暴露分组随访，治疗开始时间晚于 time zero"
+    input_required: [id, time_zero, treatment_time, outcome_time, event]
+    input_types: {time_zero: numeric, treatment_time: "numeric or NA", outcome_time: numeric, event: "0/1"}
+    output_fields: [verdict, risk_flags, summary.n_total, summary.n_late_treatment_start, summary.crude_risk_ratio]
+    dependencies: [jsonlite]
+    demo: "Rscript scripts/tte_audit.R --demo"
+    notes: "未治疗者 treatment_time 设 NA；输出 FAIL 表示不得直接报告分组效应"
+
+  - id: ph_diagnose
+    file: scripts/ph_diagnose.R
+    name: Cox PH 假设诊断
+    card: MC-008-ph-assumption-violation
+    scenarios: [survival-cohort]
+    trigger: "拟合 Cox 模型后，需检验比例风险假设是否成立"
+    input_required: [id, time, event]
+    input_optional: "其余数值列自动识别为协变量"
+    output_fields: [verdict, risk_flags, summary.global_p, details.per_variable_p, details.violated_variables]
+    dependencies: [jsonlite, survival]
+    demo: "Rscript scripts/ph_diagnose.R --demo"
+    notes: "全局 p<0.05 -> FAIL（禁报单一 HR）；个别变量 p<0.05 -> WARN。demo 用 survival::lung 真实数据"
+
+  - id: survey_describe
+    file: scripts/survey_describe.R
+    name: 复杂抽样加权描述
+    card: MC-005-complex-survey-weights
+    scenarios: [survey-description, spatial-mapping]
+    trigger: "抽样调查数据需要加权均值/比例，检查权重质量"
+    input_required: "至少一列数值型分析变量"
+    input_optional: {weight: "抽样权重（默认列名 weight）", strata: "分层", psu: "初级抽样单元"}
+    output_fields: [verdict, risk_flags, summary.n_effective_kish, summary.design_effect, details.*.weighted_estimate]
+    dependencies: [jsonlite]
+    demo: "Rscript scripts/survey_describe.R --demo"
+    notes: "基础 R 实现（不依赖 survey 包）；只给点估计与 Kish 设计效应，不给标准误/CI；权重列可用 --weight-col 指定"
+
+  - id: missing_profile
+    file: scripts/missing_profile.R
+    name: 缺失数据画像
+    card: MC-006-missing-data-method
+    scenarios: [survey-description, observational-causal, survival-cohort, meta-evidence]
+    trigger: "任何数据分析前的缺失模式体检"
+    input_required: "任意 CSV（自动逐列统计）"
+    output_fields: [verdict, risk_flags, summary.pct_complete_cases, details.per_column.*.pct_missing, details.top_missing_patterns]
+    dependencies: [jsonlite]
+    demo: "Rscript scripts/missing_profile.R --demo"
+    notes: "缺失>50% -> FAIL（考虑删变量）；5-50% -> WARN（考虑多重插补）；只描述模式，不替用户决定 MCAR/MAR"
+
+# 脚本选择规则（epi-compute 路由用）
+routing:
+  "不朽时间|time zero|延迟治疗|手术组低风险": tte_audit
+  "PH 假设|比例风险|Cox 诊断|Schoenfeld": ph_diagnose
+  "加权|抽样权重|调查数据|设计效应|Kish": survey_describe
+  "缺失|missing|插补|完整案例": missing_profile

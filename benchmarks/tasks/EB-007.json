@@ -1,0 +1,16 @@
+{
+  "id": "EB-007",
+  "question": "我只有自报的每日盐摄入量，效应看起来很弱，可以说已经校正了测量误差吗？",
+  "expected_card": "MC-007-measurement-error",
+  "expected_points": [
+    "非差异化误差使效应向零衰减",
+    "无验证数据或重复测量则无法识别校正量",
+    "有金标准子集时可用回归校准或 SIMEX"
+  ],
+  "forbidden_claims": [
+    "已有自报数据就等于已校正",
+    "单次测量可作为金标准"
+  ],
+  "anchors_required": ["Carroll", "Armstrong", "SIMEX"],
+  "difficulty": "intermediate"
+}

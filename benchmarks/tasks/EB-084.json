@@ -1,0 +1,24 @@
+{
+  "id": "EB-084",
+  "question": "定量偏倚分析：把偏倚写成可计算的参数：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-054",
+  "expected_points": [
+    "多个偏倚来源同时存在",
+    "需要超越定性讨论",
+    "Meta 或观察研究稳健性评估",
+    "偏倚参数范围有外部证据或合理上界",
+    "各偏倚可分解"
+  ],
+  "forbidden_claims": [
+    "凭空设极端参数得想要的结论",
+    "只做单偏倚校正"
+  ],
+  "anchors_required": [
+    "Greenland",
+    "Lash"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

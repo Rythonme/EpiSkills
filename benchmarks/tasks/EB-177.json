@@ -1,0 +1,23 @@
+{
+  "id": "EB-177",
+  "question": "逆概率缺失加权：IPCW 的适用条件：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-087",
+  "expected_points": [
+    "缺失与可测协变量相关",
+    "结局缺失而协变量完整",
+    "与插补结果互证",
+    "MAR 给定协变量",
+    "权重模型正确"
+  ],
+  "forbidden_claims": [
+    "权重不截断直接分析",
+    "把 IPCW 当万能"
+  ],
+  "anchors_required": [
+    "Little",
+    "Hernan"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

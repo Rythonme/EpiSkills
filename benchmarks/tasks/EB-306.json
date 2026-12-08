@@ -1,0 +1,24 @@
+{
+  "id": "EB-306",
+  "question": "BYM2 疾病制图：平滑与过度平滑：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-126",
+  "expected_points": [
+    "区域率不稳定需要平滑",
+    "存在空间聚集",
+    "小区域疾病负担估计",
+    "邻接结构合理",
+    "先验设定可讨论"
+  ],
+  "forbidden_claims": [
+    "把平滑后排名当精确排名",
+    "不报告先验"
+  ],
+  "anchors_required": [
+    "Rue",
+    "inlabru"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

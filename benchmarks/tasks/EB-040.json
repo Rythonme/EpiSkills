@@ -1,0 +1,24 @@
+{
+  "id": "EB-040",
+  "question": "倾向性评分匹配：匹配后还要做什么：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-040",
+  "expected_points": [
+    "治疗组与对照组协变量差异大",
+    "结局较常见",
+    "有足够候选对照",
+    "可测混杂足够",
+    "匹配算法预设而非试出来的"
+  ],
+  "forbidden_claims": [
+    "匹配后报告匹配前 p 值",
+    "匹配后当独立样本"
+  ],
+  "anchors_required": [
+    "Rosenbaum",
+    "Austin"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

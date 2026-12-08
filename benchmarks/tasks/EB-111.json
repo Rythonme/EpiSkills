@@ -1,0 +1,24 @@
+{
+ "id": "EB-111",
+ "question": "缺失机制判断：MCAR/MAR/MNAR 的实务区分：什么情况下该用、怎么判断有没有用错？",
+ "expected_card": "MC-081",
+ "expected_points": [
+  "数据有缺失且要选处理方法",
+  "审稿要求说明缺失机制",
+  "比较缺失者特征",
+  "有辅助变量可帮助判断机制",
+  "缺失模式可观察"
+ ],
+ "forbidden_claims": [
+  "看缺失比例小就用完整案例",
+  "声称 MNAR 却不做敏感性"
+ ],
+ "anchors_required": [
+  "Little",
+  "Sterne"
+ ],
+ "difficulty": "basic",
+ "card_status_at_creation": "draft",
+ "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+ "audit_note": "锚点关键词随引用修正重算：White d3958→Sterne b2393（round3确证修正）"
+}

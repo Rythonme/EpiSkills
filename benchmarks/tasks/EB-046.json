@@ -1,0 +1,23 @@
+{
+  "id": "EB-046",
+  "question": "弱工具变量：F 统计量只是起点：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-046",
+  "expected_points": [
+    "第一阶段 F 接近阈值",
+    "工具解释暴露变异小",
+    "MR 中使用少数 SNP",
+    "弱工具下近似正态推断可用（常不成立）"
+  ],
+  "forbidden_claims": [
+    "F>10 就宣称工具强",
+    "用 Wald CI 报告弱工具"
+  ],
+  "anchors_required": [
+    "Stock",
+    "Imbens"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

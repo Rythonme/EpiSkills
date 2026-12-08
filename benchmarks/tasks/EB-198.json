@@ -1,0 +1,23 @@
+{
+  "id": "EB-198",
+  "question": "混合效应模型：随机截距还是随机斜率：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-108",
+  "expected_points": [
+    "重复测量或分层数据",
+    "个体间基线差异大",
+    "效应可能异质",
+    "随机效应分布近似正态",
+    "残差结构合理"
+  ],
+  "forbidden_claims": [
+    "一律加随机斜率",
+    "把个体内相关忽略"
+  ],
+  "anchors_required": [
+    "Pinheiro",
+    "lme4"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

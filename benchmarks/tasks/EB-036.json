@@ -1,0 +1,24 @@
+{
+  "id": "EB-036",
+  "question": "时间固定混杂：基线调整够不够：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-036",
+  "expected_points": [
+    "混杂在基线已测且不随时间变",
+    "治疗决策基于基线特征",
+    "结局风险受该特征影响",
+    "基线测量准确",
+    "无治疗-混杂反馈"
+  ],
+  "forbidden_claims": [
+    "把所有基线变量都塞进模型",
+    "只看 p 值判断平衡"
+  ],
+  "anchors_required": [
+    "Hernan",
+    "Greenland"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

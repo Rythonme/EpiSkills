@@ -1,0 +1,24 @@
+{
+  "id": "EB-041",
+  "question": "PS 重叠与 positivity：无重叠就无答案：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-041",
+  "expected_points": [
+    "PS 分布明显分离",
+    "某些亚组只有单一治疗",
+    "准备做加权或匹配",
+    "重叠区定义可事先说明",
+    "目标人群可限定为重叠人群"
+  ],
+  "forbidden_claims": [
+    "在不重叠区强行外推",
+    "用极端权重硬撑"
+  ],
+  "anchors_required": [
+    "Hernan",
+    "Austin"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

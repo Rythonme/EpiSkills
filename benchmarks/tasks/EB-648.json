@@ -1,0 +1,22 @@
+{
+  "id": "EB-648",
+  "question": "作者贡献与利益冲突：可信度的一部分：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-198",
+  "expected_points": [
+    "投稿准备",
+    "多方协作",
+    "资助或企业参与",
+    "所有作者知情同意"
+  ],
+  "forbidden_claims": [
+    "挂名不写贡献",
+    "企业资助不声明"
+  ],
+  "anchors_required": [
+    "ICMJE",
+    "CRediT"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

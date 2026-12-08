@@ -1,0 +1,24 @@
+{
+  "id": "EB-024",
+  "question": "病例对照研究：什么时候该用：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-024",
+  "expected_points": [
+    "结局罕见或潜伏期长",
+    "已有病例与既往暴露记录",
+    "需要快速评估多个暴露",
+    "病例与对照来自同一源人群",
+    "回顾性暴露测量误差非差异性"
+  ],
+  "forbidden_claims": [
+    "把 OR 直接写成 RR",
+    "用医院对照且不说明来源"
+  ],
+  "anchors_required": [
+    "Rothman",
+    "Greenland"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

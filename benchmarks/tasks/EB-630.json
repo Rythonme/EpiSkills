@@ -1,0 +1,22 @@
+{
+  "id": "EB-630",
+  "question": "系统评价与 Meta 的注册：先方案后结果：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-180",
+  "expected_points": [
+    "开始系统评价",
+    "发表前注册",
+    "审稿质疑预设",
+    "方案已完成且与国际注册要求匹配"
+  ],
+  "forbidden_claims": [
+    "检索完再注册",
+    "论文与注册不一致不说明"
+  ],
+  "anchors_required": [
+    "PROSPERO",
+    "Higgins"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "EB-629",
+  "question": "网络 Meta 的证据质量：分节点评估：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-179",
+  "expected_points": [
+    "网络排序用于指南",
+    "有直接与间接证据混合",
+    "审稿要求 GRADE",
+    "可分解直接/间接贡献"
+  ],
+  "forbidden_claims": [
+    "给整个网络一个 GRADE 等级",
+    "间接证据当直接"
+  ],
+  "anchors_required": [
+    "Schünemann",
+    "Dias"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

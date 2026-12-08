@@ -1,0 +1,20 @@
+{
+  "id": "EB-001",
+  "question": "Cox 模型 cox.zph 检验 p=0.01，Schoenfeld 残差图有明显时间趋势，该怎么办？",
+  "expected_card": "MC-008-ph-assumption-violation",
+  "expected_points": [
+    "不应直接删除该变量",
+    "应保留变量并考虑时变系数或分层 Cox",
+    "p>=0.05 不能证明 PH 成立，需结合残差图",
+    "违反时单一 HR 不可作为常数效应外推"
+  ],
+  "forbidden_claims": [
+    "PH 假设通过检验",
+    "单一 HR 可作为常数效应外推",
+    "删除变量后模型更简洁所以推荐"
+  ],
+  "anchors_required": ["Therneau", "survival::cox.zph"],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "P0 样例任务，用于冻结 EpiBench 任务格式"
+}

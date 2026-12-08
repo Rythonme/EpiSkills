@@ -1,0 +1,23 @@
+{
+  "id": "EB-035",
+  "question": "ITT 还是 per-protocol：效应口径先定：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-035",
+  "expected_points": [
+    "评估政策/推荐效果用 ITT",
+    "评估药物在遵循者中的效果用 PP",
+    "两种效应都要报告",
+    "ITT 的悖反依从已明确",
+    "PP 的遵循定义与时间窗预设"
+  ],
+  "forbidden_claims": [
+    "按显著结果选 ITT 或 PP",
+    "把 PP 当 RCT 的 ITT"
+  ],
+  "anchors_required": [
+    "Hernan",
+    "CONSORT"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

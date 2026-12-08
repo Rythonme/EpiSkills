@@ -1,0 +1,23 @@
+{
+  "id": "EB-637",
+  "question": "SPIRIT：试验方案先于结果：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-187",
+  "expected_points": [
+    "撰写 RCT 方案",
+    "注册临床试验",
+    "审稿要求",
+    "方案在入组前定稿"
+  ],
+  "forbidden_claims": [
+    "入组后才定主要结局",
+    "方案与论文不一致不说明"
+  ],
+  "anchors_required": [
+    "SPIRIT",
+    "Chan"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

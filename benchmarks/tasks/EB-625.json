@@ -1,0 +1,23 @@
+{
+  "id": "EB-625",
+  "question": "证据冲突：同一问题结论相反怎么办：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-175",
+  "expected_points": [
+    "指南制定遇到矛盾证据",
+    "审稿指出相反结论",
+    "更新综述",
+    "各综述方法信息可获取"
+  ],
+  "forbidden_claims": [
+    "挑支持自己结论的综述",
+    "把结论不同当证据无效"
+  ],
+  "anchors_required": [
+    "Shea",
+    "Guyatt"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

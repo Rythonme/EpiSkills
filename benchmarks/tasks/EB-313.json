@@ -1,0 +1,23 @@
+{
+  "id": "EB-313",
+  "question": "功效与样本量：先定效应再算 n：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-133",
+  "expected_points": [
+    "设计新研究",
+    "写方案或伦理申请",
+    "审稿质疑样本量",
+    "主要结局与效应尺度已定",
+    "方差估计可用"
+  ],
+  "forbidden_claims": [
+    "用已发表显著研究的效应算 n",
+    "事后功效分析"
+  ],
+  "anchors_required": [
+    "Fleiss",
+    "CONSORT"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

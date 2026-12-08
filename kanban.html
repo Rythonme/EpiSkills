@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EpiSkills 进展看板</title>
+<style>
+  :root {
+    --bg: #f7f8fa; --card: #ffffff; --text: #1f2328; --muted: #656d76;
+    --border: #d0d7de; --done: #1a7f5a; --todo: #8b949e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 32px 24px 60px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.6;
+  }
+  .wrap { max-width: 1100px; margin: 0 auto; }
+  header { margin-bottom: 28px; }
+  h1 { font-size: 26px; font-weight: 600; margin: 0 0 6px; }
+  .subtitle { color: var(--muted); font-size: 14px; margin: 0 0 10px; }
+  .meta { color: var(--muted); font-size: 12px; }
+  .meta span { display: inline-block; margin-right: 18px; }
+  .badge { background: #ddf4e8; color: var(--done); padding: 2px 10px; border-radius: 12px; font-size: 12px; }
+  .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 24px 0; }
+  .metric {
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+    padding: 16px 18px;
+  }
+  .metric .label { font-size: 12px; color: var(--muted); }
+  .metric .value { font-size: 24px; font-weight: 600; margin: 4px 0 2px; }
+  .metric .note { font-size: 11px; color: var(--muted); }
+  .stages { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .stage {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 20px 22px;
+  }
+  .stage-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+  .stage-name { font-size: 17px; font-weight: 600; }
+  .stage-status { font-size: 11px; padding: 2px 9px; border-radius: 10px; color: #fff; }
+  .bar-bg { height: 6px; background: #eaeef2; border-radius: 3px; margin: 12px 0 16px; overflow: hidden; }
+  .bar { height: 100%; border-radius: 3px; transition: width .4s; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li {
+    padding: 7px 0 7px 26px; position: relative; font-size: 13px;
+    border-top: 1px solid #f0f2f4;
+  }
+  li:first-child { border-top: none; }
+  li::before {
+    content: ""; position: absolute; left: 4px; top: 14px;
+    width: 10px; height: 10px; border-radius: 50%;
+    background: var(--todo);
+  }
+  li.done { color: var(--muted); }
+  li.done::before { background: var(--done); }
+  li.done .name::after { content: " ✓"; color: var(--done); }
+  .tid { color: var(--muted); font-size: 11px; margin-right: 8px; font-family: monospace; }
+  .principles { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .principle {
+    background: #eef2ff; color: #3b4bab; border-radius: 16px;
+    padding: 5px 14px; font-size: 12px;
+  }
+  footer { margin-top: 30px; font-size: 11px; color: var(--muted); text-align: center; }
+  @media (max-width: 760px) {
+    .stages, .metrics { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1 id="title">EpiSkills 进展看板</h1>
+    <p class="subtitle" id="subtitle"></p>
+    <div class="meta">
+      <span id="version"></span>
+      <span id="updated"></span>
+      <span class="badge" id="totalProgress"></span>
+    </div>
+  </header>
+
+  <div class="metrics" id="metrics"></div>
+  <div class="stages" id="stages"></div>
+  <div class="principles" id="principles"></div>
+
+  <footer>数据驱动看板 · 状态变更只需编辑 kanban_data.js，刷新页面即生效</footer>
+</div>
+
+<script src="kanban_data.js"></script>
+<script>
+  const D = KANBAN;
+  document.getElementById('title').textContent = D.project + ' 进展看板';
+  document.getElementById('subtitle').textContent = D.subtitle;
+  document.getElementById('version').textContent = '版本：' + D.version;
+  document.getElementById('updated').textContent = '更新：' + D.updated;
+
+  const allTasks = D.stages.flatMap(s => s.tasks);
+  const doneTasks = allTasks.filter(t => t.status === 'done').length;
+  const overall = Math.round(doneTasks / allTasks.length * 100);
+  document.getElementById('totalProgress').textContent = '总进度 ' + overall + '%';
+
+  document.getElementById('metrics').innerHTML = D.metrics.map(m => `
+    <div class="metric">
+      <div class="label">${m.label}</div>
+      <div class="value">${m.value}</div>
+      <div class="note">${m.note}</div>
+    </div>`).join('');
+
+  const statusLabel = { done: '已完成', next: '进行中', planned: '规划中' };
+  document.getElementById('stages').innerHTML = D.stages.map(s => `
+    <div class="stage">
+      <div class="stage-head">
+        <div class="stage-name">${s.name}</div>
+        <div class="stage-status" style="background:${s.color}">${statusLabel[s.status] || s.status}</div>
+      </div>
+      <div class="bar-bg"><div class="bar" style="width:${s.progress}%;background:${s.color}"></div></div>
+      <ul>
+        ${s.tasks.map(t => `<li class="${t.status === 'done' ? 'done' : ''}">
+          <span class="tid">${t.id}</span><span class="name">${t.name}</span>
+        </li>`).join('')}
+      </ul>
+    </div>`).join('');
+
+  document.getElementById('principles').innerHTML =
+    D.principles.map(p => `<span class="principle">${p}</span>`).join('');
+</script>
+</body>
+</html>

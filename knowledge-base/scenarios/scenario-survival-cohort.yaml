@@ -1,0 +1,29 @@
+id: scenario-survival-cohort
+name: 队列研究的生存分析
+trigger_description: 随访结局为时间-事件数据，需要估计 HR 或累积发生率
+trigger_keywords: [Cox, 生存分析, 随访, HR, 竞争风险, PH假设, 剂量反应]
+version: 0.1.0
+status: draft
+cards:
+  - MC-003-immortal-time-bias
+  - MC-008-ph-assumption-violation
+  - MC-009-competing-risks
+  - MC-010-dose-response-spline
+  - MC-019-reporting-guideline
+  - MC-103
+  - MC-104
+  - MC-105
+  - MC-106
+  - MC-107
+decision_points:
+  - "MC-003-immortal-time-bias → 暴露分组是否用了随访中才发生的事件？先排除不朽时间"
+  - "MC-008-ph-assumption-violation → cox.zph 与残差图判读，违反则用时变系数/RMST"
+  - "MC-009-competing-risks → 存在竞争事件吗？病因用 cause-specific，绝对风险用 Fine-Gray"
+  - "MC-010-dose-response-spline → 连续暴露是否非线性？先样条探形再谈阈值"
+  - "MC-019-reporting-guideline → 按 STROBE/RECORD 核对报告条目"
+branches:
+  - "想解释机制 → MC-021-mediation-analysis"
+output_sections: [场景识别, 时间性排查, PH诊断, 竞争风险判别, 剂量反应, 报告自审, 人工确认]
+notes: "生存分析场景；PH 与竞争风险常同时出现，顺序为先排除时间性偏倚再诊断模型。"
+
+# 场景包只存卡片 ID 列表与判断顺序，不复制卡片内容。

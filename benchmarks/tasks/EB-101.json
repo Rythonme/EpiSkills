@@ -1,0 +1,24 @@
+{
+  "id": "EB-101",
+  "question": "测量误差：经典与非经典完全不同：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-071",
+  "expected_points": [
+    "暴露或结局测量不完美",
+    "评估误差对效应影响",
+    "审稿质疑测量质量",
+    "误差模型类型可判断",
+    "有验证数据或外部估计"
+  ],
+  "forbidden_claims": [
+    "一律用衰减校正",
+    "忽略结局误差"
+  ],
+  "anchors_required": [
+    "Carroll",
+    "Greenland"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

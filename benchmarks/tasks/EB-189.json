@@ -1,0 +1,23 @@
+{
+  "id": "EB-189",
+  "question": "连续结局模型：线性假设先验证：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-099",
+  "expected_points": [
+    "结局连续且近似正态",
+    "想估计均数差",
+    "需调整协变量",
+    "残差近似正态且方差齐",
+    "独立观测"
+  ],
+  "forbidden_claims": [
+    "看原始散点不直就用 log",
+    "只看 R² 判断模型好"
+  ],
+  "anchors_required": [
+    "Faraway",
+    "rms"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

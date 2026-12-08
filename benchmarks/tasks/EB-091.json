@@ -1,0 +1,24 @@
+{
+ "id": "EB-091",
+ "question": "主分层：处理POST-treatment选择：什么情况下该用、怎么判断有没有用错？",
+ "expected_card": "MC-061",
+ "expected_points": [
+  "依从性由结局相关因素决定",
+  "存在结处理后选择",
+  "想估计 always-taker 等效应",
+  "单调性或部分识别假设成立",
+  "分层比例可识别"
+ ],
+ "forbidden_claims": [
+  "按实际依从分层直接比较",
+  "把 CACE 当全体效应"
+ ],
+ "anchors_required": [
+  "Frangakis",
+  "Hernan"
+ ],
+ "difficulty": "basic",
+ "card_status_at_creation": "draft",
+ "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+ "audit_note": "锚点关键词随引用修正重算：Imbens-Wooldridge Biometrika 1994 不存在，换 Frangakis-Rubin"
+}

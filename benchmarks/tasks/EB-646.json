@@ -1,0 +1,23 @@
+{
+  "id": "EB-646",
+  "question": "可复现胶囊：把数据与代码打包：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-196",
+  "expected_points": [
+    "投稿附录",
+    "跨设备迁移",
+    "审稿要求复现",
+    "文件清单完整"
+  ],
+  "forbidden_claims": [
+    "只打包结果不打包输入",
+    "哈希不匹配仍声称一致"
+  ],
+  "anchors_required": [
+    "repropack",
+    "Wilkinson"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

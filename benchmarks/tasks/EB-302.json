@@ -1,0 +1,22 @@
+{
+  "id": "EB-302",
+  "question": "AIC / BIC：比较模型不是宣布真理：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-122",
+  "expected_points": [
+    "比较少数预设模型",
+    "同一数据集同一结局",
+    "需要模型选择依据",
+    "模型拟合同一响应与相同观测",
+    "最大似然可比"
+  ],
+  "forbidden_claims": [
+    "ΔAIC=2 就说另一个模型错误",
+    "用 AIC 比较不同变换的结局"
+  ],
+  "anchors_required": [
+    "Burnham"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

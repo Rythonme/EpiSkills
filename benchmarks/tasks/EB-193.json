@@ -1,0 +1,23 @@
+{
+  "id": "EB-193",
+  "question": "Cox 模型：HR 的含义与不含义：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-103",
+  "expected_points": [
+    "时间到事件结局",
+    "比例风险假设大致成立",
+    "需要调整协变量",
+    "比例风险成立",
+    "删失独立"
+  ],
+  "forbidden_claims": [
+    "HR=2 写成风险翻倍",
+    "p≥0.05 就说 PH 满足"
+  ],
+  "anchors_required": [
+    "Therneau",
+    "survival"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

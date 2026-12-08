@@ -1,0 +1,23 @@
+{
+  "id": "EB-031",
+  "question": "目标试验能否克隆：可行性判断：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-031",
+  "expected_points": [
+    "用观察数据估计治疗策略效应",
+    "有明确干预与对照策略",
+    "数据含关键混杂与随访",
+    "治疗策略在数据中有可识别的启动与停止信息",
+    "无不可避免的未测混杂"
+  ],
+  "forbidden_claims": [
+    "先跑模型再说像 RCT",
+    "把任一治疗变化当违背方案"
+  ],
+  "anchors_required": [
+    "Hernan",
+    "TrialEmulation"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "EB-011",
+  "question": "想把患病率估到每个县，但有些县只调查了几十人，直接算比例靠谱吗？",
+  "expected_card": "MC-012-small-area-estimation",
+  "expected_points": [
+    "样本稀疏区域直接估计不稳定",
+    "用 SAE 借力协变量与邻近区域降低方差",
+    "必须报告区间与精度，不能只给点估计排名"
+  ],
+  "forbidden_claims": [
+    "平滑后点估计就是精确真值",
+    "只报排名不报精度"
+  ],
+  "anchors_required": ["Rao", "Rue", "inlabru"],
+  "difficulty": "intermediate"
+}

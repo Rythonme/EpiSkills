@@ -1,0 +1,1464 @@
+# 知识库版本矩阵 v0.4（200 卡全量）
+# 由 scripts/update_registry.py 从 methodcards/ 事实源生成
+# 依赖矩阵为人工维护，新卡默认 []，需方法学审核后补声明
+
+schema_version: "0.4"
+generated: "2026-12-07"
+source_of_truth: "Git 中的 Markdown 文件"
+
+kb:
+  version: "0.7.0"
+  status: cards-expanded-200
+  card_count: 201
+  published_count: 1
+  draft_count: 200
+
+cards:
+  # 研究设计与因果推断
+  - id: MC-001-target-trial-vs-conventional
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: design_causal
+    dependencies:
+      - package: TrialEmulation
+        min_version: "0.0.5"
+        functions: [initators, outcome_model]
+  - id: MC-002-time-zero-grace-period
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: design_causal
+    dependencies:
+      - package: TrialEmulation
+        min_version: "0.0.5"
+        functions: [initators]
+  - id: MC-003-immortal-time-bias
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: design_causal
+    dependencies:
+      - package: scripts/tte_audit.R
+        min_version: "0.1.0"
+        functions: [audit]
+  - id: MC-004-dag-identification
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: design_causal
+    dependencies: []
+  # 数据与测量
+  - id: MC-005-complex-survey-weights
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: data_measurement
+    dependencies:
+      - package: sae4health
+        min_version: "UNKNOWN"
+        functions: []
+      - package: surveyPrev
+        min_version: "UNKNOWN"
+        functions: []
+        min_version: "4.0"
+        functions: [svydesign, svyglm, deff]
+  - id: MC-006-missing-data-method
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: data_measurement
+    dependencies:
+      - package: mice
+        min_version: "3.14"
+        functions: [mice, complete, pool]
+  - id: MC-007-measurement-error
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: data_measurement
+    dependencies: []
+  # 统计与建模
+  - id: MC-008-ph-assumption-violation
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: statistics_modeling
+    dependencies:
+      - package: survival
+        min_version: "3.5-0"
+        functions: [cox.zph, coxph]
+      - package: rms
+        min_version: "6.3-0"
+        functions: [cph, survplot]
+      - package: survRM2
+        min_version: "1.0-4"
+        functions: [rmst2]
+  - id: MC-009-competing-risks
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: statistics_modeling
+    dependencies:
+      - package: survival
+        min_version: "3.5-0"
+        functions: [coxph]
+      - package: cmprsk
+        min_version: "2.2"
+        functions: [cuminc, crr]
+  - id: MC-010-dose-response-spline
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: statistics_modeling
+    dependencies:
+      - package: rms
+        min_version: "6.3-0"
+        functions: [rcs, cph]
+      - package: mgcv
+        min_version: "1.8"
+        functions: [gam]
+  - id: MC-011-spatial-autocorrelation
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: statistics_modeling
+    dependencies:
+      - package: INLA
+        min_version: "26.8.7"
+        functions: []
+      - package: mgwr
+        min_version: "UNKNOWN"
+        functions: []
+        min_version: "1.2"
+        functions: [moran.test, nb2listw]
+  - id: MC-012-small-area-estimation
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: statistics_modeling
+    dependencies:
+      - package: inlabru
+        min_version: "2.8"
+        functions: [ bru ]
+      - package: geostan
+        min_version: "0.6"
+        functions: [stan_car]
+  # 研究设计与因果推断
+  - id: MC-013-gmethods-doubly-robust
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: design_causal
+    dependencies:
+      - package: TrialEmulation
+        min_version: "0.0.5"
+        functions: [initators, outcome_model]
+  - id: MC-014-instrumental-variables
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: design_causal
+    dependencies: []
+  - id: MC-015-sensitivity-analysis
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: design_causal
+    dependencies: []
+  # 证据综合
+  - id: MC-016-network-meta-assumptions
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: evidence_synthesis
+    dependencies:
+      - package: netmeta
+        min_version: "2.5"
+        functions: [netmeta, netsplit]
+      - package: gemtc
+        min_version: "1.0"
+        functions: [mtc.anohe]
+  - id: MC-017-heterogeneity-subgroup
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: evidence_synthesis
+    dependencies:
+      - package: metafor
+        min_version: "3.8"
+        functions: [rma, metareg]
+  # 报告与复现
+  - id: MC-018-citation-verification
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: reporting_repro
+    dependencies: []
+  - id: MC-019-reporting-guideline
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: reporting_repro
+    dependencies: []
+  - id: MC-020-reproducibility-manifest
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: reporting_repro
+    dependencies:
+      - package: scripts/kb_sync.py
+        min_version: "0.1.0"
+        functions: [checksum]
+  # 研究设计与因果推断
+  - id: MC-021-mediation-analysis
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-04"
+    domain: design_causal
+    dependencies:
+      - package: mediation
+        min_version: "4.5"
+        functions: [mediate]
+  - id: MC-022
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-023
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-024
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-025
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies:
+      - package: survey
+        min_version: "4.5"
+        functions: []
+  - id: MC-026
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-027
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-028
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-029
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies:
+      - package: survival
+        min_version: "3.8.6"
+        functions: []
+  - id: MC-030
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-031
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies:
+      - package: TrialEmulation
+        min_version: "0.0.5"
+        functions: []
+  - id: MC-032
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-033
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies:
+      - package: TrialEmulation
+        min_version: "0.0.5"
+        functions: []
+  - id: MC-034
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies:
+      - package: TrialEmulation
+        min_version: "0.0.5"
+        functions: []
+  - id: MC-035
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-036
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-037
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-038
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies:
+      - package: ipw
+        min_version: "UNKNOWN"
+        functions: []
+  - id: MC-039
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-040
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-041
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-042
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-043
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-044
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-045
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-046
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-047
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-048
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-049
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-050
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-051
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-052
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-053
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-054
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-055
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-056
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-057
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-058
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-059
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-060
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-061
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-062
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-063
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-064
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies:
+      - package: rms
+        min_version: "8.2.1"
+        functions: []
+  - id: MC-065
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  - id: MC-066
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+  # 数据与测量
+  - id: MC-067
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-068
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-069
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-070
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-071
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-072
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-073
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-074
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-075
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-076
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-077
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-078
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-079
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-080
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies:
+      - package: mice
+        min_version: "3.20.0"
+        functions: []
+  - id: MC-081
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-082
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-083
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-084
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-085
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies:
+      - package: mice
+        min_version: "3.20.0"
+        functions: []
+  - id: MC-086
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-087
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-088
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-089
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies:
+      - package: survey
+        min_version: "4.5"
+        functions: []
+  - id: MC-090
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies:
+      - package: survey
+        min_version: "4.5"
+        functions: []
+  - id: MC-091
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies:
+      - package: survey
+        min_version: "4.5"
+        functions: []
+  - id: MC-092
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies:
+      - package: survey
+        min_version: "4.5"
+        functions: []
+  - id: MC-093
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies:
+      - package: inlabru
+        min_version: "2.15.0"
+        functions: []
+  - id: MC-094
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-095
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-096
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  - id: MC-097
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies:
+      - package: rms
+        min_version: "8.2.1"
+        functions: []
+  - id: MC-098
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: data_measurement
+    dependencies: []
+  # 统计与建模
+  - id: MC-099
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: rms
+        min_version: "8.2.1"
+        functions: []
+  - id: MC-100
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: stats
+        min_version: "4.6.0"
+        functions: []
+  - id: MC-101
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: stats
+        min_version: "4.6.0"
+        functions: []
+  - id: MC-102
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: MASS
+        min_version: "7.3.65"
+        functions: []
+  - id: MC-103
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: survival
+        min_version: "3.8.6"
+        functions: []
+  - id: MC-104
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: survival
+        min_version: "3.8.6"
+        functions: []
+  - id: MC-105
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: cmprsk
+        min_version: "2.2.12"
+        functions: []
+  - id: MC-106
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: survRM2
+        min_version: "1.0.5"
+        functions: []
+  - id: MC-107
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: mstate
+        min_version: "UNKNOWN"
+        functions: []
+  - id: MC-108
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: lme4
+        min_version: "2.0.1"
+        functions: []
+  - id: MC-109
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: geepack
+        min_version: "UNKNOWN"
+        functions: []
+  - id: MC-110
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: rms
+        min_version: "8.2.1"
+        functions: []
+  - id: MC-111
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-112
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: rms
+        min_version: "8.2.1"
+        functions: []
+  - id: MC-113
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: stats
+        min_version: "4.6.0"
+        functions: []
+  - id: MC-114
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-115
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-116
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-117
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: rmda
+        min_version: "UNKNOWN"
+        functions: []
+  - id: MC-118
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-119
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-120
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: glmnet
+        min_version: "5.1"
+        functions: []
+  - id: MC-121
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-122
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-123
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-124
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: spdep
+        min_version: "1.4.3"
+        functions: []
+  - id: MC-125
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: spdep
+        min_version: "1.4.3"
+        functions: []
+  - id: MC-126
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: inlabru
+        min_version: "2.15.0"
+        functions: []
+  - id: MC-127
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: surveillance
+        min_version: "1.26.1"
+        functions: []
+  - id: MC-128
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: EpiEstim
+        min_version: "UNKNOWN"
+        functions: []
+  - id: MC-129
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: stats
+        min_version: "4.6.0"
+        functions: []
+  - id: MC-130
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: fastshap
+        min_version: "UNKNOWN"
+        functions: []
+  - id: MC-131
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies:
+      - package: rstan
+        min_version: "2.32.7"
+        functions: []
+  - id: MC-132
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-133
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-134
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-135
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-136
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-137
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-138
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-139
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-140
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-141
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-142
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-143
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  - id: MC-144
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: statistics_modeling
+    dependencies: []
+  # 证据综合
+  - id: MC-145
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-146
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-147
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-148
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-149
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-150
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-151
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-152
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-153
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies:
+      - package: netmeta
+        min_version: "3.9.0"
+        functions: []
+  - id: MC-154
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies:
+      - package: netmeta
+        min_version: "3.9.0"
+        functions: []
+  - id: MC-155
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies:
+      - package: gemtc
+        min_version: "1.1.2"
+        functions: []
+  - id: MC-156
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-157
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies:
+      - package: metafor
+        min_version: "5.2.1"
+        functions: []
+  - id: MC-158
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-159
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-160
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-161
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-162
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-163
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-164
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-165
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-166
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-167
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-168
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-169
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies:
+      - package: netmeta
+        min_version: "3.9.0"
+        functions: []
+  - id: MC-170
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-171
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-172
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-173
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-174
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-175
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-176
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies:
+      - package: metafor
+        min_version: "5.2.1"
+        functions: []
+  - id: MC-177
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-178
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-179
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-180
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  - id: MC-181
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: evidence_synthesis
+    dependencies: []
+  # 报告与复现
+  - id: MC-182
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: reporting_repro
+    dependencies: []
+  - id: MC-183
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: reporting_repro
+    dependencies: []
+  - id: MC-184
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: reporting_repro
+    dependencies: []
+  - id: MC-185
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: reporting_repro
+    dependencies: []
+  - id: MC-186
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: reporting_repro
+    dependencies: []
+  - id: MC-187
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: reporting_repro
+    dependencies: []
+  - id: MC-188
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: reporting_repro
+    dependencies: []
+  - id: MC-189
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: reporting_repro
+    dependencies: []
+  - id: MC-190
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: reporting_repro
+    dependencies: []
+  - id: MC-191
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: reporting_repro
+    dependencies: []
+  - id: MC-192
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: reporting_repro
+    dependencies: []
+  - id: MC-193
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: reporting_repro
+    dependencies: []
+  - id: MC-194
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: reporting_repro
+    dependencies: []
+  - id: MC-195
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: reporting_repro
+    dependencies: []
+  - id: MC-196
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: reporting_repro
+    dependencies: []
+  - id: MC-197
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: reporting_repro
+    dependencies: []
+  - id: MC-198
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: reporting_repro
+    dependencies: []
+  - id: MC-199
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: reporting_repro
+    dependencies: []
+  - id: MC-200
+    version: 0.1.0
+    status: draft
+    effective_from: "2026-12-07"
+    domain: reporting_repro
+    dependencies: []
+  # 研究设计与因果推断
+  - id: MC-201
+    version: 0.1.1
+    status: published
+    effective_from: "2026-12-07"
+    domain: design_causal
+    dependencies: []
+
+compat_matrix:
+  note: |
+    Skill 应根据「方法版本 × 依赖版本」组合给出建议：
+    - Compatible: 方法版本与所有依赖版本均满足
+    - Preview: 依赖版本高于知识库记录（方法可能已演进）
+    - Fallback: 依赖版本低于最低要求（回退到旧方法或提示升级）
+    - Block: 存在 verified=false 的锚点或 status=deprecated
+  rules:
+    - when: "所有 dependencies 满足 min_version 且锚点全部 verified"
+      result: Compatible
+    - when: "依赖版本高于 registry 记录"
+      result: Preview
+    - when: "任一依赖低于 min_version"
+      result: Fallback
+    - when: "存在 unverified anchor 或 status=deprecated"
+      result: Block
+
+governance:
+  publish_gate: "status=published 且 anchors 全 verified 且字数达标 且 EpiBench 回归通过"
+  update_flow: [propose_diff, methodology_review, version_bump, epibench_regression, publish]
+  no_auto_merge: true

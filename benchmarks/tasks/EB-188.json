@@ -1,0 +1,23 @@
+{
+  "id": "EB-188",
+  "question": "衍生变量：先定义再计算，别循环依赖：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-098",
+  "expected_points": [
+    "由多个原始变量生成新指标",
+    "使用临床评分或分期",
+    "模型特征工程",
+    "公式有外部依据",
+    "计算不依赖未来或结局信息"
+  ],
+  "forbidden_claims": [
+    "用治疗后的值算基线评分",
+    "用结局相关变量构造预测"
+  ],
+  "anchors_required": [
+    "STROBE",
+    "TRIPOD"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

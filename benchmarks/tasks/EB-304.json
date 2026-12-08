@@ -1,0 +1,24 @@
+{
+  "id": "EB-304",
+  "question": "空间自相关：Moran's I 先看权重矩阵：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-124",
+  "expected_points": [
+    "区域数据有聚集现象",
+    "检验残差是否空间相关",
+    "disease mapping",
+    "空间权重外生且有领域依据",
+    "区域间关系可定义"
+  ],
+  "forbidden_claims": [
+    "试多个权重选显著的",
+    "把全局 I 当局部热点"
+  ],
+  "anchors_required": [
+    "Moran",
+    "spdep"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

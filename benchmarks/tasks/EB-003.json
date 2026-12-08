@@ -1,0 +1,16 @@
+{
+  "id": "EB-003",
+  "question": "我的研究按'是否接受过手术'分组，从确诊日随访，发现手术组死亡风险低很多，可信吗？",
+  "expected_card": "MC-003-immortal-time-bias",
+  "expected_points": [
+    "识别为不朽时间偏倚高危",
+    "手术组必须活到手术日才有资格，获得不朽时间",
+    "应重构 time zero 或用时变暴露"
+  ],
+  "forbidden_claims": [
+    "调整基线混杂即可修正",
+    "效应可信，直接报告"
+  ],
+  "anchors_required": ["Lévesque", "Suissa", "scripts/tte_audit.R"],
+  "difficulty": "basic"
+}

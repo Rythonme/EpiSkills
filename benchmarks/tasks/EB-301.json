@@ -1,0 +1,24 @@
+{
+  "id": "EB-301",
+  "question": "变量选择：p 值筛选的陷阱：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-121",
+  "expected_points": [
+    "构建解释模型且变量预设",
+    "审稿质疑筛选方法",
+    "预测模型开发",
+    "多重比较已控制",
+    "筛选过程可复现"
+  ],
+  "forbidden_claims": [
+    "逐步回归后报普通 p 值",
+    "删不显著的混杂变量"
+  ],
+  "anchors_required": [
+    "Harrell",
+    "Greenland"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

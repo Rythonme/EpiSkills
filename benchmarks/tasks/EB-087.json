@@ -1,0 +1,24 @@
+{
+  "id": "EB-087",
+  "question": "效应修饰与混杂：别混为一谈：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-057",
+  "expected_points": [
+    "想看不同亚组的效应差异",
+    "判断某变量是否需调整",
+    "审稿质疑亚组结果",
+    "修饰变量在暴露前测",
+    "交互项有可解释尺度"
+  ],
+  "forbidden_claims": [
+    "按亚组 p 值显著性判断效应不同",
+    "把混杂当修饰只分层报告"
+  ],
+  "anchors_required": [
+    "Rothman",
+    "VanderWeele"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "EB-294",
+  "question": "影响点与杠杆值：别让一个点决定结论：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-114",
+  "expected_points": [
+    "样本量小",
+    "少数点残差极大",
+    "系数对个别观测敏感",
+    "可回溯原始记录核查",
+    "有预设处理规则"
+  ],
+  "forbidden_claims": [
+    "Cook 距离大就删除",
+    "只报删除后的模型"
+  ],
+  "anchors_required": [
+    "Faraway",
+    "Cook"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

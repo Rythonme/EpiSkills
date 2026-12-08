@@ -1,0 +1,28 @@
+{
+  "verdict": "PASS",
+  "risk_flags": [],
+  "summary": {
+    "n_used": 400,
+    "n_events": 242,
+    "n_covariates": 4,
+    "global_p": 0.9501
+  },
+  "details": {
+    "per_variable_p": {
+      "age": 0.5296,
+      "sex": 0.6061,
+      "bmi": 0.9726,
+      "biomarker": 0.9858
+    },
+    "per_variable_chisq": {
+      "age": 0.3952,
+      "sex": 0.2659,
+      "bmi": 0.0012,
+      "biomarker": 0.0003
+    },
+    "violated_variables": [],
+    "test": "cox.zph (Schoenfeld residuals)",
+    "covariates": ["age", "sex", "bmi", "biomarker"]
+  },
+  "recommendation": "未检出 PH 违反信号；仍需结合 Schoenfeld 残差图与临床知识判断，不可仅凭 p 值下结论。"
+}

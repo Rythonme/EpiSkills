@@ -1,0 +1,23 @@
+{
+  "id": "EB-445",
+  "question": "PICO 与检索策略：系统评价的地基：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-145",
+  "expected_points": [
+    "开始系统评价或 Meta",
+    "注册 PROSPERO",
+    "审稿质疑纳入标准",
+    "PICO 各要素可定义",
+    "数据库与检索字段可获取"
+  ],
+  "forbidden_claims": [
+    "先检索再定纳入标准"
+  ],
+  "anchors_required": [
+    "Higgins",
+    "PRISMA"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

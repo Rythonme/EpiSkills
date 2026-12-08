@@ -1,0 +1,24 @@
+{
+  "id": "EB-028",
+  "question": "病例队列研究：一个子队列服务多个结局：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-028",
+  "expected_points": [
+    "队列中要研究多个结局",
+    "生物样本检测成本高",
+    "需要估计绝对风险而非仅 OR",
+    "子队列为随机样本",
+    "病例识别完整"
+  ],
+  "forbidden_claims": [
+    "把病例队列当普通病例对照分析",
+    "对照按病例匹配抽取"
+  ],
+  "anchors_required": [
+    "Rothman",
+    "Prentice"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

@@ -1,0 +1,232 @@
+# 机器可读锚点表 v0.1
+# 供 scripts/kb_sync.py 校验决策卡 anchors 字段
+# 快照日期：2026-11-30 | 来源：docs/source-GitHub科研资源检索清单_20261130.html
+
+schema_version: "0.1"
+snapshot_date: "2026-11-30"
+source_file: "docs/source-GitHub科研资源检索清单_20261130.html"
+verification_note: "stars/更新/许可证为快照，非实时；方法学判断不依赖 stars"
+
+anchors:
+  # 因果推断与目标试验（P1 新增，来源：方法学著作与外部核查）
+  - id: TrialEmulation
+    source_ref: EXTERNAL-TrialEmulation
+    type: r_package
+    language: R
+    capability: "目标试验克隆-删失-加权实现"
+    cards: [MC-001-target-trial-vs-conventional, MC-002-time-zero-grace-period]
+    note: "CRAN 包，36 stars；计算核心已有，本项目只做协议/审计/报告层"
+  - id: survey
+    source_ref: EXTERNAL-survey
+    type: r_package
+    language: R
+    capability: "复杂抽样设计 svydesign/svyglm/deff"
+    cards: [MC-005-complex-survey-weights]
+  - id: scripts/tte_audit.R
+    source_ref: LOCAL
+    type: tool
+    language: R
+    capability: "不朽时间偏倚本地确定性审计"
+    cards: [MC-003-immortal-time-bias]
+
+  # 贝叶斯制图与小区域估计
+  - id: hrue/r-inla
+    source_ref: B1
+    type: r_package
+    language: R
+    stars_snapshot: "CRAN"
+    license: MIT
+    capability: "BYM2 时空疾病制图"
+    cards: [MC-011-spatial-autocorrelation, MC-012-small-area-estimation]
+  - id: inlabru-org/inlabru
+    source_ref: B8
+    type: r_package
+    language: R
+    stars_snapshot: 132
+    capability: "INLA 生态 SPDE/LGCP、空间协变量"
+    cards: [MC-012-small-area-estimation]
+  - id: ConnorDonegan/geostan
+    source_ref: B5
+    type: r_package
+    language: R
+    stars_snapshot: 83
+    license: GPL-3
+    capability: "贝叶斯空间分析轻量路线"
+    cards: [MC-012-small-area-estimation]
+  - id: NellyRo/nigeria-bayesian-spatial-epi
+    source_ref: B19
+    type: tool
+    language: Python
+    stars_snapshot: 0
+    license: MIT
+    capability: "PyMC BYM2 小域估计 + LISA"
+    cards: [MC-012-small-area-estimation]
+
+  # Rt 与监测
+  - id: epiforecasts/EpiNow2
+    source_ref: A1
+    type: r_package
+    language: R
+    stars_snapshot: 140
+    capability: "实时 Rt、nowcasting"
+    cards: []
+  - id: mrc-ide/EpiEstim
+    source_ref: A2
+    type: r_package
+    language: R
+    stars_snapshot: 108
+    license: GPL-2/3
+    capability: "时变再生数估计"
+    cards: []
+  - id: cran/surveillance
+    source_ref: A6
+    type: r_package
+    language: R
+    stars_snapshot: "CRAN"
+    license: GPL-2
+    capability: "hhh4/twinstim/twinSIR 时空监测"
+    cards: []
+  - id: epinowcast/epinowcast
+    source_ref: A11
+    type: r_package
+    language: R
+    stars_snapshot: 67
+    license: MIT
+    capability: "模块化贝叶斯实时监测、报告延迟校正"
+    cards: []
+
+  # 空间自相关与热点
+  - id: pysal/mgwr
+    source_ref: C7
+    type: tool
+    language: Python
+    stars_snapshot: 432
+    license: BSD-3
+    capability: "MGWR 多尺度带宽"
+    cards: [MC-011-spatial-autocorrelation]
+  - id: zjuwss/gnnwr
+    source_ref: D14
+    type: tool
+    language: Python
+    stars_snapshot: 200
+    capability: "GNNWR / GTNNWR"
+    cards: [MC-011-spatial-autocorrelation]
+
+  # 健康不平等
+  - id: WHOequity/healthequal
+    source_ref: E6
+    type: r_package
+    language: R
+    stars_snapshot: 3
+    capability: "WHO 官方 SII/CI/斜率指数"
+    cards: []
+  - id: brechtdv/rineq
+    source_ref: E7
+    type: r_package
+    language: R
+    stars_snapshot: 6
+    license: GPL-3
+    capability: "集中指数、回归分解"
+    cards: []
+
+  # 方法学警示（常见误用依据）
+  - id: kerner-lab/earthshift
+    source_ref: D32
+    type: evidence
+    stars_snapshot: 42
+    capability: "GFM 分布偏移下域外泛化平均低约 20%"
+    cards: []
+  - id: shourya0mehta/cross-region-crop-yield-benchmark
+    source_ref: D34
+    type: evidence
+    stars_snapshot: 0
+    capability: "区域划分方式翻转跨区基准赢家"
+    cards: []
+
+  # 健康统计底座
+  - id: pzivich/zEpid
+    source_ref: F1
+    type: tool
+    language: Python
+    stars_snapshot: 159
+    capability: "队列/病例对照分析"
+    cards: []
+  - id: theislab/ehrapy
+    source_ref: F7
+    type: tool
+    language: Python
+    stars_snapshot: 374
+    license: BSD-3
+    capability: "EHR 数据分析框架"
+    cards: []
+  - id: msberends/AMR
+    source_ref: F8
+    type: r_package
+    language: R
+    stars_snapshot: 118
+    license: GPL-2
+    capability: "抗菌药物耐药标准化分析"
+    cards: []
+
+  # 统计与建模工具（P1 新卡引用，来源：CRAN 官方包文档）
+  - id: mice
+    source_ref: EXTERNAL-CRAN
+    type: r_package
+    language: R
+    capability: "多重插补与 Rubin 规则合并"
+    cards: [MC-006-missing-data-method]
+    note: "stars_snapshot 用 CRAN 标记，方法学判断不依赖 stars"
+  - id: cmprsk
+    source_ref: EXTERNAL-CRAN
+    type: r_package
+    language: R
+    capability: "竞争风险累积发生函数与 Fine-Gray"
+    cards: [MC-009-competing-risks]
+  - id: rms
+    source_ref: EXTERNAL-CRAN
+    type: r_package
+    language: R
+    capability: "限制三次样条 rcs 与回归建模"
+    cards: [MC-010-dose-response-spline, MC-008-ph-assumption-violation]
+  - id: mgcv
+    source_ref: EXTERNAL-CRAN
+    type: r_package
+    language: R
+    capability: "广义加性模型 gam 平滑项"
+    cards: [MC-010-dose-response-spline]
+  - id: spdep
+    source_ref: EXTERNAL-CRAN
+    type: r_package
+    language: R
+    capability: "Moran's I 与空间权重矩阵"
+    cards: [MC-011-spatial-autocorrelation]
+  - id: metafor
+    source_ref: EXTERNAL-CRAN
+    type: r_package
+    language: R
+    capability: "Meta 分析、异质性 I² 与元回归"
+    cards: [MC-017-heterogeneity-subgroup]
+  - id: netmeta
+    source_ref: EXTERNAL-CRAN
+    type: r_package
+    language: R
+    capability: "频率学派网状 Meta 与一致性检验"
+    cards: [MC-016-network-meta-assumptions]
+  - id: gemtc
+    source_ref: EXTERNAL-CRAN
+    type: r_package
+    language: R
+    capability: "贝叶斯网状 Meta 实现"
+    cards: [MC-016-network-meta-assumptions]
+  - id: mediation
+    source_ref: EXTERNAL-CRAN
+    type: r_package
+    language: R
+    capability: "反事实中介分析 NDE/NIE"
+    cards: [MC-021-mediation-analysis]
+  - id: survival
+    source_ref: EXTERNAL-CRAN
+    type: r_package
+    language: R
+    capability: "生存分析基础 coxph/cox.zph"
+    cards: [MC-008-ph-assumption-violation, MC-009-competing-risks]

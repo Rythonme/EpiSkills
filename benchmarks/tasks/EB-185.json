@@ -1,0 +1,24 @@
+{
+  "id": "EB-185",
+  "question": "年龄、时期、队列：三个时间维度别混：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-095",
+  "expected_points": [
+    "分析长期趋势",
+    "比较不同年龄组患病率",
+    "解释出生队列差异",
+    "有足够连续时期数据",
+    "效应可加性假设可讨论"
+  ],
+  "forbidden_claims": [
+    "用横断面年龄差异当老化效应",
+    "强行同时估计三效应"
+  ],
+  "anchors_required": [
+    "Clayton",
+    "Rothman"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

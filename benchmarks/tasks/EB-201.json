@@ -1,0 +1,24 @@
+{
+  "id": "EB-201",
+  "question": "交互项：主效应解释会变：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-111",
+  "expected_points": [
+    "怀疑效应因某变量而变",
+    "有生物学交互假设",
+    "需要分层报告",
+    "交互项有实际意义",
+    "变量尺度合适"
+  ],
+  "forbidden_claims": [
+    "有交互仍单独解释主效应",
+    "按分层 p 值判交互"
+  ],
+  "anchors_required": [
+    "VanderWeele",
+    "Aiken"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

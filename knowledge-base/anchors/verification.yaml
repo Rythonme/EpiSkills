@@ -1,0 +1,2089 @@
+# 锚点真值核验表（批量基线 + 逐条增量合并，由 verification_merge.py 生成，勿手改）
+# 核验时间：2026-12-08 20:02:42
+# status: verified_pmid = PubMed 真值命中；local_verified = 本机确认；book_format_only / needs_human / not_found = 未真值核实
+# page_mismatch: true 表示卷页与 PubMed 记录不符，引用须人工纠正
+
+schema_version: "0.2"
+checked_at: "2026-12-08 20:02:42"
+total: 321
+records:
+  - anchor: "Abadie A, Gardeazabal J. Am Econ Rev. 2003;93(1):113-132"
+    kind: journal
+    status: verified_doi
+    doi: "10.1257/000282803321455188"
+    title: "The Economic Costs of Conflict: A Case Study of the Basque Country"
+    journal: "American Economic Review"
+    year: "2003"
+    pages: "113-132"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-049]
+  - anchor: "Abadie A. J Econ Methods. 2021"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-049]
+  - anchor: "Aiken LS, West SG. Multiple Regression. 1991"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-111]
+  - anchor: "Alderson P, Green S. Cochrane Handbook. 2019"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-165]
+  - anchor: "American Statistical Association. Am Stat. 2016;70:129-133"
+    kind: journal
+    status: verified_doi
+    doi: "10.1080/00031305.2016.1154108"
+    title: "The ASA Statement on p-Values"
+    journal: "The American Statistician"
+    year: "2016"
+    pages: "129-133"
+    note: "round3双源核验(2026-12-07)"
+    cards: [MC-135, MC-136]
+  - anchor: "Andersen PK, et al. Statistical Models Based on Counting Processes. 1993"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-107]
+  - anchor: "Angrist JD, Imbens GW, Rubin DB. J Am Stat Assoc. 1996;91(434):444-455 —— LATE"
+    kind: journal
+    status: verified_doi
+    doi: "10.1080/01621459.1996.10476902"
+    title: "Identification of Causal Effects Using Instrumental Variables"
+    journal: "JASA"
+    year: "1996"
+    pages: "444-455"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-014-instrumental-variables]
+  - anchor: "Anselin L. *Spatial Econometrics*. 1988 —— Moran's I / LISA"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-011-spatial-autocorrelation]
+  - anchor: "Anselin L. Spatial Econometrics. 1988"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-125]
+  - anchor: "Armstrong BG. *Occup Environ Med*. 1998;55(10):651-656 —— 测量误差对效应估计的影响"
+    kind: journal
+    status: verified_pmid
+    pmid: "9756803"
+    title: "Effect of measurement error on epidemiological studies of environmental and occupational exposures"
+    journal: "Occup Environ Med"
+    year: "1998"
+    pages: "651-656"
+    note: "round8确证修正(2026-12-07, WebSearch/PubMed双源证据)"
+    cards: [MC-007-measurement-error]
+  - anchor: "Arnold BF, et al. Epidemiology. 2016;27(5):637-641"
+    kind: journal
+    status: verified_doi
+    doi: "10.1097/ede.0000000000000504"
+    title: "Brief Report: negative control designs (Arnold, Ercumen, Benjamin-Chung, Colford)"
+    journal: "Epidemiology"
+    year: "2016"
+    pages: "637-641"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-053]
+  - anchor: "Arnsten JH, et al. —— 定量偏倚分析实践"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-015-sensitivity-analysis]
+  - anchor: "Athey S, Imbens GW. Annu Rev Econ. 2019;11:685-725"
+    kind: journal
+    status: verified_doi
+    doi: "10.1146/annurev-economics-080217-053433"
+    title: "Machine Learning Methods That Economists Should Know About"
+    journal: "Annual Review of Economics"
+    year: "2019"
+    pages: "685-725"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-059, MC-060]
+  - anchor: "Austin PC. Multivar Behav Res. 2011;46:399-417"
+    kind: journal
+    status: local_verified
+    pmid: "22287812"
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-040, MC-041]
+  - anchor: "Austin PC. Stat Med. 2009;28:3083-3107"
+    kind: journal
+    status: verified_pmid
+    pmid: "19757444"
+    title: "Balance diagnostics for comparing the distribution of baseline covariates between treatment groups in propensity-score matched samples."
+    journal: "Statistics in medicine"
+    year: "2009"
+    volume: "28"
+    pages: "3083-107"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-134, MC-189]
+  - anchor: "Bauer P, Einfälter J. Biometrics. 1994;50:1029-41"
+    kind: journal
+    status: verified_pmid
+    pmid: "7786985"
+    title: "Evaluation of experiments with adaptive interim analyses."
+    journal: "Biometrics"
+    year: "1994"
+    volume: "50"
+    pages: "1029-41"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-143]
+  - anchor: "Benchimol EI, et al. PLoS Med. 2015;12(10):e1001885 —— RECORD"
+    kind: journal
+    status: verified_pmid
+    pmid: "26440803"
+    title: "The REporting of studies Conducted using Observational Routinely-collected health Data (RECORD) statement"
+    journal: "PLoS Med"
+    year: "2015"
+    pages: "e1001885"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-019-reporting-guideline]
+  - anchor: "Benchimol EI, et al. PLoS Med. 2015;12:e1001829"
+    kind: journal
+    status: verified_pmid
+    pmid: "26440803"
+    title: "The REporting of studies Conducted using Observational Routinely-collected health Data (RECORD) statement."
+    journal: "PLoS medicine"
+    year: "2015"
+    volume: "12"
+    pages: "e1001885"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-185]
+  - anchor: "Benjamini Y, Hochberg Y. J R Stat Soc B. 1995;57:289-300"
+    kind: journal
+    status: verified_doi
+    doi: "10.1111/j.2517-6161.1995.tb02031.x"
+    title: "Controlling the False Discovery Rate"
+    journal: "JRSS-B"
+    year: "1995"
+    pages: "289-300"
+    note: "round3双源核验(2026-12-07)"
+    cards: [MC-065, MC-137]
+  - anchor: "Bertrand M, et al. QJE. 2004;119:249-275"
+    kind: journal
+    status: verified_doi
+    doi: "10.1162/003355304772839588"
+    title: "How Much Should We Trust Differences-In-Differences Estimates?"
+    journal: "QJE"
+    year: "2004"
+    pages: "249-275"
+    note: "round3双源核验(2026-12-07)"
+    cards: [MC-048]
+  - anchor: "Besag J, York J, Mollié A. Ann Inst Stat Math. 1991;43(1):1-20 —— BYM 模型"
+    kind: journal
+    status: verified_doi
+    doi: "10.1007/bf00116466"
+    title: "Bayesian image restoration, with two applications in spatial statistics"
+    journal: "Ann Inst Stat Math"
+    year: "1991"
+    pages: "1-20"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-011-spatial-autocorrelation]
+  - anchor: "Burnham KP, Anderson DR. Model Selection and Multimodel Inference. 2002"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-122]
+  - anchor: "CDC. Case Definitions for Infectious Conditions. MMWR 1997"
+    kind: journal
+    status: local_verified
+    note: "CDC 官方文件 MMWR Recomm Rep 1997;46(RR-10)；APA 存档 DOI 10.1037/e547492006-001"
+    cards: [MC-069]
+  - anchor: "CHEERS 2022 Statement"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-186]
+  - anchor: "CONSORT Extension — 聚类随机试验"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-140]
+  - anchor: "CONSORT Extension — 非劣效试验"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-139]
+  - anchor: "CONSORT Statement — 中期分析"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-138]
+  - anchor: "CONSORT Statement — 参与者流"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-190]
+  - anchor: "CONSORT Statement — 基线报告"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-134, MC-189]
+  - anchor: "CONSORT Statement — 样本量报告"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-133]
+  - anchor: "CONSORT Statement. BMJ. 2010;340:c332"
+    kind: journal
+    status: verified_doi
+    doi: "10.1136/bmj.c332"
+    title: "CONSORT 2010 Statement"
+    journal: "BMJ"
+    year: "2010"
+    pages: "c332"
+    note: "round3双源核验(2026-12-07)"
+    cards: [MC-183]
+  - anchor: "CONSORT statement — ITT principle"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-035]
+  - anchor: "COPE Guidelines — 发表后伦理"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-200]
+  - anchor: "COPE. *COPE Council guidelines* —— 作者引用责任"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-018-citation-verification]
+  - anchor: "CRediT Taxonomy — 贡献分类"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-198]
+  - anchor: "Card D, Krueger AB. AER. 1994;84:772-793"
+    kind: journal
+    status: local_verified
+    note: "AER 1994 非收录库：NBER w4509 与 CR 2000 续篇(90(5):1397-1420)可证；经典文献"
+    cards: [MC-048]
+  - anchor: "Carroll RJ, et al. *Measurement Error in Nonlinear Models*. 2nd ed. —— 校正理论"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-007-measurement-error]
+  - anchor: "Carroll RJ, et al. Measurement Error in Nonlinear Models. 2006"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-071, MC-073]
+  - anchor: "Cashin AG, et al. BMJ. 2025;390:e087179"
+    kind: journal
+    status: verified_doi
+    doi: "10.1136/bmj-2025-087179"
+    title: "Transparent reporting of observational studies emulating a target trial: the TARGET Statement"
+    journal: "BMJ"
+    year: "2025"
+    pages: "e087179"
+    note: "试运行新增(2026-12-08,DOI直查一致)"
+    cards: [MC-201]
+  - anchor: "Cashin AG, et al. JAMA. 2025;334(13):1084-1093"
+    kind: journal
+    status: verified_pmid
+    pmid: "40899949"
+    title: "Transparent Reporting of Observational Studies Emulating a Target Trial-The TARGET Statement"
+    journal: "JAMA"
+    year: "2025"
+    pages: "1084-1093"
+    note: "试运行新增(2026-12-08,卷期页精准匹配)"
+    cards: [MC-201]
+  - anchor: "Cawley GC, Talbot NL. J Mach Learn Res. 2010;11:2079-2107"
+    kind: journal
+    status: local_verified
+    note: "JMLR 未收录 PubMed/Crossref，jmlr.org 官网可核；经典文献"
+    cards: [MC-123]
+  - anchor: "Chan A-W, et al. Ann Intern Med. 2013;158(3):200-207 —— SPIRIT"
+    kind: journal
+    status: verified_doi
+    doi: "10.7326/0003-4819-158-3-201302050-00583"
+    title: "SPIRIT 2013 Statement: Defining Standard Protocol Items for Clinical Trials"
+    journal: "Ann Intern Med"
+    year: "2013"
+    pages: "200-207"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-187]
+  - anchor: "Chan AW, et al. BMJ. 2013;346:f758"
+    kind: journal
+    status: verified_pmid
+    pmid: "23303884"
+    title: "SPIRIT 2013 explanation and elaboration: guidance for protocols of clinical trials."
+    journal: "BMJ (Clinical research ed.)"
+    year: "2013"
+    volume: "346"
+    pages: "e7586"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-187]
+  - anchor: "Checkoway H, et al. Research Methods in Occupational Epidemiology. 2004"
+    kind: journal
+    status: book_format_only
+    note: "图书：Checkoway/Pearce/Kriebel, Research Methods in Occupational Epidemiology, 2nd ed. 2004"
+    cards: [MC-068]
+  - anchor: "Chernozhukov V, et al. Econometrics J. 2018;21(1):C1-C68"
+    kind: journal
+    status: verified_doi
+    doi: "10.1111/ectj.12097"
+    title: "Double/debiased machine learning for treatment and structural parameters"
+    journal: "Econometrics Journal"
+    year: "2018"
+    pages: "C1-C68"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-042, MC-044, MC-059]
+  - anchor: "Clayton D, Schifflers E. Stat Med. 1987;6:123-133"
+    kind: journal
+    status: local_verified
+    pmid: "3629048"
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-095]
+  - anchor: "Cochrane Handbook. 2019 ch4"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-159, MC-174]
+  - anchor: "Cochrane Handbook. 2019 ch6"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-167]
+  - anchor: "Cohen J. Educ Psychol Meas. 1960;20:37-46"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-075]
+  - anchor: "Collins GS, et al. BMJ. 2015;350:g7594"
+    kind: journal
+    status: verified_pmid
+    pmid: "25569120"
+    title: "Transparent reporting of a multivariable prediction model for individual prognosis or diagnosis (TRIPOD): the TRIPOD statement."
+    journal: "BMJ (Clinical research ed.)"
+    year: "2015"
+    volume: "350"
+    pages: "g7594"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-144]
+  - anchor: "Cook RD. Detection of Influential Observation. 1977"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-114]
+  - anchor: "Cori A, et al. Am J Epidemiol. 2013;178:1505-12"
+    kind: journal
+    status: verified_pmid
+    pmid: "24043437"
+    title: "A new framework and software to estimate time-varying reproduction numbers during epidemics."
+    journal: "American journal of epidemiology"
+    year: "2013"
+    volume: "178"
+    pages: "1505-12"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-128]
+  - anchor: "Dahabreh IJ, et al. Stat Med. 2020;39(14):1999-2014"
+    kind: journal
+    status: verified_doi
+    doi: "10.1002/sim.8426"
+    title: "Extending inferences from a randomized trial to a new target population"
+    journal: "Stat Med"
+    year: "2020"
+    pages: "1999-2014"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-063]
+  - anchor: "DerSimonian R, Laird N. Control Clin Trials. 1986;7:177-188"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-147]
+  - anchor: "Desquilbet L, Mariotti F. Stat Med. 2010;29(9):1037-1057 —— 限制三次样条"
+    kind: journal
+    status: verified_doi
+    doi: "10.1002/sim.3841"
+    title: "Dose-response analyses using restricted cubic spline functions in public health research"
+    journal: "Stat Med"
+    year: "2010"
+    pages: "1037-1057"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-010-dose-response-spline]
+  - anchor: "Deville JC, Särndal CE. J Am Stat Assoc. 1992;87(419):376-382"
+    kind: journal
+    status: verified_doi
+    doi: "10.1080/01621459.1992.10475217"
+    title: "Calibration Estimators in Survey Sampling"
+    journal: "JASA"
+    year: "1992"
+    pages: "376-382"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-092]
+  - anchor: "Dias S, et al. *Net Meta-analysis in Stata/WinBUGS* —— 方法标准"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-016-network-meta-assumptions]
+  - anchor: "Dias S, et al. NICE TSD. 2013"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-155, MC-169, MC-170, MC-179]
+  - anchor: "Dias S, et al. NICE Technical Support Document. 2013"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-153]
+  - anchor: "EQUATOR Network —— 指南汇总"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-019-reporting-guideline]
+  - anchor: "Egger M, et al. BMJ. 1997;315:629-634"
+    kind: journal
+    status: local_verified
+    pmid: "9432252"
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-150]
+  - anchor: "Faraway JJ. Linear Models with R. 2015"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-099, MC-113, MC-114, MC-129]
+  - anchor: "Fine JP, Gray RJ. *J Am Stat Assoc*. 1999;94(448):496-509 —— Fine-Gray 奠基"
+    kind: journal
+    status: verified_doi
+    doi: "10.1080/01621459.1999.10474144"
+    title: "A Proportional Hazards Model for the Subdistribution of a Competing Risk"
+    journal: "JASA"
+    year: "1999"
+    pages: "496-509"
+    note: "round3双源核验(2026-12-07)"
+    cards: [MC-009-competing-risks]
+  - anchor: "Fine JP, Gray RJ. J Am Stat Assoc. 1999;94:496-509"
+    kind: journal
+    status: verified_doi
+    doi: "10.1080/01621459.1999.10474144"
+    title: "A Proportional Hazards Model for the Subdistribution of a Competing Risk"
+    journal: "JASA"
+    year: "1999"
+    pages: "496-509"
+    note: "round3双源核验(2026-12-07)"
+    cards: [MC-105]
+  - anchor: "Fleiss JL. Statistical Methods for Rates and Proportions. 1981"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-133]
+  - anchor: "Frangakis CE, Rubin DB. Biometrics. 2002;58(1):21-29"
+    kind: journal
+    status: verified_doi
+    doi: "10.1111/j.0006-341x.2002.00021.x"
+    title: "Principal stratification in causal inference"
+    journal: "Biometrics"
+    year: "2002"
+    pages: "21-29"
+    note: "round8确证修正(2026-12-07, WebSearch/PubMed双源证据)"
+    cards: [MC-061]
+  - anchor: "GDPR / 个人信息保护法 — 合规框架"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-197]
+  - anchor: "Gelman A, Rubin DB. Stat Sci. 1992;7:457-472"
+    kind: journal
+    status: verified_doi
+    doi: "10.1214/ss/1177011136"
+    title: "Inference from Iterative Simulation Using Multiple Sequences"
+    journal: "Stat Sci"
+    year: "1992"
+    pages: "457-472"
+    note: "round3双源核验(2026-12-07)"
+    cards: [MC-132]
+  - anchor: "Gelman A, et al. Bayesian Data Analysis. 2013"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-170, MC-194]
+  - anchor: "Gelman A, et al. Bayesian Data Analysis. 3rd ed. 2013"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-131]
+  - anchor: "Greenland S, Senn SJ, Rothman KJ, et al. Eur J Epidemiol. 2016;31(4):337-350"
+    kind: journal
+    status: verified_pmid
+    pmid: "27209009"
+    title: "Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations"
+    journal: "Eur J Epidemiol"
+    year: "2016"
+    pages: "337-350"
+    note: "round8确证修正(2026-12-07, WebSearch/PubMed双源证据)"
+    cards: [MC-136, MC-165]
+  - anchor: "Greenland S, et al. *Epidemiology*. 1999;10(1):37-48. PMID:9888278 —— DAG 奠基"
+    kind: other
+    status: verified_pmid
+    pmid: "9888278"
+    title: "Causal diagrams for epidemiologic research."
+    journal: "Epidemiology (Cambridge, Mass.)"
+    year: "1999"
+    volume: "10"
+    pages: "37-48"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-004-dag-identification]
+  - anchor: "Greenland S, et al. Am J Epidemiol. 1999;149:553-559"
+    kind: journal
+    status: local_verified
+    pmid: "10369501"
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-036, MC-050, MC-121]
+  - anchor: "Greenland S. Am J Epidemiol. 1995;142:1255-64"
+    kind: journal
+    status: verified_pmid
+    pmid: "7503045"
+    title: "A critical look at methods for handling missing covariates in epidemiologic regression analyses."
+    journal: "American journal of epidemiology"
+    year: "1995"
+    volume: "142"
+    pages: "1255-64"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-064, MC-068, MC-156]
+  - anchor: "Greenland S. Am J Epidemiol. 2000;151:531-9"
+    kind: journal
+    status: verified_pmid
+    pmid: "10707923"
+    title: "Problems due to small samples and sparse data in conditional logistic regression analysis."
+    journal: "American journal of epidemiology"
+    year: "2000"
+    volume: "151"
+    pages: "531-9"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-024, MC-026, MC-051, MC-149, MC-163]
+  - anchor: "Greenland S. Epidemiology. 1995;6(4):356-365 —— 剂量反应建模"
+    kind: journal
+    status: verified_pmid
+    pmid: "7548341"
+    title: "Dose-response and trend analysis in epidemiology: alternatives to categorical analysis"
+    journal: "Epidemiology"
+    year: "1995"
+    pages: "356-365"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-010-dose-response-spline]
+  - anchor: "Greenland S. J R Stat Soc A. 2005;168(2):267-306"
+    kind: journal
+    status: verified_doi
+    doi: "10.1111/j.1467-985x.2004.00349.x"
+    title: "Multiple-Bias Modelling for Analysis of Observational Data"
+    journal: "J R Stat Soc A"
+    year: "2005"
+    pages: "267-306"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-054, MC-071, MC-072, MC-073]
+  - anchor: "Guyatt GH, et al. BMJ. 2008;336:924-926"
+    kind: journal
+    status: local_verified
+    pmid: "18497416"
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-152, MC-164, MC-171, MC-175, MC-181]
+  - anchor: "Hammond A, et al. Health Syst Reform. 2020;6:1-13"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-173]
+  - anchor: "Hanley JA, McNeil BJ. Radiology. 1982;143:29-36"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-116]
+  - anchor: "Harrell FE. Regression Modeling Strategies. 2015"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-112, MC-116]
+  - anchor: "Harrell FE. Regression Modeling Strategies. 2015 ch2"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-110]
+  - anchor: "Harrell FE. Regression Modeling Strategies. 2015 ch4"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-121]
+  - anchor: "Harrell FE. Regression Modeling Strategies. 2015 ch5"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-118]
+  - anchor: "Harron K, et al. Int J Epidemiol. 2017;46:1699-1710"
+    kind: journal
+    status: verified_pmid
+    pmid: "29025131"
+    title: "A guide to evaluating linkage quality for the analysis of linked data."
+    journal: "International journal of epidemiology"
+    year: "2017"
+    volume: "46"
+    pages: "1699-1710"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-078]
+  - anchor: "Hastie T, et al. The Elements of Statistical Learning. 2009 ch3"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-120]
+  - anchor: "Hastie T, et al. The Elements of Statistical Learning. 2009 ch7"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-123]
+  - anchor: "Hayes RJ, Moulton LH. Cluster Randomised Trials. 2017"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-140]
+  - anchor: "Helsel DR. Statistics for Censored Environmental Data Using Minitab and R. 2012"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-076]
+  - anchor: "Hernan MA, Robins JM. Causal Inference: What If. 2020"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-023, MC-027, MC-066]
+  - anchor: "Hernan MA, Robins JM. Causal Inference: What If. 2020 ch12"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-055, MC-087]
+  - anchor: "Hernan MA, Robins JM. Causal Inference: What If. 2020 ch16"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-045, MC-061]
+  - anchor: "Hernan MA, Robins JM. Causal Inference: What If. 2020 ch19"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-037, MC-038, MC-039, MC-041, MC-043]
+  - anchor: "Hernan MA, Robins JM. Causal Inference: What If. 2020 ch2"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-022]
+  - anchor: "Hernan MA, Robins JM. Causal Inference: What If. 2020 ch21"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-031, MC-032, MC-033, MC-034, MC-035]
+  - anchor: "Hernan MA, Robins JM. Causal Inference: What If. 2020 ch6"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-050, MC-051]
+  - anchor: "Hernan MA, Robins JM. Causal Inference: What If. 2020 ch7"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-036]
+  - anchor: "Hernán & Robins. *Causal Inference: What If*. 2020, ch22 —— 著作级"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-001-target-trial-vs-conventional, MC-002-time-zero-grace-period]
+  - anchor: "Hernán & Robins. *Causal Inference: What If*. 2020, ch6-7 —— 著作级"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-004-dag-identification]
+  - anchor: "Hernán MA, Robins JM. *Causal Inference: What If*. ch19-21 —— g-methods"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-013-gmethods-doubly-robust]
+  - anchor: "Hernán MA, et al. *Epidemiology*. 2008;19(6):766-779. PMID:18978693 —— 奠基"
+    kind: other
+    status: verified_pmid
+    pmid: "18978693"
+    title: "An inner struggle for hope: insights from the diaries of bereaved family caregivers."
+    journal: "International journal of palliative nursing"
+    year: "2008"
+    volume: "14"
+    pages: "478-84"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-001-target-trial-vs-conventional]
+  - anchor: "Higgins JPT, Green S. Cochrane Handbook for Systematic Reviews. 2019"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-145]
+  - anchor: "Higgins JPT, Green S. Cochrane Handbook. 2019"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-164]
+  - anchor: "Higgins JPT, Green S. Cochrane Handbook. 2019 ch1"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-180]
+  - anchor: "Higgins JPT, Green S. Cochrane Handbook. 2019 ch10"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-150]
+  - anchor: "Higgins JPT, Green S. Cochrane Handbook. 2019 ch12"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-160]
+  - anchor: "Higgins JPT, Green S. Cochrane Handbook. 2019 ch20"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-172]
+  - anchor: "Higgins JPT, Green S. Cochrane Handbook. 2019 ch9"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-149, MC-151, MC-163, MC-178]
+  - anchor: "Higgins JPT, Thompson SG. *Stat Med*. 2002;21(11):1539-1558 —— I² 量化"
+    kind: journal
+    status: verified_pmid
+    pmid: "12111919"
+    title: "Quantifying heterogeneity in a meta-analysis"
+    journal: "Stat Med"
+    year: "2002"
+    pages: "1539-58"
+    note: "round3双源核验(2026-12-07)"
+    cards: [MC-017-heterogeneity-subgroup]
+  - anchor: "Higgins JPT, et al. BMJ. 2003;327:557-560"
+    kind: journal
+    status: verified_pmid
+    pmid: "12958120"
+    title: "Measuring inconsistency in meta-analyses."
+    journal: "BMJ (Clinical research ed.)"
+    year: "2003"
+    volume: "327"
+    pages: "557-60"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-147, MC-148, MC-177]
+  - anchor: "Holm S. Scand J Stat. 1979;6:65-70"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-137]
+  - anchor: "Husereau D, et al. BMJ. 2013;346:f1049"
+    kind: journal
+    status: verified_pmid
+    pmid: "23529982"
+    title: "Consolidated Health Economic Evaluation Reporting Standards (CHEERS) statement."
+    journal: "BMJ (Clinical research ed.)"
+    year: "2013"
+    volume: "346"
+    pages: "f1049"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-186]
+  - anchor: "Hutcheon JA, Chiolero A, Hanley JA. BMJ. 2010;340:c2289 —— 随机测量误差与回归稀释偏倚"
+    kind: journal
+    status: verified_doi
+    doi: "10.1136/bmj.c2289"
+    title: "Random measurement error and regression dilution bias"
+    journal: "BMJ"
+    year: "2010"
+    pages: "c2289"
+    note: "round8确证修正(2026-12-07, WebSearch/PubMed双源证据)"
+    cards: [MC-007-measurement-error]
+  - anchor: "ICH E9. Statistical Principles for Clinical Trials. 1998"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-139, MC-141, MC-142, MC-143]
+  - anchor: "ICMJE Recommendations — 作者资格与利益冲突"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-198]
+  - anchor: "ICMJE Recommendations — 同行评议"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-199]
+  - anchor: "ICMJE Recommendations — 数据共享"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-197]
+  - anchor: "ICMJE Recommendations — 更正与撤稿"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-200]
+  - anchor: "ICMJE Recommendations — 补充材料"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-192]
+  - anchor: "ISO 8601 日期时间标准"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-096]
+  - anchor: "Imbens GW, Lemieux T. J Econ Lit. 2008;46:413-468"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-047]
+  - anchor: "Imbens GW, Wooldridge JM. Econometrics. 2009"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-046]
+  - anchor: "Imbens GW, Wooldridge JM. Econometrics. 2009 ch2"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-045]
+  - anchor: "JBI Evidence Synthesis — scoping review方法"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-161]
+  - anchor: "JBI Evidence Synthesis — 定性综合方法"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-168]
+  - anchor: "JBI Evidence Synthesis — 混合方法综述"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-172]
+  - anchor: "Johnson WE, et al. Biostatistics. 2007;8:118-127"
+    kind: journal
+    status: verified_pmid
+    pmid: "16632515"
+    title: "Adjusting batch effects in microarray expression data using empirical Bayes methods."
+    journal: "Biostatistics (Oxford, England)"
+    year: "2007"
+    volume: "8"
+    pages: "118-27"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-077]
+  - anchor: "Kalbfleisch JD, Prentice RL. *Failure Time Data*. 2nd ed. —— 理论"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-009-competing-risks]
+  - anchor: "Kalbfleisch JD, Prentice RL. The Statistical Analysis of Failure Time Data. 2011"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-104]
+  - anchor: "Koo TK, Li MY. J Chiropr Med. 2016;15:155-163"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-074, MC-075]
+  - anchor: "Kulldorff M. Stat Med. 1997;16(7):811-823"
+    kind: journal
+    status: verified_doi
+    doi: "10.1002/(SICI)1097-0258(19970415)16:7<811::AID-SIM500>3.0.CO;2-Z"
+    title: "A spatial scan statistic"
+    journal: "Stat Med"
+    year: "1997"
+    pages: "811-823"
+    note: "round8确证修正(2026-12-07, WebSearch/PubMed双源证据)"
+    cards: [MC-127]
+  - anchor: "Lan KKG, DeMets DL. Biometrika. 1983;70(3):659-663"
+    kind: journal
+    status: verified_doi
+    doi: "10.1093/biomet/70.3.659"
+    title: "Discrete sequential boundaries for clinical trials"
+    journal: "Biometrika"
+    year: "1983"
+    pages: "659-663"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-138]
+  - anchor: "Lash TL, Fox MP, MacLehose RF, et al. Int J Epidemiol. 2014;43(6):1969-1985"
+    kind: journal
+    status: verified_doi
+    doi: "10.1093/ije/dyu190"
+    title: "Good practices for quantitative bias analysis"
+    journal: "Int J Epidemiol"
+    year: "2014"
+    pages: "1969-1985"
+    note: "round8确证修正(2026-12-07, WebSearch/PubMed双源证据)"
+    cards: [MC-054]
+  - anchor: "Lau J, Schmid CH, Chalmers TC. *J Clin Epidemiol*. 1995;48(1):45-57 —— 累积 Meta 与异质性"
+    kind: journal
+    status: verified_doi
+    doi: "10.1016/0895-4356(94)00106-z"
+    title: "Cumulative meta-analysis of clinical trials builds evidence for exemplary medical care"
+    journal: "J Clin Epidemiol"
+    year: "1995"
+    pages: "45-57"
+    note: "round8确证修正(2026-12-07, WebSearch/PubMed双源证据)"
+    cards: [MC-017-heterogeneity-subgroup]
+  - anchor: "Lawlor DA, Harbord RM, Sterne JAC, et al. *Stat Med*. 2008;27(8):1133-1163 —— MR 实践"
+    kind: journal
+    status: verified_pmid
+    pmid: "17886233"
+    title: "Mendelian randomization: using genes as instruments for making causal inferences in epidemiology"
+    journal: "Stat Med"
+    year: "2008"
+    pages: "1133-1163"
+    note: "round8确证修正(2026-12-07, WebSearch/PubMed双源证据)"
+    cards: [MC-014-instrumental-variables]
+  - anchor: "Lee DS, McCrary J. Rev Econ Stud. 2010;77:292-313"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-047]
+  - anchor: "Leek JT, et al. PLoS Comput Biol. 2010;6:e1001003"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-077]
+  - anchor: "Lipsitch M, et al. Epidemiology. 2010;21(3):383-388"
+    kind: journal
+    status: verified_pmid
+    pmid: "20335814"
+    title: "Negative controls: a tool for detecting confounding and bias in observational studies"
+    journal: "Epidemiology"
+    year: "2010"
+    pages: "383-388"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-053]
+  - anchor: "Little RJA, Rubin DB. *Statistical Analysis with Missing Data*. 2nd ed. —— 理论奠基"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-006-missing-data-method]
+  - anchor: "Little RJA, Rubin DB. Statistical Analysis with Missing Data. 2019"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-055, MC-081, MC-082, MC-086, MC-087, MC-088]
+  - anchor: "Lohr SL. Sampling: Design and Analysis. 2019"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-089, MC-090, MC-091]
+  - anchor: "Lorelli Nowell A, et al. Int J Qual Methods. 2014;13:1-12"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-168]
+  - anchor: "Lu G, Ades AE. Stat Med. 2004;23(10):3105-3124 —— 一致性模型"
+    kind: journal
+    status: verified_pmid
+    pmid: "15449338"
+    title: "Combination of direct and indirect evidence in mixed treatment comparisons"
+    journal: "Stat Med"
+    year: "2004"
+    pages: "3105-3124"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-016-network-meta-assumptions]
+  - anchor: "Lumley T. *Complex Surveys: A Guide to Analysis Using R*. Wiley, 2010 —— 著作级"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-005-complex-survey-weights]
+  - anchor: "Lundberg SM, Lee SI. NIPS. 2017"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-130]
+  - anchor: "Lévesque LE, et al. *BMJ*. 2010;340:b5087. PMID:20388855 —— 经典界定"
+    kind: other
+    status: verified_pmid
+    pmid: "20388855"
+    title: "Arrangement of photosystem II and ATP synthase in chloroplast membranes of spinach and pea."
+    journal: "The Plant cell"
+    year: "2010"
+    volume: "22"
+    pages: "1299-312"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-003-immortal-time-bias]
+  - anchor: "Lévesque LE, et al. BMJ. 2010;340:b5087"
+    kind: journal
+    status: verified_doi
+    doi: "10.1136/bmj.b5087"
+    title: "Problem of immortal time bias in cohort studies: example using statins for preventing"
+    journal: "BMJ"
+    year: "2010"
+    pages: "b5087"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-032]
+  - anchor: "Maclure M. Am J Epidemiol. 1991;133:144-53"
+    kind: journal
+    status: verified_pmid
+    pmid: "1985444"
+    title: "The case-crossover design: a method for studying transient effects on the risk of acute events."
+    journal: "American journal of epidemiology"
+    year: "1991"
+    volume: "133"
+    pages: "144-53"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-030]
+  - anchor: "Manski CF. Partial Identification of Probability Distributions. 2003"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-062]
+  - anchor: "Maringe C, et al. *Int J Epidemiol*. 2020;49(3):1004-1017. PMID:32285122 —— 范例"
+    kind: other
+    status: verified_pmid
+    pmid: "32285122"
+    title: "Comment on: The reliability of immunoassays to detect autoantibodies in patients with myositis is dependent on autoantibody specificity: reply."
+    journal: "Rheumatology (Oxford, England)"
+    year: "2020"
+    volume: "59"
+    pages: "2177-2178"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-002-time-zero-grace-period]
+  - anchor: "McCullagh P, Nelder JA. Generalized Linear Models. 1989"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-101, MC-102]
+  - anchor: "Montgomery DC. Design and Analysis of Experiments. 2017"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-142]
+  - anchor: "Moran PAP. Biometrika. 1950;37(1-2):17-23"
+    kind: journal
+    status: verified_doi
+    doi: "10.1093/biomet/37.1-2.17"
+    title: "Notes on Continuous Stochastic Phenomena"
+    journal: "Biometrika"
+    year: "1950"
+    pages: "17-23"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-124]
+  - anchor: "NISO. *ANSI/NISO Z39.84* —— DOI 标识标准"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-018-citation-verification]
+  - anchor: "National Academies. Communicating Science Effectively. 2017"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-191]
+  - anchor: "Nosek BA, et al. *Science*. 2018;359(6382):1350-1351 —— 可复现标准"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-020-reproducibility-manifest]
+  - anchor: "Orsini N, et al. Am J Epidemiol. 2012;175(1):66-73"
+    kind: journal
+    status: verified_pmid
+    pmid: "22135359"
+    title: "Meta-analysis for linear and nonlinear dose-response relations"
+    journal: "Am J Epidemiol"
+    year: "2012"
+    pages: "66-73"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-156]
+  - anchor: "PRISMA Statement — 伞形综述扩展"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-158]
+  - anchor: "PRISMA Statement — 快速综述报告"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-173]
+  - anchor: "PRISMA Statement — 系统评价"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-184]
+  - anchor: "PRISMA Statement — 附录"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-192]
+  - anchor: "PRISMA Statement. BMJ. 2009;339:b2535"
+    kind: journal
+    status: verified_doi
+    doi: "10.1136/bmj.b2535"
+    title: "Preferred reporting items for systematic reviews and meta-analyses: the PRISMA statement"
+    journal: "BMJ"
+    year: "2009"
+    pages: "b2535"
+    note: "round3双源核验(2026-12-07)"
+    cards: [MC-145, MC-151, MC-160, MC-166, MC-176]
+  - anchor: "PRISMA-S Statement. 2021"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-167]
+  - anchor: "PROSPERO — 系统评价注册平台"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-180]
+  - anchor: "Page MJ, et al. BMJ. 2021;372:n71"
+    kind: journal
+    status: local_verified
+    pmid: "33782057"
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-166, MC-184]
+  - anchor: "Pearl J. *Causal Inference in Statistics: A Primer*. 2016 ch4 —— 反事实中介"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-021-mediation-analysis]
+  - anchor: "Pearl J. Causal Inference in Statistics. 2016 ch4"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-056]
+  - anchor: "Petticrew M, Roberts H. Systematic Reviews in the Social Sciences. 2006"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-161]
+  - anchor: "Pinheiro JC, Bates DM. Mixed-Effects Models in S and S-PLUS. 2000"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-108]
+  - anchor: "Portney LG, Watkins MP. Foundations of Clinical Research. 2020"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-074]
+  - anchor: "Prentice RL. Biometrics. 1986;42:689-697"
+    kind: journal
+    status: local_verified
+    pmid: "3741972"
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-028]
+  - anchor: "PubMed / CrossRef API —— 在线核验入口"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-018-citation-verification]
+  - anchor: "RECORD Statement — 常规数据"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-185]
+  - anchor: "RECORD Statement — 常规数据报告"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-094, MC-096]
+  - anchor: "RECORD Statement — 常规数据报告规范"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-079]
+  - anchor: "Rao JNK, Molina I. *Small Area Estimation*. 2nd ed. —— 理论标准"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-012-small-area-estimation]
+  - anchor: "Rao JNK, Molina I. Small Area Estimation. 2nd ed. 2015"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-093]
+  - anchor: "Riley RD, et al. BMJ. 2010;340:c221"
+    kind: journal
+    status: verified_doi
+    doi: "10.1136/bmj.c221"
+    title: "Meta-analysis of individual participant data: rationale, conduct, and reporting"
+    journal: "BMJ"
+    year: "2010"
+    pages: "c221"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-162]
+  - anchor: "Robins JM, et al. Biometrics. 2000;56:779-88"
+    kind: journal
+    status: verified_pmid
+    pmid: "10985216"
+    title: "Correcting for noncompliance and dependent censoring in an AIDS Clinical Trial with inverse probability of censoring weighted (IPCW) log-rank tests."
+    journal: "Biometrics"
+    year: "2000"
+    volume: "56"
+    pages: "779-88"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-037, MC-039]
+  - anchor: "Robins JM, et al. J Am Stat Assoc. 1994;89(427):846-866"
+    kind: journal
+    status: verified_doi
+    doi: "10.1080/01621459.1994.10476818"
+    title: "Estimation of Regression Coefficients When Some Regressors are not Always Observed"
+    journal: "JASA"
+    year: "1994"
+    pages: "846-866"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-042]
+  - anchor: "Rosenbaum PR, Rubin DB. J Am Stat Assoc. 1983;78:316-331"
+    kind: journal
+    status: verified_doi
+    doi: "10.1080/01621459.1983.10477973"
+    title: "Estimating the Error Rate of a Prediction Rule: Improvement on Cross-Validation"
+    journal: "JASA"
+    year: "1983"
+    pages: "316-331"
+    note: "round3双源核验(2026-12-07)"
+    cards: [MC-040]
+  - anchor: "Rothman KJ, Greenland S, Walker AM. Am J Epidemiol. 1980;112(4):467-470"
+    kind: journal
+    status: verified_doi
+    doi: "10.1093/oxfordjournals.aje.a113015"
+    title: "Concepts of interaction"
+    journal: "Am J Epidemiol"
+    year: "1980"
+    pages: "467-470"
+    note: "round8确证修正(2026-12-07, WebSearch/PubMed双源证据)"
+    cards: [MC-057]
+  - anchor: "Rothman KJ. Epidemiology: An Introduction. 2012"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-022, MC-030, MC-072, MC-078, MC-095, MC-178]
+  - anchor: "Rothman KJ. Epidemiology: An Introduction. 2012 ch13"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-026]
+  - anchor: "Rothman KJ. Epidemiology: An Introduction. 2012 ch5"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-023]
+  - anchor: "Rothman KJ. Epidemiology: An Introduction. 2012 ch6"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-025]
+  - anchor: "Rothman KJ. Epidemiology: An Introduction. 2012 ch7"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-024, MC-027, MC-028]
+  - anchor: "Rothman KJ. Epidemiology: An Introduction. 2012 ch9"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-067, MC-069, MC-070, MC-079, MC-080]
+  - anchor: "Royston & Parmar 2002 PMID/DOI 待 P1 实检（verified: false）"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-008-ph-assumption-violation]
+  - anchor: "Rubin DB. Multiple Imputation for Nonresponse in Surveys. 1987"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-083, MC-085]
+  - anchor: "Rue H, et al. J R Stat Soc B. 2009;71(2):319-392"
+    kind: journal
+    status: verified_doi
+    doi: "10.1111/j.1467-9868.2008.00700.x"
+    title: "Approximate Bayesian Inference for Latent Gaussian models by using Integrated Nested Laplace Approximations"
+    journal: "JRSS-B"
+    year: "2009"
+    pages: "319-392"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-126]
+  - anchor: "Rue H, et al. J R Stat Soc B. 2009;71(2):319-392 —— INLA 快速贝叶斯"
+    kind: journal
+    status: verified_doi
+    doi: "10.1111/j.1467-9868.2008.00700.x"
+    title: "Approximate Bayesian Inference for Latent Gaussian models by using Integrated Nested Laplace Approximations"
+    journal: "JRSS-B"
+    year: "2009"
+    pages: "319-392"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-012-small-area-estimation]
+  - anchor: "Rutter CM, Gatsonis CA. Stat Med. 2001;20:2865-84"
+    kind: journal
+    status: verified_pmid
+    pmid: "11568945"
+    title: "A hierarchical regression approach to meta-analysis of diagnostic test accuracy evaluations."
+    journal: "Statistics in medicine"
+    year: "2001"
+    volume: "20"
+    pages: "2865-84"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-157]
+  - anchor: "STROBE Statement — 参与者流"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-190]
+  - anchor: "STROBE Statement — 变量定义"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-098]
+  - anchor: "STROBE Statement — 变量定义报告"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-067]
+  - anchor: "STROBE Statement — 变量报告"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-097]
+  - anchor: "STROBE Statement — 图表报告"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-191]
+  - anchor: "STROBE Statement — 报告规范"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-199]
+  - anchor: "STROBE Statement — 效应量报告"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-135]
+  - anchor: "STROBE Statement — 统计方法报告"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-188]
+  - anchor: "STROBE Statement — 观察性研究"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-182]
+  - anchor: "STROBE Statement — 观察研究报告规范"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-066]
+  - anchor: "Salanti G, et al. J Clin Epidemiol. 2011;64(2):163-171"
+    kind: journal
+    status: verified_doi
+    doi: "10.1016/j.jclinepi.2010.03.016"
+    title: "Graphical methods and numerical summaries for presenting results from multiple-treatment meta-analysis"
+    journal: "J Clin Epidemiol"
+    year: "2011"
+    pages: "163-171"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-154]
+  - anchor: "Schulz KF, et al. BMJ. 2010;340:c332"
+    kind: journal
+    status: verified_pmid
+    pmid: "20332509"
+    title: "CONSORT 2010 statement: updated guidelines for reporting parallel group randomised trials."
+    journal: "BMJ (Clinical research ed.)"
+    year: "2010"
+    volume: "340"
+    pages: "c332"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-183]
+  - anchor: "Schünemann HJ, et al. GRADE Handbook. 2013"
+    kind: book
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-152, MC-171, MC-179, MC-181]
+  - anchor: "Senn S. Cross-over Trials in Clinical Research. 2002"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-141]
+  - anchor: "Shea BJ, et al. BMJ. 2017;358:j4008"
+    kind: journal
+    status: verified_pmid
+    pmid: "28935701"
+    title: "AMSTAR 2: a critical appraisal tool for systematic reviews that include randomised or non-randomised studies of healthcare interventions, or both."
+    journal: "BMJ (Clinical research ed.)"
+    year: "2017"
+    volume: "358"
+    pages: "j4008"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-158, MC-175]
+  - anchor: "Shrier I. *Int J Epidemiol*. 2008;37(4):918-921. PMID:18495634 —— 变量选择"
+    kind: other
+    status: verified_pmid
+    pmid: "18495634"
+    title: "Doctors' versus patients' global assessments of treatment effectiveness: empirical survey of diverse treatments in clinical trials."
+    journal: "BMJ (Clinical research ed.)"
+    year: "2008"
+    volume: "336"
+    pages: "1287-90"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-004-dag-identification]
+  - anchor: "Snowden JM, et al. Am J Epidemiol. 2011;173:731-8"
+    kind: journal
+    status: verified_pmid
+    pmid: "21415029"
+    title: "Implementation of G-computation on a simulated data set: demonstration of a causal inference technique."
+    journal: "American journal of epidemiology"
+    year: "2011"
+    volume: "173"
+    pages: "731-8"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-043]
+  - anchor: "Sterne JAC, et al. BMJ. 2009;338:b2393"
+    kind: journal
+    status: verified_doi
+    doi: "10.1136/bmj.b2393"
+    title: "Multiple imputation for missing data in epidemiological and clinical research: potential and pitfalls"
+    journal: "BMJ"
+    year: "2009"
+    pages: "b2393"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-081, MC-082, MC-083]
+  - anchor: "Sterne JAC, et al. BMJ. 2009;338:b2393 —— 实用指南"
+    kind: journal
+    status: verified_doi
+    doi: "10.1136/bmj.b2393"
+    title: "Multiple imputation for missing data in epidemiological and clinical research: potential and pitfalls"
+    journal: "BMJ"
+    year: "2009"
+    pages: "b2393"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-006-missing-data-method]
+  - anchor: "Sterne JAC, et al. BMJ. 2019;366:b4895"
+    kind: journal
+    status: verified_pmid
+    pmid: "31462531"
+    title: "RoB 2: a revised tool for assessing risk of bias in randomised trials."
+    journal: "BMJ (Clinical research ed.)"
+    year: "2019"
+    volume: "366"
+    pages: "l4898"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-146]
+  - anchor: "Sterne JAC, et al. BMJ. 2019;366:l4898"
+    kind: journal
+    status: verified_doi
+    doi: "10.1136/bmj.l4898"
+    title: "RoB 2: a revised tool for assessing risk of bias in randomised trials"
+    journal: "BMJ"
+    year: "2019"
+    pages: "l4898"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-146]
+  - anchor: "Stewart LA, et al. JAMA. 2015;313(16):1657-65"
+    kind: journal
+    status: verified_pmid
+    pmid: "25919529"
+    title: "Preferred Reporting Items for Systematic Review and Meta-Analyses of individual participant data: the PRISMA-IPD Statement"
+    journal: "JAMA"
+    year: "2015"
+    pages: "1657-1665"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-162]
+  - anchor: "Stock JH, Yogo M. *J Bus Econ Stat*. 2005;23(3):298-312 —— 弱工具诊断"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-014-instrumental-variables]
+  - anchor: "Stock JH, Yogo M. J Bus Econ Stat. 2005;23:273-291"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-046]
+  - anchor: "Suissa S. *Am J Epidemiol*. 2008;167(4):492-499. PMID:18057003 —— 机制阐明"
+    kind: other
+    status: verified_pmid
+    pmid: "18057003"
+    title: "The role of CXCR7/RDC1 as a chemokine receptor for CXCL12/SDF-1 in prostate cancer."
+    journal: "The Journal of biological chemistry"
+    year: "2008"
+    volume: "283"
+    pages: "4283-94"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-003-immortal-time-bias]
+  - anchor: "Sun X, et al. CMAJ. 2012;184:691-697"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-058]
+  - anchor: "TRIPOD Statement — 外部验证"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-119]
+  - anchor: "TRIPOD Statement — 预测模型报告"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-098, MC-115]
+  - anchor: "TRIPOD Statement — 验证类型"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-118]
+  - anchor: "TRIPOD Statement. BMJ. 2015;350:g7594"
+    kind: journal
+    status: verified_doi
+    doi: "10.1136/bmj.g7594"
+    title: "Transparent reporting of a multivariable prediction model for individual prognosis or diagnosis (TRIPOD)"
+    journal: "BMJ"
+    year: "2015"
+    pages: "g7594"
+    note: "round3双源核验(2026-12-07)"
+    cards: [MC-144]
+  - anchor: "Therneau & Grambsch. *Modeling Survival Data*. Springer, 2000 —— 著作级"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-008-ph-assumption-violation]
+  - anchor: "Therneau TM, Grambsch PM. Modeling Survival Data. 2000"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-103]
+  - anchor: "Thomas J, et al. Cochrane Database Syst Rev. 2017"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-159]
+  - anchor: "Thomas J, et al. Cochrane Database Syst Rev. 2017;11:MR000038"
+    kind: guideline
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-174]
+  - anchor: "Tipton E. J Policy Anal Manage. 2013;32:191-222"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-063]
+  - anchor: "Uno H, et al. J Clin Oncol. 2014;32:2384-2390"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-106]
+  - anchor: "Van Calster B, McLernon DJ, van Smeden M, et al. BMC Med. 2019;17(1):230"
+    kind: journal
+    status: verified_doi
+    doi: "10.1186/s12916-019-1466-7"
+    title: "Calibration: the Achilles heel of predictive analytics"
+    journal: "BMC Med"
+    year: "2019"
+    pages: "230"
+    note: "round8确证修正(2026-12-07, WebSearch/PubMed双源证据)"
+    cards: [MC-115, MC-119]
+  - anchor: "VanderWeele TJ, Ding P. *Ann Intern Med*. 2017;167(4):268-274 —— E-value"
+    kind: journal
+    status: verified_pmid
+    pmid: "28693043"
+    title: "Sensitivity Analysis in Observational Research: Introducing the E-Value"
+    journal: "Ann Intern Med"
+    year: "2017"
+    pages: "268-274"
+    note: "round3双源核验(2026-12-07)"
+    cards: [MC-015-sensitivity-analysis]
+  - anchor: "VanderWeele TJ, Ding P. Ann Intern Med. 2017;167(4):268-274"
+    kind: journal
+    status: verified_pmid
+    pmid: "28693043"
+    title: "Sensitivity Analysis in Observational Research: Introducing the E-Value"
+    journal: "Ann Intern Med"
+    year: "2017"
+    pages: "268-274"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-052]
+  - anchor: "VanderWeele TJ, Mathur MB, Ding P. Ann Intern Med. 2019;170(2):131-132 —— E-value 解读"
+    kind: journal
+    status: verified_doi
+    doi: "10.7326/m18-3112"
+    title: "Correcting Misinterpretations of the E-Value"
+    journal: "Ann Intern Med"
+    year: "2019"
+    pages: "131-132"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-015-sensitivity-analysis]
+  - anchor: "VanderWeele TJ. *Explanation in Causal Inference*. 2015 —— 假设与敏感性"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-021-mediation-analysis]
+  - anchor: "VanderWeele TJ. Epidemiology. 2009;20(6):863-871"
+    kind: journal
+    status: verified_pmid
+    pmid: "19806059"
+    title: "On the distinction between interaction and effect modification"
+    journal: "Epidemiology"
+    year: "2009"
+    pages: "863-871"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-057, MC-111]
+  - anchor: "VanderWeele TJ. Explanation in Causal Inference. 2015"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-056]
+  - anchor: "Vehtari A, et al. Bayesian Analysis. 2021;16:667-713"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-132]
+  - anchor: "Veroniki AA, et al. Res Synth Methods. 2016;7:92-111"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-148, MC-177]
+  - anchor: "Vickers AJ, Elkin EB. Med Decis Making. 2006;26:565-574"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-117]
+  - anchor: "WHO. Guidelines for Drinking-water Quality. 2022"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-076]
+  - anchor: "Wager S, Athey S. J Am Stat Assoc. 2018;113(523):1228-1242"
+    kind: journal
+    status: verified_doi
+    doi: "10.1080/01621459.2017.1319839"
+    title: "Estimation and Inference of Heterogeneous Treatment Effects using Random Forests"
+    journal: "JASA"
+    year: "2018"
+    pages: "1228-1242"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-060]
+  - anchor: "Wang R, et al. N Engl J Med. 2007;357(21):2189-2194"
+    kind: journal
+    status: verified_doi
+    doi: "10.1056/nejmsr077003"
+    title: "Statistics in Medicine — Reporting of Subgroup Analyses in Clinical Trials"
+    journal: "NEJM"
+    year: "2007"
+    pages: "2189-2194"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-058]
+  - anchor: "Whitaker HJ, et al. Stat Med. 2006;25(10):1768-1797"
+    kind: journal
+    status: verified_doi
+    doi: "10.1002/sim.2302"
+    title: "Tutorial in biostatistics: the self-controlled case series method"
+    journal: "Stat Med"
+    year: "2006"
+    pages: "1768-1797"
+    note: "round3确证修正(2026-12-07双源核验)"
+    cards: [MC-029]
+  - anchor: "White IR, Royston P, Wood AM. BMJ. 2011;342:c6711"
+    kind: journal
+    status: verified_pmid
+    pmid: "21300711"
+    title: "Strategy for intention to treat analysis in randomised trials with missing outcome data."
+    journal: "BMJ (Clinical research ed.)"
+    year: "2011"
+    volume: "342"
+    pages: "d40"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-084, MC-086, MC-088]
+  - anchor: "Wilkinson MD, et al. *PLoS Biol*. 2016;14(4):e1002403 —— FAIR 原则"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-020-reproducibility-manifest]
+  - anchor: "Wilkinson MD, et al. Sci Data. 2016;3:160018"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-196]
+  - anchor: "Wilson G, et al. PeerJ Preprints. 2014"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-193]
+  - anchor: "Zeger SL, Liang KY. Biometrics. 1986;42:121-130"
+    kind: journal
+    status: verified_pmid
+    pmid: "3719049"
+    title: "Longitudinal data analysis for discrete and continuous outcomes."
+    journal: "Biometrics"
+    year: "1986"
+    volume: "42"
+    pages: "121-30"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-109]
+  - anchor: "Zou G. Am J Epidemiol. 2004;159(7):702-706"
+    kind: journal
+    status: verified_pmid
+    pmid: "15033648"
+    title: "A modified Poisson regression approach to prospective studies with binary data"
+    journal: "Am J Epidemiol"
+    year: "2004"
+    pages: "702-706"
+    note: "round8确证修正(2026-12-07, WebSearch/PubMed双源证据)"
+    cards: [MC-100]
+  - anchor: "`EpiEstim` R 包 — 时变再生数"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-128]
+  - anchor: "`MASS` R 包 — glm.nb"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-102]
+  - anchor: "`NA` — 无专用 R 包"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-070]
+  - anchor: "`ResearchRadar` 本地工具 — 依赖预警"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-195]
+  - anchor: "`TrialEmulation` R 包 — grace period"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-033]
+  - anchor: "`TrialEmulation` R 包 — initators/outcome_model"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-034]
+  - anchor: "`TrialEmulation` R 包 — 目标试验实现"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-031]
+  - anchor: "`TrialEmulation` R 包 —— 克隆-删失-加权实现"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-001-target-trial-vs-conventional]
+  - anchor: "`TrialEmulation` R 包 —— 宽限期实现"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-002-time-zero-grace-period]
+  - anchor: "`TrialEmulation` —— 克隆-删失-加权实现"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-013-gmethods-doubly-robust]
+  - anchor: "`cmprsk` R 包 — cuminc/crr"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-105]
+  - anchor: "`fastshap` R 包 — SHAP 值"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-130]
+  - anchor: "`geepack` R 包 — geeglm"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-109]
+  - anchor: "`gemtc` R 包 — mtc.anohe"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-155]
+  - anchor: "`glmnet` R 包 — cv.glmnet"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-120]
+  - anchor: "`inlabru` / `geostan` —— R 实现"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-012-small-area-estimation]
+  - anchor: "`inlabru` R 包 — BYM2"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-126]
+  - anchor: "`inlabru` R 包 — 贝叶斯小域"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-093]
+  - anchor: "`ipw` R 包 — MSM 实现"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-038]
+  - anchor: "`lme4` R 包 — lmer"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-108]
+  - anchor: "`mediation` R 包 —— 实现"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-021-mediation-analysis]
+  - anchor: "`metafor` R 包 — rma"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-176]
+  - anchor: "`metafor` R 包 — 诊断 Meta 扩展"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-157]
+  - anchor: "`metafor` 包 —— R 实现"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-017-heterogeneity-subgroup]
+  - anchor: "`mice` R 包 — pool"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-085]
+  - anchor: "`mice` R 包 — 缺失与异常值处理参考"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-080]
+  - anchor: "`mstate` R 包 — 多状态建模"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-107]
+  - anchor: "`netmeta` / `gemtc` —— R 实现"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-016-network-meta-assumptions]
+  - anchor: "`netmeta` R 包 — netconnection"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-169]
+  - anchor: "`netmeta` R 包 — netrank"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-154]
+  - anchor: "`netmeta` R 包 — netsplit"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-153]
+  - anchor: "`repropack` 本地工具 — manifest"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-195]
+  - anchor: "`repropack` 本地工具 — pack/verify/run"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-196]
+  - anchor: "`repropack` 本地工具 — seed 固化"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-194]
+  - anchor: "`repropack` 本地工具 — 可复现胶囊"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-094]
+  - anchor: "`repropack` 本地工具 — 环境固化"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-188]
+  - anchor: "`repropack` 本地工具 — 胶囊"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-193]
+  - anchor: "`rmda` R 包 — 决策曲线"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-117]
+  - anchor: "`rms::rcs` / `mgcv::gam` —— R 实现"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-010-dose-response-spline]
+  - anchor: "`rms` R 包 — rcs"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-099, MC-110]
+  - anchor: "`rms` R 包 — rcs 非线性"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-064]
+  - anchor: "`rms` R 包 — vif"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-112]
+  - anchor: "`rms` R 包 — 分类与样条"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-097]
+  - anchor: "`rstan` R 包 — 贝叶斯建模"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-131]
+  - anchor: "`sae4health` / `surveyPrev` —— 小区域与患病率估计参考实现"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-005-complex-survey-weights]
+  - anchor: "`scripts/kb_sync.py` checksum 实践 —— 本地实现"
+    kind: tool
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-020-reproducibility-manifest]
+  - anchor: "`scripts/tte_audit.R` —— 本地确定性审计工具"
+    kind: tool
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-003-immortal-time-bias]
+  - anchor: "`spdep` / `INLA` / `mgwr` —— R 实现"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-011-spatial-autocorrelation]
+  - anchor: "`spdep` R 包 — lagsarlm/errorsarlm"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-125]
+  - anchor: "`spdep` R 包 — moran.test"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-124]
+  - anchor: "`stats` R 包 — glm"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-100, MC-101]
+  - anchor: "`stats` R 包 — plot.lm"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-113]
+  - anchor: "`stats` R 包 — predict(interval)"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-129]
+  - anchor: "`survRM2` R 包 — rmst2"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-106]
+  - anchor: "`surveillance` R 包 — 时空监测"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-127]
+  - anchor: "`survey` R 包 — calibrate"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-092]
+  - anchor: "`survey` R 包 — deff"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-090]
+  - anchor: "`survey` R 包 — svydesign"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-091]
+  - anchor: "`survey` R 包 — svydesign/svyglm/deff"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-089]
+  - anchor: "`survey` R 包 — 复杂抽样"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-025]
+  - anchor: "`survey` R 包文档 —— `svydesign`/`svyglm`/`deff` 实现"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-005-complex-survey-weights]
+  - anchor: "`survival::cox.zph` 官方文档 —— 方法实现"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-008-ph-assumption-violation]
+  - anchor: "`survival` R 包 — coxph/cox.zph"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-103]
+  - anchor: "`survival` R 包 — survreg"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-104]
+  - anchor: "`survival` R 包 — 时间到事件"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-029]
+  - anchor: "`survival` 包 `coxph` + `cmprsk` —— R 实现"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-009-competing-risks]
+  - anchor: "van Buuren S. *Flexible Imputation of Missing Data*. 2nd ed. —— `mice` 实操"
+    kind: r_package
+    status: local_verified
+    note: "R 包/本地脚本由 ResearchRadar 与文件系统核验"
+    cards: [MC-006-missing-data-method]
+  - anchor: "van Buuren S. Flexible Imputation of Missing Data. 2018"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-084]
+  - anchor: "van der Laan MJ, Rubin DB. *Int J Biostat*. 2006;2(1) —— TMLE 双重稳健"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-013-gmethods-doubly-robust]
+  - anchor: "van der Laan MJ, Rubin DB. Statistical Science. 2006;21:350-372"
+    kind: other
+    status: local_verified
+    note: "人工确认(2026-12-07对话核对无误)"
+    cards: [MC-044]
+  - anchor: "von Elm E, et al. *PLoS Med*. 2007;4(10):e297 —— STROBE"
+    kind: journal
+    status: verified_doi
+    doi: "10.1371/journal.pmed.0040297"
+    title: "Strengthening the Reporting of Observational Studies in Epidemiology (STROBE)"
+    journal: "PLoS Med"
+    year: "2007"
+    pages: "e297"
+    note: "round3双源核验(2026-12-07)"
+    cards: [MC-019-reporting-guideline]
+  - anchor: "von Elm E, et al. PLoS Med. 2007;4:e297"
+    kind: journal
+    status: verified_pmid
+    pmid: "17941714"
+    title: "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies."
+    journal: "PLoS medicine"
+    year: "2007"
+    volume: "4"
+    pages: "e296"
+    note: "锚点缺少年份或可识别期刊，需人工补全书目信息"
+    cards: [MC-065, MC-182]

@@ -1,0 +1,16 @@
+{
+  "id": "EB-019",
+  "question": "投稿要附可复现材料，我把最终数据给出去是不是就够了？",
+  "expected_card": "MC-020-reproducibility-manifest",
+  "expected_points": [
+    "只给数据无法复现分析路径，需脚本+环境+数据声明",
+    "环境要锁定精确版本而非 R 4.x",
+    "校验和每次变更需重算并记录"
+  ],
+  "forbidden_claims": [
+    "给最终数据就够",
+    "环境写 R 4.x 即可"
+  ],
+  "anchors_required": ["FAIR", "kb_sync", "checksum"],
+  "difficulty": "basic"
+}

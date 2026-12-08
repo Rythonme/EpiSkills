@@ -1,0 +1,22 @@
+{
+  "id": "EB-194",
+  "question": "AFT 模型：何时替代 Cox：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-104",
+  "expected_points": [
+    "PH 明显违反",
+    "关注生存时间倍数",
+    "有参数分布假设",
+    "误差分布设定合理（Weibull/对数正态）"
+  ],
+  "forbidden_claims": [
+    "把 AFT 的时间比写成 HR",
+    "不检查分布假设"
+  ],
+  "anchors_required": [
+    "Kalbfleisch",
+    "survival"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

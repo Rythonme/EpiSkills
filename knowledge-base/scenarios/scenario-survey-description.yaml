@@ -1,0 +1,47 @@
+id: scenario-survey-description
+name: 复杂抽样调查的描述与推断
+trigger_description: 全国或地区抽样调查数据，估计患病率/均值并做亚组比较
+trigger_keywords: [复杂抽样, 调查权重, 患病率, 缺失数据, 测量误差, 分层整群]
+version: 0.1.0
+status: draft
+cards:
+  - MC-005-complex-survey-weights
+  - MC-006-missing-data-method
+  - MC-007-measurement-error
+  - MC-020-reproducibility-manifest
+  - MC-010-dose-response-spline
+  - MC-012-small-area-estimation
+  - MC-025
+  - MC-026
+  - MC-067
+  - MC-074
+  - MC-075
+  - MC-076
+  - MC-077
+  - MC-078
+  - MC-079
+  - MC-081
+  - MC-082
+  - MC-083
+  - MC-084
+  - MC-085
+  - MC-086
+  - MC-089
+  - MC-090
+  - MC-091
+  - MC-092
+  - MC-093
+  - MC-117
+  - MC-126
+  - MC-178
+  - MC-185
+decision_points:
+  - "MC-005-complex-survey-weights → 是否用 svydesign 定义权重/分层/整群"
+  - "MC-006-missing-data-method → 缺失机制是 MCAR/MAR/MNAR？多为多重插补"
+  - "MC-007-measurement-error → 关键暴露是否有测量误差导致衰减"
+  - "MC-020-reproducibility-manifest → 锁定调查版本与权重变量"
+branches: []
+output_sections: [场景识别, 设计定义, 缺失处理, 误差评估, 估计与方差, 人工确认]
+notes: "调查场景；权重是第一要务，忽略设计会使标准误失真。"
+
+# 场景包只存卡片 ID 列表与判断顺序，不复制卡片内容。

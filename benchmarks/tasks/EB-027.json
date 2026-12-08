@@ -1,0 +1,23 @@
+{
+  "id": "EB-027",
+  "question": "巢式病例对照：队列内的高效抽样：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-027",
+  "expected_points": [
+    "已有明确队列与生物样本库",
+    "结局罕见且检测昂贵",
+    "需要暴露先于结局的时间证据",
+    "对照来自同一风险集",
+    "样本保存不降解关键暴露"
+  ],
+  "forbidden_claims": [
+    "从全队列随意选对照",
+    "忽略抽样概率"
+  ],
+  "anchors_required": [
+    "Rothman",
+    "Hernan"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "EB-100",
+  "question": "回忆偏倚：病例为什么会记得更多：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-070",
+  "expected_points": [
+    "病例对照研究用访谈收集既往暴露",
+    "结局严重或众所周知",
+    "暴露为生活行为",
+    "回忆差异方向已知或可评估"
+  ],
+  "forbidden_claims": [
+    "依赖自报暴露且不验证",
+    "把访谈资料当客观测量"
+  ],
+  "anchors_required": [
+    "Rothman",
+    "NA"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

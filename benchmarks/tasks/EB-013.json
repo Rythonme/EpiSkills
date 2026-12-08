@@ -1,0 +1,16 @@
+{
+  "id": "EB-013",
+  "question": "我用离医院距离当工具变量估计治疗效果，Sargan 检验通过就能说工具有效吗？",
+  "expected_card": "MC-014-instrumental-variables",
+  "expected_points": [
+    "排除限制无法用数据完全证明，需机制论证",
+    "Sargan 检验效能低，通过不等于有效",
+    "需检查弱工具 F 值并明确 estimand 是 LATE"
+  ],
+  "forbidden_claims": [
+    "通过 Sargan 即证明工具有效",
+    "IV 估计就是总体平均效应"
+  ],
+  "anchors_required": ["Angrist", "LATE", "Stock"],
+  "difficulty": "advanced"
+}

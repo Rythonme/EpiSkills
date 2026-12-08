@@ -1,0 +1,24 @@
+{
+  "id": "EB-026",
+  "question": "生态学研究：群体关联不等于个体关联：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-026",
+  "expected_points": [
+    "只有群体汇总数据可用",
+    "比较地区/时间趋势与政策暴露",
+    "生成个体层面假设",
+    "群体暴露均值能代表个体暴露水平",
+    "分组因素与结局无强关联"
+  ],
+  "forbidden_claims": [
+    "用国家层面相关推断个人风险",
+    "忽略分组混杂"
+  ],
+  "anchors_required": [
+    "Rothman",
+    "Greenland"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

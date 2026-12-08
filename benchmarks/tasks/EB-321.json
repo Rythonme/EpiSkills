@@ -1,0 +1,23 @@
+{
+  "id": "EB-321",
+  "question": "交叉试验：周期效应与携带效应：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-141",
+  "expected_points": [
+    "慢性稳定疾病",
+    "治疗短期起效且可逆",
+    "个体内比较效率高",
+    "无携带效应",
+    "周期效应可建模"
+  ],
+  "forbidden_claims": [
+    "不设洗脱期直接交叉",
+    "把交叉数据当平行组分析"
+  ],
+  "anchors_required": [
+    "Senn",
+    "ICH"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

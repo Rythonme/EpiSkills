@@ -1,0 +1,24 @@
+{
+  "id": "EB-195",
+  "question": "竞争风险：Kaplan-Meier 会高估累积发生率：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-105",
+  "expected_points": [
+    "存在阻止目标事件发生的竞争事件",
+    "研究老年人群或特定死因",
+    "报告绝对风险",
+    "竞争事件定义明确",
+    "删失独立"
+  ],
+  "forbidden_claims": [
+    "用 1-KM 当累积发生率",
+    "把 Fine-Gray HR 当病因效应"
+  ],
+  "anchors_required": [
+    "Fine",
+    "cmprsk"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

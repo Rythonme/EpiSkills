@@ -1,0 +1,23 @@
+{
+  "id": "EB-110",
+  "question": "异常值：先查数据来源再决定处理：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-080",
+  "expected_points": [
+    "连续变量出现极端值",
+    "分布明显偏态",
+    "模型结果被少数点主导",
+    "可回溯原始记录核查",
+    "极端值处理规则预设"
+  ],
+  "forbidden_claims": [
+    "用 mean±2SD 自动删除",
+    "为显著性删点"
+  ],
+  "anchors_required": [
+    "Rothman",
+    "mice"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "EB-196",
+  "question": "RMST：PH 失败时的替代效应量：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-106",
+  "expected_points": [
+    "PH 假设违反",
+    "生存曲线交叉",
+    "需要可解释的绝对效应",
+    "τ 预先定义且在随访范围内",
+    "删失独立"
+  ],
+  "forbidden_claims": [
+    "τ 取最大随访时间",
+    "把 RMST 差写成 HR"
+  ],
+  "anchors_required": [
+    "Uno",
+    "survRM2"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

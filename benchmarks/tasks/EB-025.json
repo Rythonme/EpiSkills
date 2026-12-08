@@ -1,0 +1,23 @@
+{
+  "id": "EB-025",
+  "question": "横断面研究：患病率可以，因果不行：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-025",
+  "expected_points": [
+    "估计某时点患病率或卫生服务利用",
+    "描述人群特征分布",
+    "筛查关联供后续研究",
+    "抽样框覆盖目标人群",
+    "测量在同一时间窗完成"
+  ],
+  "forbidden_claims": [
+    "用横断面关联声称危险因素",
+    "把患病率当发病率"
+  ],
+  "anchors_required": [
+    "Rothman",
+    "survey"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

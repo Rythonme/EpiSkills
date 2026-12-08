@@ -1,0 +1,24 @@
+{
+  "id": "EB-199",
+  "question": "GEE：人群平均效应与个体效应的区别：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-109",
+  "expected_points": [
+    "关注群体平均效应",
+    "相关结构为 nuisance",
+    "样本量较大",
+    "相关结构指定合理",
+    "缺失为 MCAR"
+  ],
+  "forbidden_claims": [
+    "GEE 系数解释成个体效应",
+    "相关结构随便选"
+  ],
+  "anchors_required": [
+    "Zeger",
+    "geepack"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

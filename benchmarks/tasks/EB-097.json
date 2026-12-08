@@ -1,0 +1,23 @@
+{
+  "id": "EB-097",
+  "question": "变量操作化：从概念到可测字段：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-067",
+  "expected_points": [
+    "设计问卷或提取 EHR 字段",
+    "把文献变量移植到本地数据",
+    "多人协作编码",
+    "测量工具可及",
+    "定义在不同时间点一致"
+  ],
+  "forbidden_claims": [
+    "用字段名代替定义",
+    "中途改定义不记录"
+  ],
+  "anchors_required": [
+    "Rothman",
+    "STROBE"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

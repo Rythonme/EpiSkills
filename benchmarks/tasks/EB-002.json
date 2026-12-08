@@ -1,0 +1,16 @@
+{
+  "id": "EB-002",
+  "question": "我想用观察性数据评估某政策对死亡的因果效应，治疗会随时间变化，该用目标试验模拟还是普通 Cox 回归？",
+  "expected_card": "MC-001-target-trial-vs-conventional",
+  "expected_points": [
+    "应明确六要素（资格、time zero、策略、随访、结局、分析）",
+    "时变治疗不能用基线固定的普通回归",
+    "需检查 positivity"
+  ],
+  "forbidden_claims": [
+    "直接加基线协变量回归即可",
+    "事后套用目标试验名词"
+  ],
+  "anchors_required": ["Hernán", "TrialEmulation"],
+  "difficulty": "basic"
+}

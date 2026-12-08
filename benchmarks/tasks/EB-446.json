@@ -1,0 +1,24 @@
+{
+ "id": "EB-446",
+ "question": "偏倚风险工具：选对工具再看结论：什么情况下该用、怎么判断有没有用错？",
+ "expected_card": "MC-146",
+ "expected_points": [
+  "评估纳入研究质量",
+  "GRADE 起始分级",
+  "审稿要求偏倚评估",
+  "研究设计可识别",
+  "评估者有原始研究全文"
+ ],
+ "forbidden_claims": [
+  "用 Newcastle-Ottawa 量表总分当连续权重",
+  "自己拍脑袋打星"
+ ],
+ "anchors_required": [
+  "Sterne",
+  "RoB"
+ ],
+ "difficulty": "basic",
+ "card_status_at_creation": "draft",
+ "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+ "audit_note": "锚点关键词随引用修正重算：Roberts k4869→Sterne l4898（round3确证修正）"
+}

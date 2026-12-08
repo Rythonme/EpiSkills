@@ -1,0 +1,24 @@
+{
+  "id": "EB-468",
+  "question": "定性证据综合：不是简单罗列：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-168",
+  "expected_points": [
+    "有定性研究需纳入",
+    "理解机制与情境",
+    "混合方法综述",
+    "定性研究质量可评估",
+    "编码框架可讨论"
+  ],
+  "forbidden_claims": [
+    "把定性结果当佐证随便引用",
+    "只报阳性主题"
+  ],
+  "anchors_required": [
+    "Lorelli",
+    "JBI"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

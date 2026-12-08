@@ -1,0 +1,16 @@
+{
+  "id": "EB-020",
+  "question": "发现 ajusting 中介后暴露系数变小，能说中介比例是 40% 吗？",
+  "expected_card": "MC-021-mediation-analysis",
+  "expected_points": [
+    "系数变化百分比不可直接当因果中介比例",
+    "中介分解依赖无未测混杂的强假设，需反事实框架",
+    "要对中介-结局未测混杂做敏感性分析"
+  ],
+  "forbidden_claims": [
+    "系数变化百分比就是中介比例",
+    "忽略中介-结局混杂"
+  ],
+  "anchors_required": ["Pearl", "VanderWeele", "mediation"],
+  "difficulty": "advanced"
+}

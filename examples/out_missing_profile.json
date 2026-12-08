@@ -1,0 +1,72 @@
+{
+  "verdict": "WARN",
+  "risk_flags": ["MODERATE_MISSING:biomarker"],
+  "summary": {
+    "n_rows": 400,
+    "n_cols": 7,
+    "n_complete_cases": 340,
+    "pct_complete_cases": 85,
+    "max_pattern_pct": 85,
+    "n_high_missing_vars": 0,
+    "n_moderate_missing_vars": 1
+  },
+  "details": {
+    "per_column": {
+      "id": {
+        "n_missing": 0,
+        "pct_missing": 0,
+        "n_unique": 400,
+        "class": "integer"
+      },
+      "time": {
+        "n_missing": 0,
+        "pct_missing": 0,
+        "n_unique": 381,
+        "class": "numeric"
+      },
+      "event": {
+        "n_missing": 0,
+        "pct_missing": 0,
+        "n_unique": 2,
+        "class": "integer"
+      },
+      "age": {
+        "n_missing": 0,
+        "pct_missing": 0,
+        "n_unique": 50,
+        "class": "integer"
+      },
+      "sex": {
+        "n_missing": 0,
+        "pct_missing": 0,
+        "n_unique": 2,
+        "class": "integer"
+      },
+      "bmi": {
+        "n_missing": 0,
+        "pct_missing": 0,
+        "n_unique": 147,
+        "class": "numeric"
+      },
+      "biomarker": {
+        "n_missing": 60,
+        "pct_missing": 15,
+        "n_unique": 340,
+        "class": "numeric"
+      }
+    },
+    "top_missing_patterns": {
+      "pattern_1": {
+        "count": 340,
+        "pct": 85,
+        "missing_vars": "none"
+      },
+      "pattern_2": {
+        "count": 60,
+        "pct": 15,
+        "missing_vars": "biomarker"
+      }
+    }
+  },
+  "recommendation": "变量 biomarker 缺失 5-50%：评估 MCAR/MAR 假设后考虑多重插补（mice），禁止简单均值填补。"
+}

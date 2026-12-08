@@ -1,0 +1,24 @@
+{
+  "id": "EB-182",
+  "question": "校准加权：让样本分布对齐总体：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-092",
+  "expected_points": [
+    "有可靠总体边际（普查/登记）",
+    "样本与总体分布差异大",
+    "估计总体均值",
+    "校准变量覆盖总体且测量一致",
+    "响应机制与辅助变量相关"
+  ],
+  "forbidden_claims": [
+    "用不可靠总体数据校准",
+    "只报校准结果"
+  ],
+  "anchors_required": [
+    "Deville",
+    "survey"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

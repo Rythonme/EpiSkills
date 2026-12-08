@@ -1,0 +1,23 @@
+{
+  "id": "EB-183",
+  "question": "小域估计：直接估计不稳时的借力：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-093",
+  "expected_points": [
+    "目标域样本量极小",
+    "有域级协变量",
+    "需要资源分配",
+    "模型在域间可外推",
+    "随机效应捕捉未测异质性"
+  ],
+  "forbidden_claims": [
+    "把平滑值当真值",
+    "用会漏报的协变量"
+  ],
+  "anchors_required": [
+    "Rao",
+    "inlabru"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

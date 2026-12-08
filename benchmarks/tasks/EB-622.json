@@ -1,0 +1,23 @@
+{
+  "id": "EB-622",
+  "question": "混合方法综述：定量与定性怎么拼：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-172",
+  "expected_points": [
+    "问题既有效应大小也有机制情境",
+    "有两类证据",
+    "需要综合解释",
+    "两类证据质量可评估",
+    "整合框架明确"
+  ],
+  "forbidden_claims": [
+    "定量定性各写一段就叫混合",
+    "只取支持性定性引文"
+  ],
+  "anchors_required": [
+    "JBI",
+    "Higgins"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

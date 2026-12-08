@@ -1,0 +1,22 @@
+{
+  "id": "EB-645",
+  "question": "环境固化：包版本变了结论会变吗：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-195",
+  "expected_points": [
+    "长期项目",
+    "投稿需复现",
+    "使用 ResearchRadar 预警",
+    "环境信息可导出"
+  ],
+  "forbidden_claims": [
+    "只写用了 R",
+    "忽略依赖变更"
+  ],
+  "anchors_required": [
+    "ResearchRadar",
+    "repropack"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

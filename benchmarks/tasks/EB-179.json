@@ -1,0 +1,23 @@
+{
+  "id": "EB-179",
+  "question": "抽样权重：加权与不加权都要报：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-089",
+  "expected_points": [
+    "复杂抽样设计（分层/整群/PPS）",
+    "估计总体患病率或总量",
+    "政策推断",
+    "权重已含设计信息与事后校准",
+    "权重变量可追溯"
+  ],
+  "forbidden_claims": [
+    "用普通 glm 忽略设计",
+    "只报加权结果"
+  ],
+  "anchors_required": [
+    "survey",
+    "Lohr"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "EB-300",
+  "question": "过拟合与惩罚：复杂模型不一定更好：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-120",
+  "expected_points": [
+    "预测因子多且样本有限",
+    "模型在训练集好测试集差",
+    "需要稀疏模型",
+    "惩罚路径与 λ 在训练内选择",
+    "变量尺度统一"
+  ],
+  "forbidden_claims": [
+    "用全数据挑 λ 再报 CV 性能",
+    "把 Lasso 选中的变量当因果"
+  ],
+  "anchors_required": [
+    "Hastie",
+    "glmnet"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

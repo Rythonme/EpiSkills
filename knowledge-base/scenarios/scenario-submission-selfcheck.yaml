@@ -1,0 +1,77 @@
+id: scenario-submission-selfcheck
+name: 投稿前方法学自审
+trigger_description: 稿件投出前核对报告规范、引用真实性与可复现材料
+trigger_keywords: [投稿, STROBE, RECORD, 引用核验, 可复现, 审稿, manifest]
+version: 0.1.0
+status: draft
+cards:
+  - MC-019-reporting-guideline
+  - MC-018-citation-verification
+  - MC-020-reproducibility-manifest
+  - MC-001-target-trial-vs-conventional
+  - MC-003-immortal-time-bias
+  - MC-004-dag-identification
+  - MC-005-complex-survey-weights
+  - MC-008-ph-assumption-violation
+  - MC-065
+  - MC-073
+  - MC-080
+  - MC-094
+  - MC-096
+  - MC-097
+  - MC-098
+  - MC-099
+  - MC-100
+  - MC-101
+  - MC-102
+  - MC-108
+  - MC-109
+  - MC-110
+  - MC-111
+  - MC-112
+  - MC-113
+  - MC-114
+  - MC-115
+  - MC-116
+  - MC-118
+  - MC-119
+  - MC-120
+  - MC-121
+  - MC-122
+  - MC-123
+  - MC-129
+  - MC-131
+  - MC-132
+  - MC-133
+  - MC-134
+  - MC-137
+  - MC-138
+  - MC-139
+  - MC-140
+  - MC-141
+  - MC-142
+  - MC-143
+  - MC-144
+  - MC-183
+  - MC-188
+  - MC-189
+  - MC-190
+  - MC-191
+  - MC-192
+  - MC-193
+  - MC-194
+  - MC-195
+  - MC-196
+  - MC-197
+  - MC-198
+  - MC-200
+  - MC-201
+decision_points:
+  - "MC-019-reporting-guideline → 逐条核对 EQUATOR 对应指南"
+  - "MC-018-citation-verification → 每条引用 PMID/DOI 实检且支撑所述主张"
+  - "MC-020-reproducibility-manifest → 脚本+环境+数据声明+checksum 齐备"
+branches: []
+output_sections: [场景识别, 报告规范核对, 引用核验, 可复现包, 人工确认]
+notes: "投稿门禁场景；通常在其他分析场景的末尾衔接。"
+
+# 场景包只存卡片 ID 列表与判断顺序，不复制卡片内容。

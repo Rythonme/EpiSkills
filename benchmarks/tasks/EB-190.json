@@ -1,0 +1,24 @@
+{
+ "id": "EB-190",
+ "question": "二分类结局：logistic 还是 log-binomial：什么情况下该用、怎么判断有没有用错？",
+ "expected_card": "MC-100",
+ "expected_points": [
+  "二分类结局",
+  "需要相对危险度",
+  "结局较常见",
+  "模型正确指定",
+  "无严重共线性"
+ ],
+ "forbidden_claims": [
+  "常见病把 OR 写成 RR",
+  "不收敛就放弃 RR"
+ ],
+ "anchors_required": [
+  "Zou",
+  "stats"
+ ],
+ "difficulty": "basic",
+ "card_status_at_creation": "draft",
+ "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+ "audit_note": "锚点关键词随引用修正重算：Rothman AJE 2002 无从定位，换已核实的 Zou AJE 2004 修正泊松"
+}

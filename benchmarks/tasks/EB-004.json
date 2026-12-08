@@ -1,0 +1,16 @@
+{
+  "id": "EB-004",
+  "question": "目标试验里 time zero 应该定在首次开药日吗？宽限期怎么设？",
+  "expected_card": "MC-002-time-zero-grace-period",
+  "expected_points": [
+    "不能用首次处方日，因只有用药者才有该日",
+    "time zero 应为所有人不分治疗状态都满足资格的共同时点",
+    "需设合理宽限期并做长度敏感性"
+  ],
+  "forbidden_claims": [
+    "宽限期设为零最严谨",
+    "首次处方日是最自然的起点"
+  ],
+  "anchors_required": ["Hernán", "Maringe"],
+  "difficulty": "intermediate"
+}

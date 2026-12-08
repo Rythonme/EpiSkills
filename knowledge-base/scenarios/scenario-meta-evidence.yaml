@@ -1,0 +1,63 @@
+id: scenario-meta-evidence
+name: 系统综述与证据综合
+trigger_description: 合并多项研究结果、诊断异质性、做网状比较或亚组分析
+trigger_keywords: [Meta分析, 系统综述, 网状Meta, 异质性, 亚组分析, 森林图, 证据综合]
+version: 0.1.0
+status: draft
+cards:
+  - MC-018-citation-verification
+  - MC-017-heterogeneity-subgroup
+  - MC-016-network-meta-assumptions
+  - MC-015-sensitivity-analysis
+  - MC-020-reproducibility-manifest
+  - MC-066
+  - MC-135
+  - MC-136
+  - MC-145
+  - MC-146
+  - MC-149
+  - MC-150
+  - MC-151
+  - MC-152
+  - MC-153
+  - MC-154
+  - MC-155
+  - MC-156
+  - MC-157
+  - MC-158
+  - MC-159
+  - MC-160
+  - MC-161
+  - MC-162
+  - MC-163
+  - MC-164
+  - MC-165
+  - MC-166
+  - MC-167
+  - MC-168
+  - MC-169
+  - MC-171
+  - MC-172
+  - MC-173
+  - MC-174
+  - MC-175
+  - MC-176
+  - MC-177
+  - MC-179
+  - MC-180
+  - MC-181
+  - MC-184
+  - MC-186
+  - MC-187
+  - MC-199
+decision_points:
+  - "MC-018-citation-verification → 纳入文献的 PMID/DOI 是否真实且支撑结论"
+  - "MC-017-heterogeneity-subgroup → I² 高时先诊断来源，亚组差异看交互检验"
+  - "MC-016-network-meta-assumptions → 多干预比较须查传递性与一致性"
+  - "MC-015-sensitivity-analysis → 合并结论对偏倚的稳健性"
+  - "MC-020-reproducibility-manifest → 打包检索式与代码，锁定版本"
+branches: []
+output_sections: [场景识别, 引用核验, 异质性诊断, 合并或网状, 敏感性, 可复现包, 人工确认]
+notes: "证据综合场景；引用核验前置，避免污染整个合并分析。"
+
+# 场景包只存卡片 ID 列表与判断顺序，不复制卡片内容。

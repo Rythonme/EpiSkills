@@ -1,0 +1,24 @@
+{
+  "id": "EB-044",
+  "question": "TMLE：目标化更新何时值得用：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-044",
+  "expected_points": [
+    "nuisance 模型复杂",
+    "需要双重稳健与有效影响函数",
+    "估计有界结局效应",
+    "nuisance 估计一致",
+    "交叉拟合避免过拟合"
+  ],
+  "forbidden_claims": [
+    "在同一数据上训练并目标化",
+    "把 TMLE 当自动因果"
+  ],
+  "anchors_required": [
+    "van",
+    "Chernozhukov"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

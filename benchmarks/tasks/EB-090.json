@@ -1,0 +1,24 @@
+{
+  "id": "EB-090",
+  "question": "因果森林：机器学习做异质性的边界：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-060",
+  "expected_points": [
+    "协变量多且效应可能异质",
+    "需要个体化效应分布",
+    "有独立验证数据",
+    "无未测混杂",
+    "重叠成立"
+  ],
+  "forbidden_claims": [
+    "把普通随机森林变量重要性当因果效应",
+    "忽略重叠区限制"
+  ],
+  "anchors_required": [
+    "Wager",
+    "Athey"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

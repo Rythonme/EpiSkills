@@ -1,0 +1,23 @@
+{
+  "id": "EB-175",
+  "question": "插补后合并：Rubin 规则不能省：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-085",
+  "expected_points": [
+    "完成 m 次插补并分别建模",
+    "报告最终效应与 CI",
+    "审稿要求方法透明",
+    "各插补数据集独立生成",
+    "估计量近似正态"
+  ],
+  "forbidden_claims": [
+    "报告第一次插补的结果",
+    "把 m 个 p 值取最小"
+  ],
+  "anchors_required": [
+    "Rubin",
+    "mice"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

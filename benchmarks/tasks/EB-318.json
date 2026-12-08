@@ -1,0 +1,24 @@
+{
+  "id": "EB-318",
+  "question": "中期分析与停止规则：不能反复偷看：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-138",
+  "expected_points": [
+    "RCT 设中期分析",
+    "安全性监测",
+    "疗效提前停止",
+    "独立数据监查委员会",
+    "分析时点预设"
+  ],
+  "forbidden_claims": [
+    "每月看一次 p 值显著就停",
+    "中期结果外泄"
+  ],
+  "anchors_required": [
+    "Lan",
+    "CONSORT"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

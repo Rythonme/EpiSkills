@@ -1,0 +1,23 @@
+{
+  "id": "EB-086",
+  "question": "中介分析：可识别性先于估计：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-056",
+  "expected_points": [
+    "要解释作用机制",
+    "中介可测且时序明确",
+    "有敏感性分析计划",
+    "序贯可忽略性成立",
+    "无 exposure-induced mediator-outcome confounder"
+  ],
+  "forbidden_claims": [
+    "逐步法系数变化当中介比例",
+    "忽略中介-结局混杂"
+  ],
+  "anchors_required": [
+    "VanderWeele",
+    "Pearl"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

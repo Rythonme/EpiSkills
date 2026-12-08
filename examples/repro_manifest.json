@@ -1,0 +1,69 @@
+{
+  "manifest_version": "1.0",
+  "created": "2026-12-07T08:44:53",
+  "source_dir": ".",
+  "seed": 20261207,
+  "environment": {
+    "r_version": "4.6.0",
+    "packages": {
+      "jsonlite": "2.0.0",
+      "survival": "3.8.6",
+      "survey": null,
+      "mice": null,
+      "rms": null
+    }
+  },
+  "commands": [
+    "Rscript scripts/missing_profile.R --input examples/cohort_demo.csv --output examples/out_missing_profile.json"
+  ],
+  "files": {
+    "cohort_demo.csv": {
+      "sha256": "a458e25314d91d68f5bc88326c12d5baa012cb6656be9baf038e3d10fc36aecc",
+      "size": 14826,
+      "data_profile": {
+        "n_rows": 400,
+        "n_cols": 7,
+        "columns": [
+          "id",
+          "time",
+          "event",
+          "age",
+          "sex",
+          "bmi",
+          "biomarker"
+        ],
+        "first_row_sha256": "a8525f3172ce9873"
+      }
+    },
+    "out_missing_profile.json": {
+      "sha256": "88d190831ece4e2db9e325c1407e5b88f75ed3dd84240599e63c9a82bddecb70",
+      "size": 1664
+    },
+    "out_ph_diagnose.json": {
+      "sha256": "3a449e72a6ac7213089dcc7fa3babc486989ac410ff1101047e0e7cfefee0d99",
+      "size": 710
+    },
+    "out_survey.json": {
+      "sha256": "55cdb564227272e7155d230f3a0b7e8f6e605f823ff216e99e3e5cdc17610613",
+      "size": 987
+    },
+    "survey_demo.csv": {
+      "sha256": "0926ec80eac9429a95f4c0043c2da0c6f0f4b5913a6ae147ce86505b2d7f100a",
+      "size": 22647,
+      "data_profile": {
+        "n_rows": 500,
+        "n_cols": 7,
+        "columns": [
+          "id",
+          "strata",
+          "psu",
+          "weight",
+          "age",
+          "bmi",
+          "hypertension"
+        ],
+        "first_row_sha256": "709293f16100cb2a"
+      }
+    }
+  }
+}

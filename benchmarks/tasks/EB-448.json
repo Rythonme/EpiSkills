@@ -1,0 +1,24 @@
+{
+  "id": "EB-448",
+  "question": "异质性 tau²：报告它而不是只看 I²：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-148",
+  "expected_points": [
+    "Meta 有多个研究",
+    "解释研究间差异",
+    "构建预测区间",
+    "随机效应模型适用",
+    "效应尺度统一"
+  ],
+  "forbidden_claims": [
+    "只报 I²",
+    "用 DL 估计不说明"
+  ],
+  "anchors_required": [
+    "Higgins",
+    "Veroniki"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "EB-309",
+  "question": "预测区间：别把置信区间当预测区间：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-129",
+  "expected_points": [
+    "预测个体风险或未来事件",
+    "报告模型输出",
+    "审稿要求不确定性",
+    "模型误差结构可估计",
+    "外推范围有限"
+  ],
+  "forbidden_claims": [
+    "用均值 CI 当个体预测范围",
+    "只报点预测"
+  ],
+  "anchors_required": [
+    "Faraway",
+    "stats"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

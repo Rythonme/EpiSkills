@@ -1,0 +1,24 @@
+{
+  "id": "EB-443",
+  "question": "适应性设计：改方案要留痕：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-143",
+  "expected_points": [
+    "需要样本量重估",
+    "多个剂量或臂筛选",
+    "伦理上需early stopping",
+    "调整规则预先写入方案",
+    "Type I 错误受控"
+  ],
+  "forbidden_claims": [
+    "看期中趋势就改主要终点",
+    "用常规 p 值分析适应性数据"
+  ],
+  "anchors_required": [
+    "ICH",
+    "Bauer"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "EB-172",
+ "question": "完整案例分析的代价：什么时候真能用：什么情况下该用、怎么判断有没有用错？",
+ "expected_card": "MC-082",
+ "expected_points": [
+  "缺失比例极低且近似 MCAR",
+  "辅助变量少无法建模",
+  "作为敏感性分析对照",
+  "缺失机制近似 MCAR",
+  "完整者代表目标人群"
+ ],
+ "forbidden_claims": [
+  "缺失 30% 还用完整案例",
+  "把完整案例当金标准"
+ ],
+ "anchors_required": [
+  "Little",
+  "Sterne"
+ ],
+ "difficulty": "basic",
+ "card_status_at_creation": "draft",
+ "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+ "audit_note": "锚点关键词随引用修正重算：White d3958→Sterne b2393（round3确证修正）"
+}

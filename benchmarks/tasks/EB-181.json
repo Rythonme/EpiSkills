@@ -1,0 +1,22 @@
+{
+  "id": "EB-181",
+  "question": "分层与整群：方差估计方法不同：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-091",
+  "expected_points": [
+    "抽样含分层或 PSU",
+    "估计标准误与 CI",
+    "多阶段抽样",
+    "PSU 与层变量记录完整",
+    "层数与 PSU 数足够"
+  ],
+  "forbidden_claims": [
+    "把层当整群或反之"
+  ],
+  "anchors_required": [
+    "Lohr",
+    "survey"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

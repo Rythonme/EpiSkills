@@ -1,0 +1,23 @@
+{
+  "id": "EB-463",
+  "question": "生态偏倚在 Meta 中的表现：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-163",
+  "expected_points": [
+    "元回归解释异质性",
+    "用国家层面变量解释研究效应",
+    "政策解读",
+    "研究层面变量与个体暴露关系明确"
+  ],
+  "forbidden_claims": [
+    "把国家人均摄入与研究效应关联解释为个人保护效应",
+    "忽略研究内变异"
+  ],
+  "anchors_required": [
+    "Greenland",
+    "Higgins"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

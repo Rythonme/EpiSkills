@@ -1,0 +1,24 @@
+{
+  "id": "EB-032",
+  "question": "时间零点对齐：避免 immortal time 的第一道门：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-032",
+  "expected_points": [
+    "用治疗启动定义入组",
+    "随访时间从诊断/入组开始",
+    "存在等待治疗的时间",
+    "零点前的事件与暴露信息完整",
+    "零点定义不依赖结局"
+  ],
+  "forbidden_claims": [
+    "以治疗开始日为零点并只计入接受治疗者",
+    "按未来是否治疗分组回顾性定义"
+  ],
+  "anchors_required": [
+    "Hernan",
+    "Lévesque"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

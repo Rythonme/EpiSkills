@@ -1,0 +1,24 @@
+{
+  "id": "EB-050",
+  "question": "DAG 识别：后门准则怎么走：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-050",
+  "expected_points": [
+    "分析前梳理因果结构",
+    "决定协变量调整集",
+    "审稿质疑调整集",
+    "DAG 中关系方向有领域依据",
+    "未画出的路径为无相关"
+  ],
+  "forbidden_claims": [
+    "按 p<0.05 选协变量",
+    "调整碰撞变量"
+  ],
+  "anchors_required": [
+    "Hernan",
+    "Greenland"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "EB-451",
+  "question": "Meta 敏感性分析：结论稳不稳：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-151",
+  "expected_points": [
+    "结论用于指南或政策",
+    "存在偏倚风险研究",
+    "审稿质疑稳健性",
+    "敏感性场景有预设理由；不是挑结果"
+  ],
+  "forbidden_claims": [
+    "只报最有利的敏感性分析",
+    "剔除研究不说明理由"
+  ],
+  "anchors_required": [
+    "Higgins",
+    "PRISMA"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

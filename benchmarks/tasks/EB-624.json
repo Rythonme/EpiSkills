@@ -1,0 +1,24 @@
+{
+  "id": "EB-624",
+  "question": "Living Review：持续更新的组织方式：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-174",
+  "expected_points": [
+    "领域证据快速积累",
+    "指南需持续更新",
+    "有监测机制",
+    "有新研究识别机制",
+    "版本控制可追溯"
+  ],
+  "forbidden_claims": [
+    "更新却不留版本",
+    "每次更新重做全部流程"
+  ],
+  "anchors_required": [
+    "Thomas",
+    "Cochrane"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

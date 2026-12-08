@@ -1,0 +1,24 @@
+{
+  "id": "EB-454",
+  "question": "SUCRA 排名：不确定性比名次更重要：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-154",
+  "expected_points": [
+    "需要呈现多种干预排序",
+    "网络 Meta 结果解读",
+    "政策沟通",
+    "排序基于一致模型",
+    "后验概率可估计"
+  ],
+  "forbidden_claims": [
+    "按 SUCRA 绝对值宣布最优",
+    "跨不同网络比较排名"
+  ],
+  "anchors_required": [
+    "Salanti",
+    "netmeta"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

@@ -1,0 +1,26 @@
+id: scenario-spatial-mapping
+name: 空间疾病制图与小区域估计
+trigger_description: 带地理单元的数据，需要检验空间聚集、平滑风险或估计区域患病率
+trigger_keywords: [空间自相关, 疾病制图, 热点, 小区域估计, 贝叶斯, BYM2, 区县]
+version: 0.1.0
+status: draft
+cards:
+  - MC-011-spatial-autocorrelation
+  - MC-012-small-area-estimation
+  - MC-005-complex-survey-weights
+  - MC-019-reporting-guideline
+  - MC-069
+  - MC-124
+  - MC-125
+  - MC-127
+  - MC-128
+decision_points:
+  - "MC-011-spatial-autocorrelation → 残差有空间自相关吗？原始率是否需平滑"
+  - "MC-012-small-area-estimation → 样本稀疏区域用 SAE，必须报区间与精度"
+  - "MC-005-complex-survey-weights → 若来自抽样调查，权重与设计是否已纳入"
+  - "MC-019-reporting-guideline → 报告是否说明权重矩阵与尺度敏感性"
+branches: []
+output_sections: [场景识别, 空间结构诊断, 估计方法, 不确定性报告, 人工确认]
+notes: "空间场景；可复用 spatial-causal 项目的 spaci/geocausal 对比作为金标准来源。"
+
+# 场景包只存卡片 ID 列表与判断顺序，不复制卡片内容。

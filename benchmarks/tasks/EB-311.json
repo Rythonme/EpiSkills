@@ -1,0 +1,23 @@
+{
+  "id": "EB-311",
+  "question": "贝叶斯先验敏感性：结果依赖先验吗：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-131",
+  "expected_points": [
+    "样本小或事件少",
+    "使用信息先验",
+    "审稿质疑先验",
+    "先验可合理设定多个备选",
+    "模型可收敛"
+  ],
+  "forbidden_claims": [
+    "只报一个先验的结果",
+    "用强先验得想要结论"
+  ],
+  "anchors_required": [
+    "Gelman",
+    "rstan"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

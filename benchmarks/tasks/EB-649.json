@@ -1,0 +1,22 @@
+{
+  "id": "EB-649",
+  "question": "审稿统计质疑：如何逐条回应：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-199",
+  "expected_points": [
+    "收到统计相关审稿意见",
+    "修回稿件",
+    "回复信撰写",
+    "分析可复核且修改可追溯"
+  ],
+  "forbidden_claims": [
+    "只回感谢已修改",
+    "为迎合审稿人做错误分析"
+  ],
+  "anchors_required": [
+    "ICMJE",
+    "STROBE"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

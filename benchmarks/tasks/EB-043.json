@@ -1,0 +1,24 @@
+{
+  "id": "EB-043",
+  "question": "g-computation：标准化到统一人群：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-043",
+  "expected_points": [
+    "时变治疗与混杂",
+    "需要估计反事实均值",
+    "结局模型可合理指定",
+    "结局模型正确",
+    "序贯可忽略性"
+  ],
+  "forbidden_claims": [
+    "把条件效应当边际效应",
+    "不做敏感性"
+  ],
+  "anchors_required": [
+    "Hernan",
+    "Snowden"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

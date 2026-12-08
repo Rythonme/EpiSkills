@@ -1,0 +1,23 @@
+{
+  "id": "EB-627",
+  "question": "异质性无法解释：诚实比强行合并重要：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-177",
+  "expected_points": [
+    "I² 高且亚组无解释",
+    "研究方向不一致",
+    "审稿质疑合并意义",
+    "已尝试预设亚组与元回归"
+  ],
+  "forbidden_claims": [
+    "异质性高仍只报 pooled effect",
+    "事后找亚组解释"
+  ],
+  "anchors_required": [
+    "Higgins",
+    "Veroniki"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

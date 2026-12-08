@@ -1,0 +1,22 @@
+{
+  "id": "EB-319",
+  "question": "非劣效试验：界值决定结论：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-139",
+  "expected_points": [
+    "新疗法副作用更小想证明不差",
+    "仿制药或简化方案评估",
+    "界值预先定义",
+    "试验质量与历史试验可比"
+  ],
+  "forbidden_claims": [
+    "用 0.05 不显著就宣称非劣",
+    "界值定得很宽"
+  ],
+  "anchors_required": [
+    "ICH",
+    "CONSORT"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "EB-187",
+  "question": "分类变量编码：参考组决定解释：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-097",
+  "expected_points": [
+    "回归中包含分类协变量",
+    "有序分类需要趋势检验",
+    "多分类暴露",
+    "类别互斥且穷尽",
+    "参考组有临床意义"
+  ],
+  "forbidden_claims": [
+    "不写参考组直接解释系数",
+    "有序变量当连续处理"
+  ],
+  "anchors_required": [
+    "STROBE",
+    "rms"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

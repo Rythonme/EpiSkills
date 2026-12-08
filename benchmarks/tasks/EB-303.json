@@ -1,0 +1,24 @@
+{
+  "id": "EB-303",
+  "question": "数据泄漏：交叉验证最常见的隐形错误：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-123",
+  "expected_points": [
+    "机器学习或惩罚回归",
+    "有插补与标准化步骤",
+    "做交叉验证",
+    "预处理可封装进 pipeline",
+    "每折独立执行"
+  ],
+  "forbidden_claims": [
+    "先全数据标准化再 CV",
+    "先筛选特征再 CV"
+  ],
+  "anchors_required": [
+    "Hastie",
+    "Cawley"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

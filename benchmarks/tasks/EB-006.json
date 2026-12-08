@@ -1,0 +1,16 @@
+{
+  "id": "EB-006",
+  "question": "队列里 15% 的协变量缺失，能直接把缺失的人删掉做完整案例分析吗？",
+  "expected_card": "MC-006-missing-data-method",
+  "expected_points": [
+    "完整案例仅在 MCAR 且比例很小时无偏",
+    "多数情况应多重插补并按 Rubin 规则合并",
+    "插补模型需含结局与分析变量，插补次数足够"
+  ],
+  "forbidden_claims": [
+    "均值填补即可无偏",
+    "缺失小于 20% 可直接删除"
+  ],
+  "anchors_required": ["Little", "van Buuren", "mice"],
+  "difficulty": "basic"
+}

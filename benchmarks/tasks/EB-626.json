@@ -1,0 +1,24 @@
+{
+  "id": "EB-626",
+  "question": "Meta 报告透明度：从数据到代码：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-176",
+  "expected_points": [
+    "发表 Meta 分析",
+    "审稿要求补充材料",
+    "他人复现",
+    "提取表可整理",
+    "代码可运行"
+  ],
+  "forbidden_claims": [
+    "只报森林图不给数据",
+    "代码与文章数字不符"
+  ],
+  "anchors_required": [
+    "PRISMA",
+    "metafor"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

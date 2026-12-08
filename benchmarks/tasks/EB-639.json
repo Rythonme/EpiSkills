@@ -1,0 +1,23 @@
+{
+  "id": "EB-639",
+  "question": "基线表：不要做显著性检验（再确认）：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-189",
+  "expected_points": [
+    "写论文基线表",
+    "审稿质疑平衡",
+    "匹配加权后报告",
+    "基线变量在干预前测量"
+  ],
+  "forbidden_claims": [
+    "基线 p>0.05 说组间可比",
+    "为平衡删基线变量"
+  ],
+  "anchors_required": [
+    "Austin",
+    "CONSORT"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

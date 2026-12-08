@@ -1,0 +1,24 @@
+{
+  "id": "EB-108",
+  "question": "数据链接：记录联结的错误会传到结论：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-078",
+  "expected_points": [
+    "合并登记/住院/死亡数据",
+    "用姓名或身份证做匹配",
+    "评估链接质量",
+    "链接键在各源一致",
+    "误链率可估计"
+  ],
+  "forbidden_claims": [
+    "把未链接当缺失随机处理",
+    "用模糊匹配不设阈值"
+  ],
+  "anchors_required": [
+    "Harron",
+    "Rothman"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

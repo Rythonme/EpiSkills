@@ -1,0 +1,24 @@
+{
+  "id": "EB-095",
+  "question": "多重结局与多重检验：别让假阳性进结论：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-065",
+  "expected_points": [
+    "研究有多个结局或多次比较",
+    "论文同时报多个 p 值",
+    "阴性结果解释",
+    "主要与次要结局已预先定义",
+    "相关性结构已知或可估计"
+  ],
+  "forbidden_claims": [
+    "只报告显著的次要结局",
+    "不校正还说发现多个效应"
+  ],
+  "anchors_required": [
+    "Benjamini",
+    "von"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

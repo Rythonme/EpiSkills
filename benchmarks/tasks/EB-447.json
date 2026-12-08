@@ -1,0 +1,23 @@
+{
+  "id": "EB-447",
+  "question": "固定效应还是随机效应：异质性决定：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-147",
+  "expected_points": [
+    "合并多个研究的效应",
+    "需要总体估计",
+    "异质性评估",
+    "研究间差异可建模",
+    "效应尺度一致"
+  ],
+  "forbidden_claims": [
+    "用固定效应 CI 当总体范围"
+  ],
+  "anchors_required": [
+    "DerSimonian",
+    "Higgins"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

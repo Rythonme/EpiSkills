@@ -1,0 +1,22 @@
+{
+  "id": "EB-628",
+  "question": "干预剂量与依从性：Meta 中的实施异质性：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-178",
+  "expected_points": [
+    "行为或公共服务干预",
+    "研究间依从性差异大",
+    "解释异质性",
+    "剂量信息可提取"
+  ],
+  "forbidden_claims": [
+    "把不同强度干预当同一干预合并",
+    "忽略依从性"
+  ],
+  "anchors_required": [
+    "Higgins",
+    "Rothman"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

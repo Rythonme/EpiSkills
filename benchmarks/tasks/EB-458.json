@@ -1,0 +1,23 @@
+{
+  "id": "EB-458",
+  "question": "伞形综述：证据层级的最高一层：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-158",
+  "expected_points": [
+    "某领域已有大量系统评价",
+    "需要顶层证据概览",
+    "指南更新",
+    "系统评价方法学质量可评估",
+    "重叠研究可识别"
+  ],
+  "forbidden_claims": [
+    "把每个系统评价当独立证据"
+  ],
+  "anchors_required": [
+    "Shea",
+    "PRISMA"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

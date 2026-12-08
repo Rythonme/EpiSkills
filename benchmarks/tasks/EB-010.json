@@ -1,0 +1,16 @@
+{
+  "id": "EB-010",
+  "question": "区县地图显示某几个县发病率特别高，能直接说这些是热点吗？普通回归够不够？",
+  "expected_card": "MC-011-spatial-autocorrelation",
+  "expected_points": [
+    "先看残差空间自相关，存在则用空间模型",
+    "原始率小区域方差大，应经验贝叶斯或 BYM2 平滑",
+    "换分区方式结论翻转需报告尺度敏感性"
+  ],
+  "forbidden_claims": [
+    "看原始率地图即可断定热点",
+    "残差自相关仍显著可用普通回归"
+  ],
+  "anchors_required": ["Anselin", "Besag", "spdep"],
+  "difficulty": "intermediate"
+}

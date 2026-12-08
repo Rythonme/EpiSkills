@@ -1,0 +1,16 @@
+{
+  "id": "EB-008",
+  "question": "老年队列研究心血管死亡，很多人死于癌症，把癌症死亡当删失算 1-KM 可以吗？",
+  "expected_card": "MC-009-competing-risks",
+  "expected_points": [
+    "把竞争事件当普通删失会高估累积发生率",
+    "病因学问题用 cause-specific，绝对风险用 Fine-Gray",
+    "应报告 CIF 并区分两种 HR 的解释"
+  ],
+  "forbidden_claims": [
+    "1-KM 可直接估计累积发生率",
+    "两种 HR 可以混用解释"
+  ],
+  "anchors_required": ["Fine", "Kalbfleisch", "cmprsk"],
+  "difficulty": "intermediate"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "EB-635",
+  "question": "RECORD：常规数据研究报告：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-185",
+  "expected_points": [
+    "用医保/登记/EHR 数据发表",
+    "审稿要求",
+    "评估真实性",
+    "数据使用伦理与授权已完成"
+  ],
+  "forbidden_claims": [
+    "只写来自某数据库",
+    "忽略链接误差"
+  ],
+  "anchors_required": [
+    "Benchimol",
+    "RECORD"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "EB-105",
+  "question": "Kappa 与一致性：患病率会影响系数：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-075",
+  "expected_points": [
+    "两名评估者对分类结果一致性",
+    "诊断编码一致性",
+    "量表评分者间信度",
+    "评估者独立",
+    "类别互斥"
+  ],
+  "forbidden_claims": [
+    "只看 Kappa 不看一致率",
+    "用普通 Kappa 处理有序分类"
+  ],
+  "anchors_required": [
+    "Cohen",
+    "Koo"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "EB-469",
+  "question": "网络 Meta 不连通：别硬凑网络：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-169",
+  "expected_points": [
+    "有多种干预但缺乏共同比较",
+    "网络图显示分离",
+    "连通性可检查",
+    "干预定义一致"
+  ],
+  "forbidden_claims": [
+    "强行用共同对照假设连接",
+    "跨子网络比较 SUCRA"
+  ],
+  "anchors_required": [
+    "Dias",
+    "netmeta"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

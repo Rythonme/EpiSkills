@@ -1,0 +1,23 @@
+{
+  "id": "EB-633",
+  "question": "CONSORT：RCT 报告与流程图：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-183",
+  "expected_points": [
+    "写 RCT 论文",
+    "投稿前自查",
+    "审稿要求",
+    "研究为随机对照试验"
+  ],
+  "forbidden_claims": [
+    "只写随机分组不写方法",
+    "PP 当主要分析不说明"
+  ],
+  "anchors_required": [
+    "CONSORT",
+    "Schulz"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

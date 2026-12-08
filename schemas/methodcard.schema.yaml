@@ -1,0 +1,95 @@
+# MethodCard Schema v0.1
+# 决策卡标准定义：每张卡是「判断规则」而非「知识条目」
+# 校验器：scripts/kb_sync.py
+
+schema_version: "0.1"
+card_id_pattern: "^MC-[0-9]{3}-[a-z0-9-]+$"
+max_chars: 800
+min_chars: 150
+
+required_fields:
+  - id
+  - name
+  - domain
+  - scenarios
+  - when_to_use
+  - when_not_to_use
+  - key_assumptions
+  - diagnostics
+  - common_misuses
+  - anchors
+  - version
+  - effective_from
+  - status
+
+field_specs:
+  id:
+    type: string
+    pattern: "^MC-[0-9]{3}-[a-z0-9-]+$"
+    description: 唯一标识，MC-序号-英文短名
+  name:
+    type: string
+    max_length: 40
+    description: 中文决策问题，以问句或动作命名
+  domain:
+    type: enum
+    values: [design_causal, data_measurement, statistics_modeling, evidence_synthesis, reporting_repro]
+    description: 所属专业学域
+  scenarios:
+    type: array
+    min_items: 1
+    description: 关联场景包 ID 或研究场景关键词
+
+  when_to_use:
+    type: array
+    min_items: 3
+    max_items: 5
+    description: 触发条件，必须可客观判定
+  when_not_to_use:
+    type: array
+    min_items: 2
+    max_items: 3
+    description: 排除条件，防止误用
+  key_assumptions:
+    type: array
+    min_items: 1
+    description: 使用前必须检查的假设
+  diagnostics:
+    type: array
+    min_items: 1
+    item_fields: [method, r_function, interpretation]
+    description: 诊断方法，必须给出 R 函数与判读方式
+  common_misuses:
+    type: array
+    min_items: 2
+    max_items: 3
+    item_fields: [wrong_action, why_wrong, right_action]
+    description: 真实错误做法与纠正
+
+  anchors:
+    type: array
+    min_items: 2
+    item_fields: [type, citation, identifier, verified]
+    description: 权威锚点，type ∈ {literature, guideline, r_package}
+    note: verified=false 时禁止发布，必须实检 PMID/DOI 后置 true
+
+  version:
+    type: semver
+    description: 卡片版本，遵循 MAJOR.MINOR.PATCH
+  effective_from:
+    type: date
+    format: YYYY-MM-DD
+  status:
+    type: enum
+    values: [draft, review, published, deprecated]
+    description: 生命周期状态
+  supersedes:
+    type: string
+    optional: true
+    description: 废弃时指向替代卡 ID（tombstone 机制）
+
+governance:
+  publish_gate: "status=published 且所有 anchors.verified=true 且字数达标 且 EpiBench 回归通过"
+  update_flow: [propose_diff, methodology_review, version_bump, epibench_regression, publish]
+  no_auto_merge: true
+  source_of_truth: "Git 中的 Markdown 文件；索引与向量均为派生物"

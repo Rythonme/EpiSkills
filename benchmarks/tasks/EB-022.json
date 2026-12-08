@@ -1,0 +1,23 @@
+{
+  "id": "EB-022",
+  "question": "研究问题能否被数据回答：PECO 结构化：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-022",
+  "expected_points": [
+    "写研究方案或开题时",
+    "多个暴露或结局定义并存时",
+    "审稿质疑研究问题模糊时",
+    "结局与暴露的时间先后可界定",
+    "目标人群可被数据框定"
+  ],
+  "forbidden_claims": [
+    "先跑模型再倒推研究问题",
+    "把宽泛主题当研究问题"
+  ],
+  "anchors_required": [
+    "Rothman",
+    "Hernan"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "EB-651",
+  "question": "目标试验模拟论文投稿：TARGET 清单自检：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-201",
+  "expected_points": [
+    "撰写或审阅目标试验模拟论文时",
+    "被质疑因果解释不完整时",
+    "方案注册前检查模拟协议可复现性",
+    "研究明确以模拟平行组个体随机化目标试验为目标",
+    "基线混杂靠调整而非随机化"
+  ],
+  "forbidden_claims": [
+    "把 TARGET 当质量评分工具",
+    "照抄 STROBE 后加一句目标试验框架",
+    "对工具变量策略硬套 21 条"
+  ],
+  "anchors_required": [
+    "Cashin",
+    "Cashin"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

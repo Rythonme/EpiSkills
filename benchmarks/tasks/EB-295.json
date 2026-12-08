@@ -1,0 +1,24 @@
+{
+  "id": "EB-295",
+  "question": "模型校准：区分度好不代表预测准：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-115",
+  "expected_points": [
+    "构建或评估风险预测模型",
+    "模型用于个体决策",
+    "审稿要求校准",
+    "预测概率有明确阈值",
+    "有足够事件数"
+  ],
+  "forbidden_claims": [
+    "只报 AUC 就说模型好",
+    "用训练数据评估校准"
+  ],
+  "anchors_required": [
+    "Van",
+    "TRIPOD"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "EB-450",
+  "question": "发表偏倚：漏斗图与 Egger 检验：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-150",
+  "expected_points": [
+    "纳入研究≥10",
+    "怀疑小样本效应",
+    "审稿要求",
+    "效应与标准误无真实关系（无偏时）"
+  ],
+  "forbidden_claims": [
+    "漏斗图不对称就断言发表偏倚",
+    "研究数<10 做 Egger"
+  ],
+  "anchors_required": [
+    "Egger",
+    "Higgins"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

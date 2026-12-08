@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub 科研资源检索清单</title>
+<style>
+  :root {
+    --bg:#f6f8fa; --card:#fff; --ink:#1b2733; --mut:#5b6b7b;
+    --line:#e4e9f0; --pri:#1f6f8b; --pri2:#2c8aa6; --accent:#e8f3f6;
+    --head:#eef3f7;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.55; }
+  header { background:linear-gradient(120deg,var(--pri),var(--pri2)); color:#fff; padding:26px 22px 20px; }
+  header h1 { margin:0 0 6px; font-size:22px; }
+  header .sub { opacity:.92; font-size:13px; }
+  .meta { display:flex; flex-wrap:wrap; gap:8px 18px; margin-top:12px; font-size:12.5px; opacity:.95; }
+  nav { position:sticky; top:0; z-index:50; background:rgba(255,255,255,.96); backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line); padding:9px 18px; display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
+  nav a { text-decoration:none; color:var(--pri); font-size:13px; padding:4px 11px; border:1px solid var(--line);
+    border-radius:14px; background:var(--accent); white-space:nowrap; }
+  nav a:hover { background:var(--pri); color:#fff; }
+  #search { margin-left:auto; padding:6px 11px; border:1px solid var(--line); border-radius:8px;
+    font-size:13px; min-width:200px; outline:none; }
+  #search:focus { border-color:var(--pri); }
+  main { max-width:1180px; margin:0 auto; padding:18px 18px 50px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:12px; margin:16px 0; padding:16px 16px 8px;
+    box-shadow:0 1px 3px rgba(20,40,60,.05); }
+  h2 { font-size:17px; margin:2px 0 12px; display:flex; align-items:center; gap:10px; }
+  .tag { background:var(--pri); color:#fff; font-size:12px; font-weight:600; padding:2px 9px; border-radius:6px; }
+  .tbl-wrap { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; font-size:12.5px; }
+  th, td { border:1px solid var(--line); padding:7px 9px; text-align:left; vertical-align:top; }
+  thead th { background:var(--head); color:var(--pri); font-weight:600; position:sticky; top:46px; white-space:nowrap; }
+  tbody tr:nth-child(even) { background:#fafcfd; }
+  tbody tr:hover { background:var(--accent); }
+  td a { color:var(--pri2); text-decoration:none; }
+  td a:hover { text-decoration:underline; }
+  .mono { font-family:"SFMono-Regular",Consolas,monospace; }
+  #ideas h2 { border-left:4px solid var(--pri); padding-left:10px; }
+  .idea { display:flex; gap:14px; background:var(--card); border:1px solid var(--line); border-radius:12px;
+    padding:14px 16px; margin:12px 0; box-shadow:0 1px 3px rgba(20,40,60,.05); }
+  .idea-no { flex:0 0 34px; height:34px; width:34px; border-radius:50%; background:var(--pri); color:#fff;
+    display:flex; align-items:center; justify-content:center; font-weight:700; font-size:15px; }
+  .idea-body h3 { margin:2px 0 8px; font-size:15px; }
+  .idea-body ul { margin:0; padding-left:18px; }
+  .idea-body li { margin:3px 0; font-size:13px; color:var(--mut); }
+  footer { text-align:center; color:var(--mut); font-size:12px; padding:20px; }
+  .empty { display:none; }
+</style></head>
+<body>
+<header>
+  <h1>GitHub 科研资源检索清单</h1>
+  <div class="sub">五大方向高星 code / data · 链接均经直验，未编造</div>
+  <div class="meta">
+    <span>方向：流行病与卫生统计 · 空间流行病学 · 传染病流行病学 · 地理空间人工智能(GeoAI) · 行为地理学</span>
+    <span>首次检索日：2026-09-28</span>
+    <span>维护：每周一 09:00 自动更新</span>
+  </div>
+</header>
+<nav>
+  <a href="#secA">A区</a><a href="#secB">B区</a><a href="#secC">C区</a><a href="#secD">D区</a><a href="#secE">E区</a><a href="#secF">F区</a><a href="#ideas">高赞思路</a>
+  <input id="search" placeholder="搜索资源 / 关键词…" oninput="filterTbl(this.value)">
+</nav>
+<main>
+
+<section id="secA">
+  <h2><span class="tag">A</span>传染病监测类（Infectious Disease Surveillance）</h2>
+  <div class="tbl-wrap">
+  <table>
+    <thead><tr><th>编号</th><th>资源 (owner/repo)</th><th>来源/作者</th><th>Stars</th><th>语言</th><th>更新</th><th>地理覆盖</th><th>核心功能 / 附带数据</th><th>获取方式</th><th>许可证</th><th>状态</th><th>相关性</th></tr></thead>
+    <tbody>
+<tr><td>A1</td><td class="mono">epiforecasts/EpiNow2</td><td>epiforecasts</td><td>140*</td><td>R/Stan</td><td>2026-11</td><td>全球/可分区</td><td>实时 Rt、增长率、倍增时间、nowcasting、预测；含示例</td><td><a href="https://github.com/epiforecasts/EpiNow2">github.com/epiforecasts/EpiNow2</a></td><td>见仓库(Other)</td><td>已验证可下载</td><td>疫情态势感知标配</td></tr>
+<tr><td>A2</td><td class="mono">mrc-ide/EpiEstim</td><td>Anne Cori (Imperial MRC)</td><td>CRAN包(108)</td><td>R</td><td>2026-10 v2.4</td><td>全球</td><td>时变再生数 R 估计（Cori 2013）；变异株传播优势、聚合数据支持</td><td><a href="https://github.com/mrc-ide/EpiEstim">github.com/mrc-ide/EpiEstim</a></td><td>GPL-2/3</td><td>已验证可下载</td><td>Rt 经典工具</td></tr>
+<tr><td>A3</td><td class="mono">ryansmcgee/seirsplus</td><td>Ryan McGee</td><td>681</td><td>Python</td><td>持续</td><td>全球</td><td>SEIRS+ 网络模型、检测/追踪/社交距离扩展</td><td><a href="https://github.com/ryansmcgee/seirsplus">github.com/ryansmcgee/seirsplus</a></td><td>见仓库</td><td>已验证可下载</td><td>传播动力学</td></tr>
+<tr><td>A4</td><td class="mono">starsimhub/covasim</td><td>IDM</td><td>291</td><td>Python</td><td>2026-10</td><td>全球</td><td>Agent-based COVID 模拟 + 干预情景</td><td><a href="https://github.com/starsimhub/covasim">github.com/starsimhub/covasim</a></td><td>GPL</td><td>已验证可下载</td><td>干预情景模拟</td></tr>
+<tr><td>A5</td><td class="mono">EpiModel/EpiModel</td><td>Hunter/EpiModel</td><td>281</td><td>R</td><td>2026-10</td><td>全球</td><td>传染病网络/个体动力学建模</td><td><a href="https://github.com/EpiModel/EpiModel">github.com/EpiModel/EpiModel</a></td><td>GPL</td><td>已验证可下载</td><td>建模</td></tr>
+<tr><td>A6</td><td class="mono">cran/surveillance</td><td>Meyer / Höhle</td><td>CRAN包(v1.26.1)</td><td>R</td><td>2026-07</td><td>全球</td><td>时空监测、暴发检测、hhh4/twinstim/twinSIR；含 RKI 数据</td><td><a href="https://github.com/cran/surveillance">github.com/cran/surveillance</a></td><td>GPL-2</td><td>已验证可下载</td><td>监测+时空模型</td></tr>
+<tr><td>A7</td><td class="mono">CodeForPhilly/chime</td><td>CodeForPhilly</td><td>210</td><td>Python</td><td>历史</td><td>全球</td><td>COVID 医院负荷模型</td><td><a href="https://github.com/CodeForPhilly/chime">github.com/CodeForPhilly/chime</a></td><td>见仓库</td><td>已验证可下载</td><td>医疗需求预测</td></tr>
+<tr><td>A8</td><td class="mono">CSSEGISandData/COVID-19_Unified-Dataset</td><td>JHU CSSE</td><td>187</td><td>R</td><td>持续</td><td>全球</td><td>统一 COVID-19 数据集</td><td><a href="https://github.com/CSSEGISandData/COVID-19_Unified-Dataset">github.com/CSSEGISandData/COVID-19_Unified-Dataset</a></td><td>见仓库</td><td>已验证可下载</td><td>现成疫情数据</td></tr>
+<tr><td>A9</td><td class="mono">lindbrook/cholera</td><td>John Lindbrook</td><td>141</td><td>R</td><td>2026-10</td><td>伦敦</td><td>Snow 1854 霍乱地图分析（教学经典）</td><td><a href="https://github.com/lindbrook/cholera">github.com/lindbrook/cholera</a></td><td>见仓库</td><td>已验证可下载</td><td>空间流行病学案例/教学</td></tr>
+<tr><td>A10</td><td class="mono">soroushchehresa/awesome-coronavirus</td><td>S. Chehresa</td><td>1.6k</td><td>TS</td><td>持续</td><td>全球</td><td>COVID 资源大全（链接树/入口）</td><td><a href="https://github.com/soroushchehresa/awesome-coronavirus">github.com/soroushchehresa/awesome-coronavirus</a></td><td>见仓库</td><td>已验证可下载</td><td>入口索引</td></tr>
+<tr><td>A11</td><td class="mono">epinowcast/epinowcast</td><td>epinowcast 团队</td><td>67</td><td>R/Stan</td><td>2026-10</td><td>全球</td><td>模块化贝叶斯实时监测框架：nowcasting、Rt 估计、报告延迟校正；含教程</td><td><a href="https://github.com/epinowcast/epinowcast">github.com/epinowcast/epinowcast</a></td><td>MIT</td><td>已验证可下载</td><td>EpiNow2 的开源互补/替代</td></tr>
+<tr><td>A12</td><td class="mono">SORMAS-Foundation/SORMAS-Project</td><td>SORMAS Foundation</td><td>331</td><td>Java</td><td>2026-10</td><td>全球(多国部署)</td><td>开源监测与暴发响应管理系统（早预警/接触者追踪/病例管理）</td><td><a href="https://github.com/SORMAS-Foundation/SORMAS-Project">github.com/SORMAS-Foundation/SORMAS-Project</a></td><td>GPL-3</td><td>已验证可下载</td><td>监测信息系统架构参考</td></tr>
+<tr><td>A13</td><td class="mono">CDCgov/PyRenew</td><td>US CDC</td><td>29</td><td>Python</td><td>2026-10</td><td>全球</td><td>多信号贝叶斯 renewal 建模（JAX/NumPyro），Rt 与住院/死亡联合推断</td><td><a href="https://github.com/CDCgov/PyRenew">github.com/CDCgov/PyRenew</a></td><td>见仓库</td><td>已验证可下载</td><td>Rt/nowcasting（Python 官方实现）</td></tr>
+<tr><td>A14</td><td class="mono">oswaldogressani/EpiLPS</td><td>O. Gressani</td><td>21</td><td>R</td><td>2025-09</td><td>全球</td><td>拉普拉斯先验贝叶斯 Rt 估计（计算快速）</td><td><a href="https://github.com/oswaldogressani/EpiLPS">github.com/oswaldogressani/EpiLPS</a></td><td>GPL-3</td><td>已验证可下载</td><td>Rt 替代实现</td></tr>
+<tr><td>A15</td><td class="mono">Xiefeng69/EpiGNN</td><td>Xiefeng 等</td><td>33</td><td>Python</td><td>2022-10</td><td>区域</td><td>图神经网络区域疫情时空预测（ECML-PKDD 2022）</td><td><a href="https://github.com/Xiefeng69/EpiGNN">github.com/Xiefeng69/EpiGNN</a></td><td>见仓库</td><td>已验证可下载</td><td>深度学习疫情预测</td></tr>
+<tr><td>A16</td><td class="mono">seattleflu/id3c</td><td>Seattle Flu Study</td><td>22</td><td>PLpgSQL</td><td>2023-12</td><td>美国(西雅图)</td><td>实时病原监测的数据中台（ETL/API/REDCap/FHIR，监测队列数据管线）</td><td><a href="https://github.com/seattleflu/id3c">github.com/seattleflu/id3c</a></td><td>见仓库</td><td>已验证可下载</td><td>监测数据系统架构参考</td></tr>
+<tr><td>A17</td><td class="mono">denisecammarota/endemic.channels</td><td>D. Cammarota</td><td>1</td><td>R</td><td>2025-09</td><td>全球</td><td>流行病 endemic channel（流行渠道/季节性基线带）计算</td><td><a href="https://github.com/denisecammarota/endemic.channels">github.com/denisecammarota/endemic.channels</a></td><td>见仓库</td><td>已验证可下载</td><td>季节性基线(HFRS 直接可用)</td></tr>
+<tr><td>A18</td><td class="mono">lo-hfk/epyestim</td><td>Löw/HFK 团队</td><td>24</td><td>Python</td><td>2020-12</td><td>全球</td><td>EpiEstim 的 Python 移植：时变 Rt 估计</td><td><a href="https://github.com/lo-hfk/epyestim">github.com/lo-hfk/epyestim</a></td><td>见仓库</td><td>已验证可下载</td><td>Rt(Python 路线)</td></tr>
+<tr><td>A19</td><td class="mono">epiforecasts/covid-rt-estimates</td><td>epiforecasts</td><td>34</td><td>R</td><td>2025-11</td><td>全球/多国</td><td>EpiNow2 产出的国家/亚国时变 Rt 估计数据集</td><td><a href="https://github.com/epiforecasts/covid-rt-estimates">github.com/epiforecasts/covid-rt-estimates</a></td><td>见仓库</td><td>已验证可下载</td><td>Rt 现成估计/对照基准</td></tr>
+<tr><td>A20</td><td class="mono">epistorm/RtEval</td><td>EpiStorm 项目</td><td>9</td><td>HTML</td><td>2025-11</td><td>全球</td><td>各 Rt 估计软件的系统评估（方法/实现对比）</td><td><a href="https://github.com/epistorm/RtEval">github.com/epistorm/RtEval</a></td><td>见仓库</td><td>已验证可下载</td><td>Rt 工具选型参考</td></tr>
+<tr><td>A21</td><td class="mono">ashokkrish/spatialEpisim</td><td>Ashok Krish</td><td>10</td><td>R/Shiny</td><td>2024-10</td><td>全球</td><td>Shiny 应用：基于数学模型+WorldPop 栅格的传染病空间传播追踪</td><td><a href="https://github.com/ashokkrish/spatialEpisim">github.com/ashokkrish/spatialEpisim</a></td><td>见仓库</td><td>已验证可下载</td><td>空间疫情可视化/演示</td></tr>
+<tr><td>A22</td><td class="mono">fititnt/awesome-spatial-epidemiology-and-health-surveillance</td><td>fititnt</td><td>4</td><td>Python</td><td>2022-11</td><td>全球</td><td>空间流行病学与健康监测资源策展列表(草稿)</td><td><a href="https://github.com/fititnt/awesome-spatial-epidemiology-and-health-surveillance">github.com/fititnt/awesome-spatial-epidemiology-and-health-surveillance</a></td><td>见仓库</td><td>已验证可下载</td><td>方向索引(唯一空间流病专榜)</td></tr>
+<tr><td>A23</td><td class="mono">EMOD-Hub/EMOD</td><td>IDM</td><td>107</td><td>C</td><td>2026-09</td><td>全球</td><td>传染病传播个体级模拟模型(疟疾/HIV 等，EMOD 引擎)</td><td><a href="https://github.com/EMOD-Hub/EMOD">github.com/EMOD-Hub/EMOD</a></td><td>见仓库</td><td>已验证可下载</td><td>传播动力学建模</td></tr>
+<tr><td>A24</td><td class="mono">BioDynaMo/biodynamo</td><td>BioDynaMo</td><td>140</td><td>C++</td><td>2026-11</td><td>全球</td><td>高性能模块化基于个体模拟(ABM)平台，多尺度传染病/生物学模拟</td><td><a href="https://github.com/BioDynaMo/biodynamo">github.com/BioDynaMo/biodynamo</a></td><td>见仓库</td><td>已验证可下载</td><td>传播动力学建模(ABM 平台)</td></tr>
+<tr><td>A25</td><td class="mono">thoughtworks/epirust</td><td>ThoughtWorks</td><td>107</td><td>Rust</td><td>2026-09</td><td>全球</td><td>基于 Rust 的疫情代理模型(ABM)仿真框架</td><td><a href="https://github.com/thoughtworks/epirust">github.com/thoughtworks/epirust</a></td><td>见仓库</td><td>已验证可下载</td><td>传播动力学建模(ABM)</td></tr>
+<tr><td>A26</td><td class="mono">covid-19-Re/estimateR</td><td>covid-19-Re 团队</td><td>12</td><td>R</td><td>2024-09</td><td>全球</td><td>暴发/疫情有效再生数(Rt)估计与监测 R 包</td><td><a href="https://github.com/covid-19-Re/estimateR">github.com/covid-19-Re/estimateR</a></td><td>见仓库</td><td>已验证可下载</td><td>Rt 估计(补充)</td></tr>
+<tr><td>A27</td><td class="mono">adbecker/tsiR</td><td>A. Becker</td><td>9</td><td>R</td><td>2019-09</td><td>全球</td><td>时间序列 SIR 模型拟合 R 包（疫情曲线反演/参数估计）</td><td><a href="https://github.com/adbecker/tsiR">github.com/adbecker/tsiR</a></td><td>见仓库</td><td>已验证可下载</td><td>传播动力学/参数反演</td></tr>
+<tr><td>A28</td><td class="mono">cidgoh/pathogen-genomics-package</td><td>CIDGOH</td><td>13</td><td>HTML</td><td>2026-05</td><td>全球</td><td>DataHarmonizer 电子表格 web 应用：病原体基因组数据录入与校验模板</td><td><a href="https://github.com/cidgoh/pathogen-genomics-package">github.com/cidgoh/pathogen-genomics-package</a></td><td>见仓库</td><td>已验证可下载</td><td>病原体基因组监测数据标准化</td></tr>
+<tr><td>A29</td><td class="mono">seabbs/ModelTBBCGEngland</td><td>seabbs</td><td>3</td><td>HTML/Stan</td><td>2019-12</td><td>英国</td><td>英国结核病(TB)传播建模含 BCG 接种；LibBi 状态空间模型</td><td><a href="https://github.com/seabbs/ModelTBBCGEngland">github.com/seabbs/ModelTBBCGEngland</a></td><td>见仓库</td><td>已验证可下载</td><td>传染病传播建模范例</td></tr>
+<tr><td>A30</td><td class="mono">infectiousvibes/california-hpai-dissertation-code</td><td>infectiousvibes</td><td>0</td><td>R</td><td>2026-10</td><td>美国加州</td><td>加州 H5N1 高致病性禽流感 One Health 博士研究：PRISM 气候+土地覆被集成、负二项模型、ArcGIS 兼容 GIS 输出</td><td><a href="https://github.com/infectiousvibes/california-hpai-dissertation-code">github.com/infectiousvibes/california-hpai-dissertation-code</a></td><td>见仓库</td><td>已验证可下载</td><td>新发/人畜共患病空间建模</td></tr>
+<tr><td>A31</td><td class="mono">gorkira28/pertussis-2025-surveillance-priorities</td><td>gorkira28</td><td>1</td><td>SQL/QGIS</td><td>2026-10</td><td>美国(CDC)</td><td>百日咳监测分析：DuckDB SQL + QGIS 区分发病率与病例负担</td><td><a href="https://github.com/gorkira28/pertussis-2025-surveillance-priorities">github.com/gorkira28/pertussis-2025-surveillance-priorities</a></td><td>见仓库</td><td>已验证可下载</td><td>监测数据分析流程</td></tr>
+<tr><td>A32</td><td class="mono">dteichrow/epi-dossier</td><td>dteichrow</td><td>1</td><td>Python</td><td>2026-11</td><td>全球</td><td>开源疫情/公共卫生证据管线：从官方机构 RSS/API/网页采集、过滤、保守打分、去重、故事分组、时间线追踪并生成每日简报与机器可读 JSON，用于暴发监测与公共卫生写作</td><td><a href="https://github.com/dteichrow/epi-dossier">github.com/dteichrow/epi-dossier</a></td><td>见仓库</td><td>已验证可下载</td><td>暴发监测证据管线(新晋)</td></tr>
+<tr><td>A33</td><td class="mono">khalilurrrahmanridoykhan/bangladesh-climate-disease-synthesis</td><td>khalilurrrahmanridoykhan</td><td>0</td><td>Python</td><td>2026-08</td><td>孟加拉/全球</td><td>气候-疾病综合：百年尺度 CRU 趋势 + 跨疾病季节历(HPAI/Nipah/登革/AWD/JE/狂犬病) + 反照率驱动冰川融水-洪水路径，one-health 视角</td><td><a href="https://github.com/khalilurrrahmanridoykhan/bangladesh-climate-disease-synthesis">github.com/khalilurrrahmanridoykhan/bangladesh-climate-disease-synthesis</a></td><td>见仓库</td><td>已验证可下载</td><td>气候-疾病建模素材(新晋)</td></tr>
+<tr><td>A34</td><td class="mono">izabelalvares/MarburgVirus</td><td>izabelalvares</td><td>1</td><td>geospatial</td><td>2026-10</td><td>非洲</td><td>马尔堡病毒(高致死人畜共患病)传播地理制图：标注医疗/隔离/检疫需求，强调接触者追踪与全球扩散防控</td><td><a href="https://github.com/izabelalvares/MarburgVirus">github.com/izabelalvares/MarburgVirus</a></td><td>见仓库</td><td>已验证可下载</td><td>新发传染病地理制图(新晋)</td></tr>
+<tr><td>A35</td><td class="mono">WorldHealthOrganization/app</td><td>WHO</td><td>2.1k</td><td>Dart</td><td>2024-02</td><td>全球</td><td>WHO 官方 COVID-19 应用（Flutter/Dart + Firebase，数字公共卫生/暴露通知工具）</td><td><a href="https://github.com/WorldHealthOrganization/app">github.com/WorldHealthOrganization/app</a></td><td>见仓库</td><td>已验证可下载</td><td>WHO 官方数字公共卫生 App(本周高星新晋)</td></tr>
+<tr><td>A36</td><td class="mono">ResearchLuxembourg/restimator</td><td>Research Luxembourg</td><td>12</td><td>Julia</td><td>2022-10</td><td>卢森堡</td><td>实时有效再生数 Rt 估计：算法+流水线+notebook（Julia 实现，区域级实时 Rt）</td><td><a href="https://github.com/ResearchLuxembourg/restimator">github.com/ResearchLuxembourg/restimator</a></td><td>见仓库</td><td>已验证可下载</td><td>Rt 估计(Julia 路线补充)</td></tr>
+<tr><td>A37</td><td class="mono">mayavchung/enso-disease</td><td>mayavchung</td><td>1</td><td>Jupyter</td><td>2024-12</td><td>全球</td><td>ENSO(厄尔尼诺-南方涛动)驱动的 SIRS 气候-疾病动力学：理想化 SIRS-ENSO 模型 + MERRA-2/SIRS 模型代码</td><td><a href="https://github.com/mayavchung/enso-disease">github.com/mayavchung/enso-disease</a></td><td>见仓库</td><td>已验证可下载</td><td>气候-疾病动力学(one-health)</td></tr>
+<tr><td>A38</td><td class="mono">COVID-19-electronic-health-system/Corona-tracker</td><td>COVID-19 EHS</td><td>231</td><td>JavaScript</td><td>2023-01</td><td>全球</td><td>COVID 症状自查/监测 PWA（React+Blockstack 去中心化存储，患者自报症状跟踪）</td><td><a href="https://github.com/COVID-19-electronic-health-system/Corona-tracker">github.com/COVID-19-electronic-health-system/Corona-tracker</a></td><td>见仓库</td><td>已验证可下载</td><td>数字健康/症状自报监测 App(&gt;200★,活跃度低,仅作参考)</td></tr>
+<tr><td>A39</td><td class="mono">phac-nml-phrsd/ern</td><td>加拿大公共卫生署(PHAC NML-PHRS D)</td><td>6</td><td>R</td><td>2026-11-26</td><td>全球</td><td>`ern`：估计有效再生数 Rt 的 R 库（加拿大官方公共卫生机构维护，持续活跃）</td><td><a href="https://github.com/phac-nml-phrsd/ern">github.com/phac-nml-phrsd/ern</a></td><td>见仓库(Other)</td><td>已验证可下载</td><td>Rt 估计(官方机构实现,新晋)</td></tr>
+<tr><td>A40</td><td class="mono">iprincegh/covid-end-epi-neighbours</td><td>iprincegh</td><td>0</td><td>HTML/R(Quarto)</td><td>2026-11-29</td><td>西班牙(加泰罗尼亚)</td><td>COVID-19 endemic-epidemic 模型（surveillance `hhh4`）：分别以行政边界邻接 vs 出行( trips )邻接建模，含人类移动；可复现 Quarto 站点</td><td><a href="https://github.com/iprincegh/covid-end-epi-neighbours">github.com/iprincegh/covid-end-epi-neighbours</a></td><td>见仓库</td><td>已验证可下载</td><td>hhh4+移动邻接建模范例(新晋)</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+<section id="secB">
+  <h2><span class="tag">B</span>疾病制图与贝叶斯空间模型（Disease Mapping / Bayesian Spatial）</h2>
+  <div class="tbl-wrap">
+  <table>
+    <thead><tr><th>编号</th><th>资源 (owner/repo)</th><th>来源/作者</th><th>Stars</th><th>语言</th><th>更新</th><th>地理覆盖</th><th>核心功能 / 附带数据</th><th>获取方式</th><th>许可证</th><th>状态</th><th>相关性</th></tr></thead>
+    <tbody>
+<tr><td>B1</td><td class="mono">hrue/r-inla</td><td>Håvard Rue</td><td>CRAN包(源码仓)</td><td>R/C/F</td><td>2026-10</td><td>全球</td><td>INLA 潜高斯模型，BYM2 时空疾病制图</td><td><a href="https://github.com/hrue/r-inla">github.com/hrue/r-inla</a></td><td>MIT</td><td>已验证可下载(预编译安装)</td><td>贝叶斯疾病制图核心</td></tr>
+<tr><td>B2</td><td class="mono">duncanplee/CARBayes</td><td>Duncan Lee</td><td>CRAN包</td><td>R</td><td>2021 源码仓</td><td>全球</td><td>面单元 CAR 先验 GLM(MCMC)，BYM/Leroux/MCAR</td><td><a href="https://github.com/duncanplee/CARBayes">github.com/duncanplee/CARBayes</a></td><td>GPL-2</td><td>已验证可下载</td><td>面数据空间模型</td></tr>
+<tr><td>B3</td><td class="mono">olatunjijohnson/SDALGCP</td><td>O. Johnson</td><td>4</td><td>R</td><td>2025-11</td><td>全球</td><td>空间聚合计数连续推断（geostatistics）</td><td><a href="https://github.com/olatunjijohnson/SDALGCP">github.com/olatunjijohnson/SDALGCP</a></td><td>见仓库</td><td>已验证可下载</td><td>连续面疾病制图</td></tr>
+<tr><td>B4</td><td class="mono">Holin-Chen/Chinese-HIV-Spatial-Analysis</td><td>Holin Chen</td><td>1</td><td>HTML/R</td><td>2021</td><td>中国省级</td><td>HIV 空间异质 + 教育/医疗协变量</td><td><a href="https://github.com/Holin-Chen/Chinese-HIV-Spatial-Analysis">github.com/Holin-Chen/Chinese-HIV-Spatial-Analysis</a></td><td>见仓库</td><td>已验证可下载</td><td>中国场景可直接借鉴</td></tr>
+<tr><td>B5</td><td class="mono">ConnorDonegan/geostan</td><td>Connor Donegan</td><td>83</td><td>R/Stan</td><td>2025-07</td><td>全球</td><td>贝叶斯空间分析：ICAR/BYM 空间模型、空间回归、疾病风险制图，与 Stan 集成</td><td><a href="https://github.com/ConnorDonegan/geostan">github.com/ConnorDonegan/geostan</a></td><td>GPL-3</td><td>已验证可下载</td><td>贝叶斯疾病制图(R 轻量路线)</td></tr>
+<tr><td>B6</td><td class="mono">spatialstatisticsupna/bigDM</td><td>UPNA 空间统计组</td><td>18</td><td>R</td><td>2026-10</td><td>全球</td><td>高维数据可扩展贝叶斯疾病制图（空间因子/SCM 模型）</td><td><a href="https://github.com/spatialstatisticsupna/bigDM">github.com/spatialstatisticsupna/bigDM</a></td><td>见仓库</td><td>已验证可下载</td><td>大规模面数据制图</td></tr>
+<tr><td>B7</td><td class="mono">rudeboybert/SpatialEpi</td><td>Reed College</td><td>34</td><td>R</td><td>2023-02</td><td>全球</td><td>空间流行病学方法与数据（聚簇检验、地图数据）</td><td><a href="https://github.com/rudeboybert/SpatialEpi">github.com/rudeboybert/SpatialEpi</a></td><td>GPL</td><td>已验证可下载</td><td>教学+方法基础</td></tr>
+<tr><td>B8</td><td class="mono">inlabru-org/inlabru</td><td>INLA 团队(Finn Lindgren 等)</td><td>132</td><td>R</td><td>2026-11</td><td>全球</td><td>基于 INLA 的灵活空间/时空建模：点过程(SPDE/LGCP)、空间协变量、连续面推断</td><td><a href="https://github.com/inlabru-org/inlabru">github.com/inlabru-org/inlabru</a></td><td>见仓库</td><td>已验证可下载</td><td>INLA 生态核心扩展(新晋)</td></tr>
+<tr><td>B9</td><td class="mono">duncanplee/CARBayesST</td><td>Duncan Lee</td><td>14</td><td>R</td><td>2023-01</td><td>全球</td><td>面单元时空 CAR 广义线性混合模型（CARBayes 的时空版）</td><td><a href="https://github.com/duncanplee/CARBayesST">github.com/duncanplee/CARBayesST</a></td><td>见仓库</td><td>已验证可下载</td><td>时空面数据模型</td></tr>
+<tr><td>B10</td><td class="mono">vicmic13/Covid_Joint_CasesDeaths</td><td>V. Michal 等</td><td>0</td><td>R</td><td>2022-04</td><td>蒙特利尔</td><td>病例+死亡联合层级模型、空间混杂(spatial confounding)处理范例</td><td><a href="https://github.com/vicmic13/Covid_Joint_CasesDeaths">github.com/vicmic13/Covid_Joint_CasesDeaths</a></td><td>见仓库</td><td>已验证可下载</td><td>联合建模/空间混杂范例</td></tr>
+<tr><td>B11</td><td class="mono">Ziaf021/WNV_SpatialDiffusion_Climate_Europe</td><td>Zia F.</td><td>1</td><td>R</td><td>2026-09</td><td>欧洲(1088 NUTS3)</td><td>西尼罗病毒入侵风险的贝叶斯空间扩散+时间事件模型</td><td><a href="https://github.com/Ziaf021/WNV_SpatialDiffusion_Climate_Europe">github.com/Ziaf021/WNV_SpatialDiffusion_Climate_Europe</a></td><td>见仓库</td><td>已验证可下载</td><td>虫媒空间扩散建模范例</td></tr>
+<tr><td>B12</td><td class="mono">becarioprecario/INLAMSM</td><td>becarioprecario</td><td>22</td><td>R</td><td>2025-09</td><td>全球</td><td>基于 INLA 的格点数据多元空间模型（多变量响应联合建模）</td><td><a href="https://github.com/becarioprecario/INLAMSM">github.com/becarioprecario/INLAMSM</a></td><td>见仓库</td><td>已验证可下载</td><td>多元空间建模(INLA 扩展)</td></tr>
+<tr><td>B13</td><td class="mono">eliaskrainski/INLAspacetime</td><td>E. Krainski (INLA 核心开发者)</td><td>9</td><td>R</td><td>2026-10</td><td>全球</td><td>用 INLA 拟合空间与时空潜变量模型（SPDE/时空）</td><td><a href="https://github.com/eliaskrainski/INLAspacetime">github.com/eliaskrainski/INLAspacetime</a></td><td>见仓库</td><td>已验证可下载</td><td>时空 INLA 建模</td></tr>
+<tr><td>B14</td><td class="mono">statguy/SpaceTimeModels</td><td>statguy</td><td>17</td><td>R</td><td>2017-05</td><td>全球</td><td>用 INLA 拟合参数化空间与时空模型的 R 包（SpaceTimeModels，含时空潜变量）</td><td><a href="https://github.com/statguy/SpaceTimeModels">github.com/statguy/SpaceTimeModels</a></td><td>见仓库</td><td>已验证可下载</td><td>INLA 时空建模(R 路线)</td></tr>
+<tr><td>B15</td><td class="mono">ehm-lab/hydromet_dengue</td><td>ehm-lab</td><td>0</td><td>R/Stan</td><td>2025-02</td><td>巴西</td><td>登革热环境风险的贝叶斯时空建模（分布式滞后模型）</td><td><a href="https://github.com/ehm-lab/hydromet_dengue">github.com/ehm-lab/hydromet_dengue</a></td><td>见仓库</td><td>已验证可下载</td><td>虫媒传染病贝叶斯时空建模</td></tr>
+<tr><td>B16</td><td class="mono">a-janssens/case_study</td><td>a-janssens</td><td>0</td><td>R</td><td>2024-06</td><td>全球(方法)</td><td>论文&quot;基于初级保健登记数据的模型化疾病制图&quot;案例研究 R 代码</td><td><a href="https://github.com/a-janssens/case_study">github.com/a-janssens/case_study</a></td><td>见仓库</td><td>已验证可下载</td><td>疾病制图方法案例(真实登记数据)</td></tr>
+<tr><td>B17</td><td class="mono">tiwowi/sud-ndarfur-amn-interp</td><td>tiwowi</td><td>0</td><td>R</td><td>2025-06</td><td>苏丹(南达尔富尔)</td><td>急性营养不良空间插值，识别关切区域(spatial interpolation，方法可迁移至疾病风险面插值)</td><td><a href="https://github.com/tiwowi/sud-ndarfur-amn-interp">github.com/tiwowi/sud-ndarfur-amn-interp</a></td><td>见仓库</td><td>已验证可下载</td><td>疾病制图/空间插值(新晋)</td></tr>
+<tr><td>B18</td><td class="mono">MoooooLee/CARBayesCopula</td><td>MoooooLee</td><td>2</td><td>R</td><td>2025-11</td><td>全球</td><td>CAR-Copula 多元空间建模（CARBayes 家族扩展，多元计数联合空间依赖）</td><td><a href="https://github.com/MoooooLee/CARBayesCopula">github.com/MoooooLee/CARBayesCopula</a></td><td>见仓库</td><td>已验证可下载</td><td>多元空间 CAR(新晋,B 区补充)</td></tr>
+<tr><td>B19</td><td class="mono">NellyRo/nigeria-bayesian-spatial-epi</td><td>Nelly Ro</td><td>0</td><td>Python</td><td>2026-11-28</td><td>尼日利亚(36 州+FCT)</td><td>儿童健康风险的贝叶斯小域估计：Moran&#x27;s I / LISA + PyMC 实现 BYM2 + Streamlit 交互面板；完整可复现</td><td><a href="https://github.com/NellyRo/nigeria-bayesian-spatial-epi">github.com/NellyRo/nigeria-bayesian-spatial-epi</a></td><td>MIT</td><td>已验证可下载</td><td>BYM2 小域估计(PyMC 路线,新晋,方法贴合度高)</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+<section id="secC">
+  <h2><span class="tag">C</span>空间流行病学与地理分析工具（Spatial Epi &amp; Geo Tools）</h2>
+  <div class="tbl-wrap">
+  <table>
+    <thead><tr><th>编号</th><th>资源 (owner/repo)</th><th>来源/作者</th><th>Stars</th><th>语言</th><th>更新</th><th>地理覆盖</th><th>核心功能 / 附带数据</th><th>获取方式</th><th>许可证</th><th>状态</th><th>相关性</th></tr></thead>
+    <tbody>
+<tr><td>C1</td><td class="mono">gboeing/osmnx</td><td>Geoff Boeing</td><td>5.9k</td><td>Python</td><td>2026</td><td>全球(OSM)</td><td>路网/设施下载、建模、可视化</td><td><a href="https://github.com/gboeing/osmnx">github.com/gboeing/osmnx</a></td><td>MIT</td><td>已验证可下载</td><td>医疗可达性、活动空间</td></tr>
+<tr><td>C2</td><td class="mono">uber/h3</td><td>Uber</td><td>6.8k</td><td>C</td><td>持续</td><td>全球</td><td>六边形分层空间索引</td><td><a href="https://github.com/uber/h3">github.com/uber/h3</a></td><td>Apache-2.0</td><td>已验证可下载</td><td>网格化暴露、空间聚合</td></tr>
+<tr><td>C3</td><td class="mono">geopandas/geopandas</td><td>GeoPandas</td><td>5.3k</td><td>Python</td><td>2026</td><td>全球</td><td>矢量地理数据底座</td><td><a href="https://github.com/geopandas/geopandas">github.com/geopandas/geopandas</a></td><td>BSD</td><td>已验证可下载</td><td>空间数据底座</td></tr>
+<tr><td>C4</td><td class="mono">keplergl/kepler.gl</td><td>Kepler</td><td>12.1k</td><td>TS</td><td>持续</td><td>全球</td><td>大规模地理可视化</td><td><a href="https://github.com/keplergl/kepler.gl">github.com/keplergl/kepler.gl</a></td><td>MIT</td><td>已验证可下载</td><td>成果展示</td></tr>
+<tr><td>C5</td><td class="mono">OSGeo/gdal</td><td>OSGeo</td><td>6.2k</td><td>C++</td><td>2026-11</td><td>全球</td><td>栅格/矢量格式转换</td><td><a href="https://github.com/OSGeo/gdal">github.com/OSGeo/gdal</a></td><td>MIT</td><td>已验证可下载</td><td>遥感数据 IO</td></tr>
+<tr><td>C6</td><td class="mono">jblindsay/whitebox-tools</td><td>J. Lindsay</td><td>1.2k</td><td>Rust</td><td>2026-05</td><td>全球</td><td>地形/水文地理处理</td><td><a href="https://github.com/jblindsay/whitebox-tools">github.com/jblindsay/whitebox-tools</a></td><td>MIT</td><td>已验证可下载</td><td>环境协变量提取</td></tr>
+<tr><td>C7</td><td class="mono">pysal/mgwr</td><td>PySAL</td><td>432</td><td>Python/Notebook</td><td>2026-10</td><td>全球</td><td>多尺度地理加权回归（MGWR），局部多尺度带宽</td><td><a href="https://github.com/pysal/mgwr">github.com/pysal/mgwr</a></td><td>BSD-3</td><td>已验证可下载</td><td>局部空间回归核心</td></tr>
+<tr><td>C8</td><td class="mono">OSGeo/grass</td><td>OSGeo</td><td>1.2k</td><td>C/Python</td><td>2026-10</td><td>全球</td><td>GRASS GIS 开源地理处理引擎（栅格/矢量/时空）</td><td><a href="https://github.com/OSGeo/grass">github.com/OSGeo/grass</a></td><td>GPL-2</td><td>已验证可下载</td><td>GIS 引擎</td></tr>
+<tr><td>C9</td><td class="mono">Circuitscape/Circuitscape.jl</td><td>Circuitscape</td><td>149</td><td>Julia</td><td>2026-09</td><td>全球</td><td>电路理论景观连通性分析（扩散/连接度）</td><td><a href="https://github.com/Circuitscape/Circuitscape.jl">github.com/Circuitscape/Circuitscape.jl</a></td><td>MIT</td><td>已验证可下载</td><td>景观连通/扩散廊道</td></tr>
+<tr><td>C10</td><td class="mono">sentinelsat/sentinelsat</td><td>Sentinelsat</td><td>1k</td><td>Python</td><td>2024-10</td><td>全球</td><td>搜索与下载 Copernicus Sentinel 卫星影像</td><td><a href="https://github.com/sentinelsat/sentinelsat">github.com/sentinelsat/sentinelsat</a></td><td>GPL-3</td><td>已验证可下载</td><td>遥感数据下载</td></tr>
+<tr><td>C11</td><td class="mono">mmann1123/pyGIS</td><td>M. Mann</td><td>198</td><td>Jupyter</td><td>2026-08</td><td>全球</td><td>Python 地理空间在线教材（矢量/栅格/空间分析全流程）</td><td><a href="https://github.com/mmann1123/pyGIS">github.com/mmann1123/pyGIS</a></td><td>见仓库</td><td>已验证可下载</td><td>入门教材</td></tr>
+<tr><td>C12</td><td class="mono">graphhopper/graphhopper</td><td>GraphHopper</td><td>6.8k</td><td>Java</td><td>2026-11</td><td>全球(OSM)</td><td>OpenStreetMap 开源路由引擎（最短路径/等时圈/矩阵距离，可自建服务）</td><td><a href="https://github.com/graphhopper/graphhopper">github.com/graphhopper/graphhopper</a></td><td>见仓库</td><td>已验证可下载</td><td>可达性/路径分析</td></tr>
+<tr><td>C13</td><td class="mono">CesiumGS/cesium</td><td>Cesium GS</td><td>16k</td><td>JS</td><td>2026-11</td><td>全球</td><td>3D 地球/地图可视化引擎（时序动画、地形）</td><td><a href="https://github.com/CesiumGS/cesium">github.com/CesiumGS/cesium</a></td><td>见仓库</td><td>已验证可下载</td><td>3D 成果展示</td></tr>
+<tr><td>C14</td><td class="mono">tiwowi/wowi</td><td>T. W.</td><td>1</td><td>R</td><td>2026-10</td><td>全球</td><td>SaTScan 路线的高发生率空间聚类探测（急性营养不良案例）</td><td><a href="https://github.com/tiwowi/wowi">github.com/tiwowi/wowi</a></td><td>见仓库</td><td>已验证可下载</td><td>时空扫描聚类</td></tr>
+<tr><td>C15</td><td class="mono">rohans11/metabolic-trends</td><td>Rohan S.</td><td>0</td><td>Python</td><td>2026-07</td><td>美国(县)</td><td>可复现县尺度空间流行病学全流程：Moran&#x27;s I/LISA + BRFSS/PLACES/ACS 协变量</td><td><a href="https://github.com/rohans11/metabolic-trends">github.com/rohans11/metabolic-trends</a></td><td>见仓库</td><td>已验证可下载</td><td>空间自相关工作流模板</td></tr>
+<tr><td>C16</td><td class="mono">parker-group/earth-observation-howto</td><td>Parker Group</td><td>0</td><td>Jupyter</td><td>2026-07</td><td>全球</td><td>公共卫生研究用的对地观测/气候数据提取实操指南（NOAA ISD/ERA5/MODIS/Landsat zonal stats）</td><td><a href="https://github.com/parker-group/earth-observation-howto">github.com/parker-group/earth-observation-howto</a></td><td>见仓库</td><td>已验证可下载</td><td>遥感协变量提取教程</td></tr>
+<tr><td>C17</td><td class="mono">mmann1123/pyGIS</td><td>M. Mann</td><td>198</td><td>Jupyter</td><td>2026-10</td><td>全球</td><td>Python 地理空间在线教材（矢量/栅格/空间分析全流程，覆盖核心 geospatial 功能）</td><td><a href="https://github.com/mmann1123/pyGIS">github.com/mmann1123/pyGIS</a></td><td>见仓库</td><td>已验证可下载</td><td>入门教材(高星)</td></tr>
+<tr><td>C18</td><td class="mono">t-pollington/tau-statistic-speedup</td><td>t-pollington</td><td>1</td><td>C++</td><td>2019-09</td><td>全球</td><td>tau 统计量（相对患病率比形式，源自 R 的 IDSpatialStats 包）优化实现，空间聚集/升高患病率检测</td><td><a href="https://github.com/t-pollington/tau-statistic-speedup">github.com/t-pollington/tau-statistic-speedup</a></td><td>见仓库</td><td>已验证可下载</td><td>空间聚集检验(Scan 替代)</td></tr>
+<tr><td>C19</td><td class="mono">healthinnovation/epi-rgee</td><td>healthinnovation</td><td>4</td><td>HTML/R</td><td>2023-01</td><td>秘鲁</td><td>应用于流行病学研究的 rgee 工作坊（R 调用 Google Earth Engine API）</td><td><a href="https://github.com/healthinnovation/epi-rgee">github.com/healthinnovation/epi-rgee</a></td><td>见仓库</td><td>已验证可下载</td><td>GEE 遥感协变量提取(流病)</td></tr>
+<tr><td>C20</td><td class="mono">foadnamjoo/sampling-region-scan</td><td>foadnamjoo</td><td>1</td><td>Python</td><td>2026-08</td><td>全球</td><td>区域聚合空间扫描统计（sampling for region-aggregated spatial scan statistics），更高检出力且比 FlexScan 快约 3000×，用于疾病空间聚集探测</td><td><a href="https://github.com/foadnamjoo/sampling-region-scan">github.com/foadnamjoo/sampling-region-scan</a></td><td>见仓库</td><td>已验证可下载</td><td>时空扫描聚类(Scan 轻量加速)</td></tr>
+<tr><td>C21</td><td class="mono">spatial-epidemiology/spatial-epidemiology</td><td>spatial-epidemiology</td><td>0</td><td>Python</td><td>2026-09</td><td>全球</td><td>生产级空间流行病学与公共卫生 GIS 自动化：疾病聚类、医疗可及性、隐私保护空间分析(pysal/geopandas/差分隐私)，可复用管线</td><td><a href="https://github.com/spatial-epidemiology/spatial-epidemiology">github.com/spatial-epidemiology/spatial-epidemiology</a></td><td>见仓库</td><td>已验证可下载</td><td>空间流病 GIS 自动化工具包(新晋)</td></tr>
+<tr><td>C22</td><td class="mono">halil-tosun/FMD-Multispecies-Economics-Samsun</td><td>halil-tosun</td><td>0</td><td>Python</td><td>2026-07</td><td>土耳其(286 农场)</td><td>口蹄疫多物种经济损失量化 + Moran&#x27;s I 空间自相关(多物种分析，含聚类稳健误)</td><td><a href="https://github.com/halil-tosun/FMD-Multispecies-Economics-Samsun">github.com/halil-tosun/FMD-Multispecies-Economics-Samsun</a></td><td>见仓库</td><td>已验证可下载</td><td>空间自相关应用范例(新晋)</td></tr>
+<tr><td>C23</td><td class="mono">bilawalsidhu/gods-eye-view</td><td>bilawalsidhu</td><td>66.4k</td><td>JavaScript</td><td>2026-11</td><td>全球</td><td>浏览器内&quot;间谍卫星模拟器&quot;：在照片级 3D 地球上叠加真实开源空间情报（OSINT，WebGL/Cesium，卫星影像/航班/船舶实时追踪）</td><td><a href="https://github.com/bilawalsidhu/gods-eye-view">github.com/bilawalsidhu/gods-eye-view</a></td><td>见仓库</td><td>已验证可下载</td><td>实时空间情报/3D 地球可视化(本周最高星新晋)</td></tr>
+<tr><td>C24</td><td class="mono">Turfjs/turf</td><td>Turf.js</td><td>10.6k</td><td>TypeScript</td><td>2026-11</td><td>全球</td><td>模块化地理空间分析引擎（GeoJSON 几何/空间关系/测量/插值，JS/TS 全平台）</td><td><a href="https://github.com/Turfjs/turf">github.com/Turfjs/turf</a></td><td>见仓库</td><td>已验证可下载</td><td>空间分析工具底座(高星新晋)</td></tr>
+<tr><td>C25</td><td class="mono">tidwall/tile38</td><td>tidwall</td><td>9.8k</td><td>Go</td><td>2026-11</td><td>全球</td><td>实时地理空间数据库与地理围栏（空间索引/邻近搜索/地理围栏事件订阅）</td><td><a href="https://github.com/tidwall/tile38">github.com/tidwall/tile38</a></td><td>见仓库</td><td>已验证可下载</td><td>实时空间数据/围栏底座(高星新晋)</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+<section id="secD">
+  <h2><span class="tag">D</span>地理空间人工智能（GeoAI）</h2>
+  <div class="tbl-wrap">
+  <table>
+    <thead><tr><th>编号</th><th>资源 (owner/repo)</th><th>来源/作者</th><th>Stars</th><th>语言</th><th>更新</th><th>地理覆盖</th><th>核心功能 / 附带数据</th><th>获取方式</th><th>许可证</th><th>状态</th><th>相关性</th></tr></thead>
+    <tbody>
+<tr><td>D1</td><td class="mono">torchgeo/torchgeo</td><td>TorchGeo</td><td>4.2k</td><td>Python</td><td>2026-10</td><td>全球</td><td>地理数据 DL 数据集/采样/预训练</td><td><a href="https://github.com/torchgeo/torchgeo">github.com/torchgeo/torchgeo</a></td><td>MIT</td><td>已验证可下载</td><td>遥感深度学习底座</td></tr>
+<tr><td>D2</td><td class="mono">opengeos/geoai</td><td>OpenGeoSys</td><td>3.5k</td><td>Python</td><td>2026-11</td><td>全球</td><td>GeoAI 综合工具</td><td><a href="https://github.com/opengeos/geoai">github.com/opengeos/geoai</a></td><td>MIT</td><td>已验证可下载</td><td>入门综合</td></tr>
+<tr><td>D3</td><td class="mono">opengeos/segment-geospatial</td><td>Q. Wu</td><td>4.2k</td><td>Python</td><td>2026-11</td><td>全球</td><td>SAM 分割地理数据</td><td><a href="https://github.com/opengeos/segment-geospatial">github.com/opengeos/segment-geospatial</a></td><td>MIT</td><td>已验证可下载</td><td>建成环境/土地利用提取</td></tr>
+<tr><td>D4</td><td class="mono">gee-community/geemap</td><td>Q. Wu</td><td>4.1k</td><td>Python</td><td>2026-11</td><td>全球</td><td>GEE 交互分析可视化</td><td><a href="https://github.com/gee-community/geemap">github.com/gee-community/geemap</a></td><td>MIT</td><td>已验证可下载</td><td>遥感时序</td></tr>
+<tr><td>D5</td><td class="mono">opengeos/leafmap</td><td>OpenGeoSys</td><td>3.8k</td><td>Python</td><td>2026</td><td>全球</td><td>交互制图</td><td><a href="https://github.com/opengeos/leafmap">github.com/opengeos/leafmap</a></td><td>MIT</td><td>已验证可下载</td><td>可视化</td></tr>
+<tr><td>D6</td><td class="mono">azavea/raster-vision</td><td>Azavea</td><td>2.2k</td><td>Python</td><td>2026-06</td><td>全球</td><td>卫星影像 DL 框架</td><td><a href="https://github.com/azavea/raster-vision">github.com/azavea/raster-vision</a></td><td>Apache-2.0</td><td>已验证可下载</td><td>目标检测/分割</td></tr>
+<tr><td>D7</td><td class="mono">satellite-image-deep-learning/techniques</td><td>SIDL</td><td>10.3k</td><td>综述</td><td>2026-10</td><td>全球</td><td>卫星影像 DL 技术总览</td><td><a href="https://github.com/satellite-image-deep-learning/techniques">github.com/satellite-image-deep-learning/techniques</a></td><td>见仓库</td><td>已验证可下载</td><td>方法总览(高星)</td></tr>
+<tr><td>D8</td><td class="mono">c2g-dev/city2graph</td><td>city2graph</td><td>1.9k</td><td>Python</td><td>2026</td><td>全球</td><td>城市转图(GNN/空间网络)</td><td><a href="https://github.com/c2g-dev/city2graph">github.com/c2g-dev/city2graph</a></td><td>见仓库</td><td>已验证可下载</td><td>城市形态/可达性 GNN</td></tr>
+<tr><td>D9</td><td class="mono">deepVector/geospatial-machine-learning</td><td>deepVector</td><td>709</td><td>资源列表</td><td>2018</td><td>全球</td><td>GeoML 资源策展</td><td><a href="https://github.com/deepVector/geospatial-machine-learning">github.com/deepVector/geospatial-machine-learning</a></td><td>见仓库</td><td>已验证可下载</td><td>入门索引</td></tr>
+<tr><td>D10</td><td class="mono">torchgeo/terratorch</td><td>TorchGeo</td><td>868</td><td>Python</td><td>2026-10</td><td>全球</td><td>地理空间基础模型(GFM)微调工具包（Prithvi/Clay 等）</td><td><a href="https://github.com/torchgeo/terratorch">github.com/torchgeo/terratorch</a></td><td>MIT</td><td>已验证可下载</td><td>GFM 前沿底座</td></tr>
+<tr><td>D11</td><td class="mono">obss/sahi</td><td>OBSS</td><td>5.6k</td><td>Python</td><td>2026-11</td><td>全球</td><td>切片/平铺推理框架（大影像检测/分割，兼容 YOLO 等）</td><td><a href="https://github.com/obss/sahi">github.com/obss/sahi</a></td><td>MIT</td><td>已验证可下载</td><td>大图目标检测</td></tr>
+<tr><td>D12</td><td class="mono">VMarsocci/pangaea-bench</td><td>V. Marsocci</td><td>288</td><td>Python</td><td>2025-07</td><td>全球</td><td>地理空间基础模型鲁棒性评测基准</td><td><a href="https://github.com/VMarsocci/pangaea-bench">github.com/VMarsocci/pangaea-bench</a></td><td>见仓库</td><td>已验证可下载</td><td>GFM 评估</td></tr>
+<tr><td>D13</td><td class="mono">zhu-xlab/DOFA</td><td>ZHU-X Lab</td><td>216</td><td>Python</td><td>2026-07</td><td>全球</td><td>跨模态地球观测基础模型（DOFA）</td><td><a href="https://github.com/zhu-xlab/DOFA">github.com/zhu-xlab/DOFA</a></td><td>见仓库</td><td>已验证可下载</td><td>RS 基础模型</td></tr>
+<tr><td>D14</td><td class="mono">zjuwss/gnnwr</td><td>ZJU</td><td>200</td><td>Python</td><td>2026-06</td><td>全球</td><td>地理神经网络加权回归（GNNWR / GTNNWR）</td><td><a href="https://github.com/zjuwss/gnnwr">github.com/zjuwss/gnnwr</a></td><td>见仓库</td><td>已验证可下载</td><td>时空局部回归(AI 版 GWR)</td></tr>
+<tr><td>D15</td><td class="mono">sacridini/Awesome-Geospatial</td><td>sacridini</td><td>5.4k</td><td>资源列表</td><td>2026-11</td><td>全球</td><td>地理空间工具与资源大全</td><td><a href="https://github.com/sacridini/Awesome-Geospatial">github.com/sacridini/Awesome-Geospatial</a></td><td>见仓库</td><td>已验证可下载</td><td>入口索引</td></tr>
+<tr><td>D16</td><td class="mono">chrieke/awesome-satellite-imagery-datasets</td><td>chrieke</td><td>3.9k</td><td>资源列表</td><td>2022-07</td><td>全球</td><td>卫星影像训练数据集大全（含标注）</td><td><a href="https://github.com/chrieke/awesome-satellite-imagery-datasets">github.com/chrieke/awesome-satellite-imagery-datasets</a></td><td>见仓库</td><td>已验证可下载</td><td>数据集索引</td></tr>
+<tr><td>D17</td><td class="mono">wenhwu/awesome-remote-sensing-change-detection</td><td>wenhwu</td><td>2.4k</td><td>资源列表</td><td>2026-09</td><td>全球</td><td>遥感变化检测数据集/方法/竞赛汇总</td><td><a href="https://github.com/wenhwu/awesome-remote-sensing-change-detection">github.com/wenhwu/awesome-remote-sensing-change-detection</a></td><td>见仓库</td><td>已验证可下载</td><td>变化检测方法总览</td></tr>
+<tr><td>D18</td><td class="mono">jayin92/Skyfall-GS</td><td>jayin92</td><td>1k</td><td>Python</td><td>2026-09</td><td>全球</td><td>从卫星影像合成沉浸式 3D 城市场景（ECCV 2026）</td><td><a href="https://github.com/jayin92/Skyfall-GS">github.com/jayin92/Skyfall-GS</a></td><td>见仓库</td><td>已验证可下载</td><td>3D 城市重建(前沿)</td></tr>
+<tr><td>D19</td><td class="mono">opengeos/GeoLibre</td><td>OpenGeoSys</td><td>8.8k</td><td>TS</td><td>2026-11</td><td>全球</td><td>轻量云原生 GIS 平台（浏览器/桌面/Jupyter 内运行，交互分析）</td><td><a href="https://github.com/opengeos/GeoLibre">github.com/opengeos/GeoLibre</a></td><td>见仓库</td><td>已验证可下载</td><td>新一代 GIS 平台</td></tr>
+<tr><td>D20</td><td class="mono">giswqs/earthengine-py-notebooks</td><td>Q. Wu</td><td>1.6k</td><td>Jupyter</td><td>2021-03</td><td>全球</td><td>360+ Google Earth Engine Python 交互示例（遥感时序/制图）</td><td><a href="https://github.com/giswqs/earthengine-py-notebooks">github.com/giswqs/earthengine-py-notebooks</a></td><td>见仓库</td><td>已验证可下载</td><td>GEE 教程生态</td></tr>
+<tr><td>D21</td><td class="mono">awesome-spectral-indices/awesome-spectral-indices</td><td>社区</td><td>1.2k</td><td>资源列表</td><td>2026-10</td><td>全球</td><td>遥感光谱指数大全（NDVI/NDWI/NBR 等，公式+出处速查）</td><td><a href="https://github.com/awesome-spectral-indices/awesome-spectral-indices">github.com/awesome-spectral-indices/awesome-spectral-indices</a></td><td>见仓库</td><td>已验证可下载</td><td>遥感指数速查</td></tr>
+<tr><td>D22</td><td class="mono">sshuair/awesome-gis</td><td>sshuair</td><td>5.6k</td><td>资源列表</td><td>2026</td><td>全球</td><td>GIS 相关资源聚合（制图/分析/开发/数据/课程/地图站点）</td><td><a href="https://github.com/sshuair/awesome-gis">github.com/sshuair/awesome-gis</a></td><td>见仓库</td><td>已验证可下载</td><td>入口索引</td></tr>
+<tr><td>D23</td><td class="mono">opengeos/RustGIS</td><td>OpenGeoSys</td><td>3k</td><td>Rust</td><td>2026-11</td><td>全球</td><td>纯 Rust 的轻量快速开源 GIS 引擎</td><td><a href="https://github.com/opengeos/RustGIS">github.com/opengeos/RustGIS</a></td><td>见仓库</td><td>已验证可下载</td><td>通用 GIS 引擎</td></tr>
+<tr><td>D24</td><td class="mono">opengeos/Awesome-GEE</td><td>OpenGeoSys</td><td>1.3k</td><td>资源列表</td><td>持续</td><td>全球</td><td>Google Earth Engine 资源策展列表</td><td><a href="https://github.com/opengeos/Awesome-GEE">github.com/opengeos/Awesome-GEE</a></td><td>见仓库</td><td>已验证可下载</td><td>GEE 入口索引</td></tr>
+<tr><td>D25</td><td class="mono">acgeospatial/awesome-earthobservation-code</td><td>acgeospatial</td><td>1.4k</td><td>资源列表</td><td>持续</td><td>全球</td><td>地球观测/遥感代码·教程·项目·数据集汇总</td><td><a href="https://github.com/acgeospatial/awesome-earthobservation-code">github.com/acgeospatial/awesome-earthobservation-code</a></td><td>见仓库</td><td>已验证可下载</td><td>遥感代码索引</td></tr>
+<tr><td>D26</td><td class="mono">samapriya/awesome-gee-community-datasets</td><td>Samapriya</td><td>1.2k</td><td>资源列表</td><td>持续</td><td>全球</td><td>社区贡献的 GEE 公开数据集目录</td><td><a href="https://github.com/samapriya/awesome-gee-community-datasets">github.com/samapriya/awesome-gee-community-datasets</a></td><td>见仓库</td><td>已验证可下载</td><td>GEE 数据集索引</td></tr>
+<tr><td>D27</td><td class="mono">satellite-image-deep-learning/datasets</td><td>SIDL</td><td>1.2k</td><td>资源列表</td><td>持续</td><td>全球</td><td>卫星影像深度学习训练数据集大全</td><td><a href="https://github.com/satellite-image-deep-learning/datasets">github.com/satellite-image-deep-learning/datasets</a></td><td>见仓库</td><td>已验证可下载</td><td>数据集索引</td></tr>
+<tr><td>D28</td><td class="mono">hyperknot/openfreemap</td><td>hyperknot</td><td>6.5k</td><td>Python</td><td>2026-11</td><td>全球</td><td>基于 OSM 的免费开源地图托管与自定义底图样式</td><td><a href="https://github.com/hyperknot/openfreemap">github.com/hyperknot/openfreemap</a></td><td>见仓库</td><td>已验证可下载</td><td>成果展示底图托管</td></tr>
+<tr><td>D29</td><td class="mono">michaeltrs/DeepSatData</td><td>michaeltrs</td><td>44</td><td>Python</td><td>2022-05</td><td>全球</td><td>从卫星影像自动创建机器学习数据集（标注/切片/配准流水线）</td><td><a href="https://github.com/michaeltrs/DeepSatData">github.com/michaeltrs/DeepSatData</a></td><td>见仓库</td><td>已验证可下载</td><td>GeoAI 训练数据制备</td></tr>
+<tr><td>D30</td><td class="mono">DPIRD-DMA/OmniWaterMask</td><td>DPIRD-DMA</td><td>50</td><td>Python</td><td>2026-10</td><td>全球</td><td>卫星/航空影像高精度水体分割库，结合深度学习 + NDWI + 矢量数据</td><td><a href="https://github.com/DPIRD-DMA/OmniWaterMask">github.com/DPIRD-DMA/OmniWaterMask</a></td><td>见仓库</td><td>已验证可下载</td><td>水体/湿地提取(媒介栖息地)</td></tr>
+<tr><td>D31</td><td class="mono">biasvariancelabs/aitlas-arena</td><td>biasvariancelabs</td><td>97</td><td>Python</td><td>2024-04</td><td>全球</td><td>对地观测(EO)图像分类深度学习方法开源基准评测框架</td><td><a href="https://github.com/biasvariancelabs/aitlas-arena">github.com/biasvariancelabs/aitlas-arena</a></td><td>见仓库</td><td>已验证可下载</td><td>GeoAI 模型评测基准</td></tr>
+<tr><td>D32</td><td class="mono">kerner-lab/earthshift</td><td>kerner-lab</td><td>42</td><td>Python</td><td>2026-10</td><td>全球</td><td>地理空间基础模型(GFM)分布偏移鲁棒性基准：在地理/时间/传感器/数据源/空间尺度 5 类偏移下测评 8 个 GFM 的域外泛化（域外平均低约 20%），附 arXiv 2605.29330</td><td><a href="https://github.com/kerner-lab/earthshift">github.com/kerner-lab/earthshift</a></td><td>见仓库</td><td>已验证可下载</td><td>GeoAI GFM 鲁棒性评测(新晋)</td></tr>
+<tr><td>D33</td><td class="mono">thesantoshpant/auditing-geofm-evaluation</td><td>thesantoshpant</td><td>1</td><td>Python</td><td>2026-10</td><td>全球</td><td>GeoFM 标签代理/基线/冻结 vs 微调解码器的可复现评测审计(地块范围分割)，揭示评测口径对结论的影响</td><td><a href="https://github.com/thesantoshpant/auditing-geofm-evaluation">github.com/thesantoshpant/auditing-geofm-evaluation</a></td><td>见仓库</td><td>已验证可下载</td><td>GFM 评测审计(新晋,呼应 D32 鲁棒性)</td></tr>
+<tr><td>D34</td><td class="mono">shourya0mehta/cross-region-crop-yield-benchmark</td><td>shourya0mehta</td><td>0</td><td>Python</td><td>2026-11</td><td>美国(8691 县年)</td><td>NeurIPS 2026 CCAI workshop：泄漏控制、支持匹配的空间基准，证明区域划分方式会翻转跨区基准赢家(7 方法/3 空间分区)</td><td><a href="https://github.com/shourya0mehta/cross-region-crop-yield-benchmark">github.com/shourya0mehta/cross-region-crop-yield-benchmark</a></td><td>见仓库</td><td>已验证可下载</td><td>空间 ML 泄漏/鲁棒性警示基准(新晋)</td></tr>
+<tr><td>D35</td><td class="mono">isan-miguel/tessera-demo</td><td>isan-miguel</td><td>0</td><td>Python</td><td>2026-09</td><td>全球</td><td>在 Tessera(Sentinel-1+2 基础模型)嵌入上做线性相关探测土地覆盖分类(单 tile 单日 CPU)</td><td><a href="https://github.com/isan-miguel/tessera-demo">github.com/isan-miguel/tessera-demo</a></td><td>见仓库</td><td>已验证可下载</td><td>地理基础模型(GFM)推理示例(新晋)</td></tr>
+<tr><td>D36</td><td class="mono">Mahdiyeh1987/bologna-urban-heat-geospatial-ml</td><td>Mahdiyeh1987</td><td>0</td><td>Python</td><td>2026-08</td><td>意大利(博洛尼亚)</td><td>可复现城市热暴露/温度预报/热脆弱性评估地理 ML 工作流</td><td><a href="https://github.com/Mahdiyeh1987/bologna-urban-heat-geospatial-ml">github.com/Mahdiyeh1987/bologna-urban-heat-geospatial-ml</a></td><td>见仓库</td><td>已验证可下载</td><td>城市热脆弱性暴露工作流(新晋,环境健康暴露)</td></tr>
+<tr><td>D37</td><td class="mono">domlysz/BlenderGIS</td><td>domlysz</td><td>9.6k</td><td>Python</td><td>2025-12</td><td>全球</td><td>Blender 地理数据插件桥（OSM/栅格/Shapefile/DEM 导入，地形建模、3D 地图、正射校正）</td><td><a href="https://github.com/domlysz/BlenderGIS">github.com/domlysz/BlenderGIS</a></td><td>见仓库</td><td>已验证可下载</td><td>3D 地形/地理可视化(高星新晋)</td></tr>
+<tr><td>D38</td><td class="mono">paulinelemenkova/sar-attention-seg</td><td>paulinelemenkova</td><td>0</td><td>Python</td><td>2026-11</td><td>全球</td><td>弱监督注意力门控编解码器分割 SAR 张量：对数比变化检测 + 空间分块验证 + bootstrap CI</td><td><a href="https://github.com/paulinelemenkova/sar-attention-seg">github.com/paulinelemenkova/sar-attention-seg</a></td><td>见仓库</td><td>已验证可下载</td><td>SAR 变化检测/空间交叉验证方法(新晋)</td></tr>
+<tr><td>D39</td><td class="mono">Clay-foundation/clay-v1.5-paper</td><td>Clay Foundation</td><td>12</td><td>Python</td><td>2026-11-27</td><td>全球</td><td>Clay v1.5：开源传感器无关地球观测基础模型（OE-FM）的权威论文 + 事实来源 + 基准可复现套件（11-26 新建）</td><td><a href="https://github.com/Clay-foundation/clay-v1.5-paper">github.com/Clay-foundation/clay-v1.5-paper</a></td><td>Apache-2.0</td><td>已验证可下载</td><td>地理基础模型 GFM(Clay v1.5 论文复现,新晋)</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+<section id="secE">
+  <h2><span class="tag">E</span>社会决定因素 / 行为地理 / 健康不平等（Social Determinants / Behavioral Geo）</h2>
+  <div class="tbl-wrap">
+  <table>
+    <thead><tr><th>编号</th><th>资源 (owner/repo)</th><th>来源/作者</th><th>Stars</th><th>语言</th><th>更新</th><th>地理覆盖</th><th>核心功能 / 附带数据</th><th>获取方式</th><th>许可证</th><th>状态</th><th>相关性</th></tr></thead>
+    <tbody>
+<tr><td>E1</td><td class="mono">robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD</td><td>RKI</td><td>16</td><td>R</td><td>2026-09</td><td>德国</td><td>社会经济剥夺指数(GISD)代码+数据</td><td><a href="https://github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD">github.com/robert-koch-institut/German_Index_of_Socioeconomic_Deprivation_GISD</a></td><td>见仓库</td><td>已验证可下载</td><td>健康不平等指数构建模板</td></tr>
+<tr><td>E2</td><td class="mono">harmonize-tools/land4health</td><td>harmonize</td><td>7</td><td>R</td><td>2026-09</td><td>全球</td><td>遥感指标提取(zonal stats)对接传染病数据</td><td><a href="https://github.com/harmonize-tools/land4health">github.com/harmonize-tools/land4health</a></td><td>见仓库</td><td>已验证可下载</td><td>空间协变量自动化</td></tr>
+<tr><td>E3</td><td class="mono">geowieland/swash_official</td><td>geowieland</td><td>—</td><td>R</td><td>2026-10</td><td>全球</td><td>感染面板数据模型分析工具箱</td><td><a href="https://github.com/geowieland/swash_official">github.com/geowieland/swash_official</a></td><td>见仓库</td><td>已验证可下载</td><td>时空感染模型</td></tr>
+<tr><td>E4</td><td class="mono">yongmanu3913-jpg/bosco</td><td>—</td><td>0</td><td>Python</td><td>2026-08</td><td>首尔</td><td>抑郁×邻里环境(MGWR)</td><td><a href="https://github.com/yongmanu3913-jpg/bosco">github.com/yongmanu3913-jpg/bosco</a></td><td>见仓库</td><td>已验证可下载</td><td>行为/邻里暴露 + MGWR</td></tr>
+<tr><td>E5</td><td class="mono">geowieland/diffindiff_official</td><td>geowieland</td><td>3</td><td>Python</td><td>2026-10</td><td>全球</td><td>差分中的差分(DID)分析包</td><td><a href="https://github.com/geowieland/diffindiff_official">github.com/geowieland/diffindiff_official</a></td><td>见仓库</td><td>已验证可下载</td><td>自然实验/政策评估</td></tr>
+<tr><td>E6</td><td class="mono">WHOequity/healthequal</td><td>WHO</td><td>3</td><td>R</td><td>2024-11</td><td>全球</td><td>健康不平等汇总测度（SII/CI/斜率指数/帕累托等）计算</td><td><a href="https://github.com/WHOequity/healthequal">github.com/WHOequity/healthequal</a></td><td>见仓库</td><td>已验证可下载</td><td>健康不平等测度(WHO 官方)</td></tr>
+<tr><td>E7</td><td class="mono">brechtdv/rineq</td><td>B. Devleesschauwer</td><td>6</td><td>R</td><td>2024-02</td><td>全球</td><td>健康不平等统计分析（集中指数/回归分解）</td><td><a href="https://github.com/brechtdv/rineq">github.com/brechtdv/rineq</a></td><td>GPL-3</td><td>已验证可下载</td><td>不平等分解</td></tr>
+<tr><td>E8</td><td class="mono">GeoDS/COVID19USFlows</td><td>GeoDS Lab (UW-Madison)</td><td>157</td><td>Jupyter</td><td>2023-03</td><td>美国</td><td>多尺度人类移动流量数据（疫情期），行为暴露研究</td><td><a href="https://github.com/GeoDS/COVID19USFlows">github.com/GeoDS/COVID19USFlows</a></td><td>见仓库</td><td>已验证可下载</td><td>移动暴露数据</td></tr>
+<tr><td>E9</td><td class="mono">DMParker1/activity-spaces</td><td>D. Parker</td><td>0</td><td>R</td><td>2026-08</td><td>全球</td><td>将人类活动空间纳入空间流行病学（GPS 轨迹/对地观测/移动分析）</td><td><a href="https://github.com/DMParker1/activity-spaces">github.com/DMParker1/activity-spaces</a></td><td>见仓库</td><td>已验证可下载</td><td>行为地理落地(正中方向)</td></tr>
+<tr><td>E10</td><td class="mono">mplanta-lab/bufferscape</td><td>mplanta-lab</td><td>0</td><td>R</td><td>2026-09</td><td>全球</td><td>缓冲区土地利用构成（距离加权），暴露评估</td><td><a href="https://github.com/mplanta-lab/bufferscape">github.com/mplanta-lab/bufferscape</a></td><td>见仓库</td><td>已验证可下载</td><td>暴露错分/暴露评估</td></tr>
+<tr><td>E11</td><td class="mono">nhs-r-community/health-inequalities-notebook</td><td>NHS-R Community</td><td>9</td><td>教材(bookdown)</td><td>2024-12</td><td>英国</td><td>健康不平等分析教材</td><td><a href="https://github.com/nhs-r-community/health-inequalities-notebook">github.com/nhs-r-community/health-inequalities-notebook</a></td><td>见仓库</td><td>已验证可下载</td><td>方法教材</td></tr>
+<tr><td>E12</td><td class="mono">Abdullahabdazeez/kano-primary-healthcare-accessibility</td><td>A. Abdazeez</td><td>2</td><td>Python</td><td>2026-09</td><td>尼日利亚</td><td>基于 OSM 路网的出行时间可达性评估（osmnx）</td><td><a href="https://github.com/Abdullahabdazeez/kano-primary-healthcare-accessibility">github.com/Abdullahabdazeez/kano-primary-healthcare-accessibility</a></td><td>见仓库</td><td>已验证可下载</td><td>医疗可达性流程模板</td></tr>
+<tr><td>E13</td><td class="mono">fportalesor/pcsa-community-detection</td><td>F. Portales</td><td>1</td><td>Python</td><td>2026-05</td><td>全球</td><td>基层医疗服务区(PCSA) delineation：社区发现+定位指数+邻接强制</td><td><a href="https://github.com/fportalesor/pcsa-community-detection">github.com/fportalesor/pcsa-community-detection</a></td><td>见仓库</td><td>已验证可下载</td><td>服务区划分(新晋)</td></tr>
+<tr><td>E14</td><td class="mono">izaslavsky/jordan-hsa-optimization</td><td>I. Zaslavsky</td><td>0</td><td>Python</td><td>2026-09</td><td>约旦</td><td>医院服务区(HSA)优化 delineation：人口加权贪心+引力模型+气候因子</td><td><a href="https://github.com/izaslavsky/jordan-hsa-optimization">github.com/izaslavsky/jordan-hsa-optimization</a></td><td>见仓库</td><td>已验证可下载</td><td>服务区优化(新晋)</td></tr>
+<tr><td>E15</td><td class="mono">SEEG-Oxford/movement</td><td>SEEG (Oxford)</td><td>21</td><td>R</td><td>2023-04</td><td>全球</td><td>疾病建模与制图中的移动/活动数据分析 R 包</td><td><a href="https://github.com/SEEG-Oxford/movement">github.com/SEEG-Oxford/movement</a></td><td>见仓库</td><td>已验证可下载</td><td>移动数据分析(行为暴露)</td></tr>
+<tr><td>E16</td><td class="mono">britishredcrosssociety/health-inequalities-explorer</td><td>British Red Cross</td><td>4</td><td>R/Shiny</td><td>2026-07</td><td>英国</td><td>Shiny 应用识别高健康不平等区域（指标可视化+区域排序）</td><td><a href="https://github.com/britishredcrosssociety/health-inequalities-explorer">github.com/britishredcrosssociety/health-inequalities-explorer</a></td><td>见仓库</td><td>已验证可下载</td><td>健康不平等可视化</td></tr>
+<tr><td>E17</td><td class="mono">HealthEquityEvidenceCentre/HEEC</td><td>Health Equity Evidence Centre</td><td>4</td><td>TypeScript</td><td>2025-07</td><td>英国(英格兰)</td><td>英格兰健康不平等数据分析（指标可视化/不平等测度）</td><td><a href="https://github.com/HealthEquityEvidenceCentre/HEEC">github.com/HealthEquityEvidenceCentre/HEEC</a></td><td>见仓库</td><td>已验证可下载</td><td>健康不平等分析(官方)</td></tr>
+<tr><td>E18</td><td class="mono">knowlab/daindex</td><td>knowlab</td><td>3</td><td>Python</td><td>2025-10</td><td>全球</td><td>量化由数据与 AI 模型诱导的健康不平等（DAInex 指数）</td><td><a href="https://github.com/knowlab/daindex">github.com/knowlab/daindex</a></td><td>见仓库</td><td>已验证可下载</td><td>算法公平性/健康不平等新视角</td></tr>
+<tr><td>E19</td><td class="mono">tshihayb/Spatial-Sampling-Framework-for-Dental-Facilities</td><td>tshihayb</td><td>0</td><td>R/SAS</td><td>2026-07</td><td>沙特(利雅得)</td><td>私人牙科设施空间抽样框（实地验证普查数据 + R/SAS 代码），含地理可及性</td><td><a href="https://github.com/tshihayb/Spatial-Sampling-Framework-for-Dental-Facilities">github.com/tshihayb/Spatial-Sampling-Framework-for-Dental-Facilities</a></td><td>见仓库</td><td>已验证可下载</td><td>医疗设施空间抽样/可及性</td></tr>
+<tr><td>E20</td><td class="mono">ynganatra/houston-census-tract-analysis</td><td>ynganatra</td><td>0</td><td>Jupyter/Python</td><td>2026-07</td><td>美国(休斯顿)</td><td>可复现 tract 级分析：糖尿病-肥胖合并负担、社会脆弱性、USDA 可达指标与空间聚类</td><td><a href="https://github.com/ynganatra/houston-census-tract-analysis">github.com/ynganatra/houston-census-tract-analysis</a></td><td>见仓库</td><td>已验证可下载</td><td>慢性病空间聚类工作流模板</td></tr>
+<tr><td>E21</td><td class="mono">ai4pm/TL4HDR</td><td>ai4pm</td><td>8</td><td>Python</td><td>2021-12</td><td>全球</td><td>深度迁移学习削减生物医学数据不平等导致的医疗差异(transfer learning for healthcare disparities from biomedical data inequality)</td><td><a href="https://github.com/ai4pm/TL4HDR">github.com/ai4pm/TL4HDR</a></td><td>见仓库</td><td>已验证可下载</td><td>算法公平性/健康不平等(新晋,呼应 E18)</td></tr>
+<tr><td>E22</td><td class="mono">sepehr-amooei/healthcare-access-inequality-ATSI</td><td>sepehr-amooei</td><td>2</td><td>Python</td><td>2026-06</td><td>澳大利亚(原住民)</td><td>偏远/非偏远原住民社区系统性医疗可及障碍分析</td><td><a href="https://github.com/sepehr-amooei/healthcare-access-inequality-ATSI">github.com/sepehr-amooei/healthcare-access-inequality-ATSI</a></td><td>见仓库</td><td>已验证可下载</td><td>医疗可及性不平等(新晋)</td></tr>
+<tr><td>E23</td><td class="mono">aakrivenkovskaya/barcelona-accessibility-intelligence-system</td><td>aakrivenkovskaya</td><td>0</td><td>Jupyter</td><td>2026-05</td><td>西班牙(巴塞罗那)</td><td>ML 预测城市无障碍(geospatial 特征 + SMOTE + Random Forest，包容性出行)</td><td><a href="https://github.com/aakrivenkovskaya/barcelona-accessibility-intelligence-system">github.com/aakrivenkovskaya/barcelona-accessibility-intelligence-system</a></td><td>见仓库</td><td>已验证可下载</td><td>城市无障碍/可达性 ML(新晋)</td></tr>
+<tr><td>E24</td><td class="mono">geowieland/huff_official</td><td>geowieland</td><td>6</td><td>Python</td><td>2026-11</td><td>全球</td><td>huff：市场区域/服务区分析 Python 包（Huff 引力模型、非线性优化、位置智能、health-analytics；同团队 swash/diffindiff）</td><td><a href="https://github.com/geowieland/huff_official">github.com/geowieland/huff_official</a></td><td>见仓库</td><td>已验证可下载</td><td>医疗市场区域/服务区引力模型(新晋)</td></tr>
+<tr><td>E25</td><td class="mono">rajibhossain26/healthcare-access</td><td>rajibhossain26</td><td>0</td><td>Python</td><td>2026-11</td><td>全球</td><td>空间医疗可达性 Python 工具集：2SFCA / 增强 2SFCA / 高斯 2SFCA / 引力模型 / OSM 路网行车时间 / 公平性指标（networkx+osmnx）</td><td><a href="https://github.com/rajibhossain26/healthcare-access">github.com/rajibhossain26/healthcare-access</a></td><td>见仓库</td><td>已验证可下载</td><td>医疗可达性方法全家桶(新晋,本周更新)</td></tr>
+<tr><td>E26</td><td class="mono">philmikejones/thesis</td><td>P. Mike Jones</td><td>6</td><td>R</td><td>2018-01</td><td>英国</td><td>空间微模拟(spatial microsimulation)研究健康不平等与健康韧性（博士论文代码，公开归档）</td><td><a href="https://github.com/philmikejones/thesis">github.com/philmikejones/thesis</a></td><td>见仓库</td><td>已验证可下载</td><td>空间微模拟+健康不平等范例</td></tr>
+<tr><td>E27</td><td class="mono">rubendelblanco/city-access-equity</td><td>R. Del Blanco</td><td>0</td><td>Python</td><td>2026-11-28</td><td>西班牙(马德里)</td><td>公共卫生中心可达性空间公平：路网 3SFCA + 不平等分析 + 设施选址优化 + 交互地图，完整可复现（11-26 新建）</td><td><a href="https://github.com/rubendelblanco/city-access-equity">github.com/rubendelblanco/city-access-equity</a></td><td>MIT</td><td>已验证可下载</td><td>医疗可达性 3SFCA+选址优化(新晋,呼应 E25 全家桶)</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+<section id="secF">
+  <h2><span class="tag">F</span>健康统计与通用教学（Health Statistics &amp; General）</h2>
+  <div class="tbl-wrap">
+  <table>
+    <thead><tr><th>编号</th><th>资源 (owner/repo)</th><th>来源/作者</th><th>Stars</th><th>语言</th><th>更新</th><th>地理覆盖</th><th>核心功能 / 附带数据</th><th>获取方式</th><th>许可证</th><th>状态</th><th>相关性</th></tr></thead>
+    <tbody>
+<tr><td>F1</td><td class="mono">pzivich/zEpid</td><td>Z. Pivich</td><td>159</td><td>Python</td><td>持续</td><td>全球</td><td>流行病学分析包(队列/病例对照)</td><td><a href="https://github.com/pzivich/zEpid">github.com/pzivich/zEpid</a></td><td>见仓库</td><td>已验证可下载</td><td>分析落地</td></tr>
+<tr><td>F2</td><td class="mono">pzivich/Python-for-Epidemiologists</td><td>Z. Pivich</td><td>185</td><td>Jupyter</td><td>持续</td><td>全球</td><td>Python 流病教程</td><td><a href="https://github.com/pzivich/Python-for-Epidemiologists">github.com/pzivich/Python-for-Epidemiologists</a></td><td>见仓库</td><td>已验证可下载</td><td>入门</td></tr>
+<tr><td>F3</td><td class="mono">DataForScience/Epidemiology101</td><td>DataForScience</td><td>310</td><td>Jupyter</td><td>2026-09</td><td>全球</td><td>传染病建模入门</td><td><a href="https://github.com/DataForScience/Epidemiology101">github.com/DataForScience/Epidemiology101</a></td><td>见仓库</td><td>已验证可下载</td><td>教学</td></tr>
+<tr><td>F4</td><td class="mono">FinnishCancerRegistry/directadjusting</td><td>Finnish Cancer Registry</td><td>0</td><td>R</td><td>2026-08</td><td>全球</td><td>直接标化加权均值+CI</td><td><a href="https://github.com/FinnishCancerRegistry/directadjusting">github.com/FinnishCancerRegistry/directadjusting</a></td><td>见仓库</td><td>已验证可下载</td><td>率标化</td></tr>
+<tr><td>F5</td><td class="mono">api-evangelist/who</td><td>API Evangelist</td><td>0</td><td>—</td><td>2026-10</td><td>全球</td><td>WHO 公开 API 档案(健康统计/监测)</td><td><a href="https://github.com/api-evangelist/who">github.com/api-evangelist/who</a></td><td>见仓库</td><td>代码可下载/数据需 API</td><td>数据获取入口</td></tr>
+<tr><td>F6</td><td class="mono">api-evangelist/cdc-gov</td><td>API Evangelist</td><td>0</td><td>—</td><td>2026-10</td><td>美国</td><td>CDC 公开 API 档案(监测/疫苗/环境)；原 `api-evangelist/cdc` 已重定向为 cdc-gov</td><td><a href="https://github.com/api-evangelist/cdc-gov">github.com/api-evangelist/cdc-gov</a></td><td>见仓库</td><td>代码可下载/数据需 API</td><td>数据获取入口</td></tr>
+<tr><td>F7</td><td class="mono">theislab/ehrapy</td><td>Theis Lab</td><td>374</td><td>Python</td><td>2026-11</td><td>全球</td><td>电子健康档案(EHR)数据分析框架</td><td><a href="https://github.com/theislab/ehrapy">github.com/theislab/ehrapy</a></td><td>BSD-3</td><td>已验证可下载</td><td>EHR 数据分析</td></tr>
+<tr><td>F8</td><td class="mono">msberends/AMR</td><td>M. Berends</td><td>118</td><td>R</td><td>2026-11</td><td>全球</td><td>抗菌药物耐药(AMR)数据标准化分析</td><td><a href="https://github.com/msberends/AMR">github.com/msberends/AMR</a></td><td>GPL-2</td><td>已验证可下载</td><td>AMR 分析</td></tr>
+<tr><td>F9</td><td class="mono">seandavi/sars2pack</td><td>S. Davis</td><td>61</td><td>R</td><td>2026-10</td><td>全球</td><td>50+ 可直接使用的疫情数据资源打包</td><td><a href="https://github.com/seandavi/sars2pack">github.com/seandavi/sars2pack</a></td><td>见仓库</td><td>已验证可下载</td><td>数据资源包</td></tr>
+<tr><td>F10</td><td class="mono">epiverse-trace/epiparameter</td><td>Epiverse-TRACE</td><td>39</td><td>R</td><td>2026-09</td><td>全球</td><td>流行病学参数库+分布类（serial interval 等）</td><td><a href="https://github.com/epiverse-trace/epiparameter">github.com/epiverse-trace/epiparameter</a></td><td>见仓库</td><td>代码可下载/数据需 API</td><td>参数库</td></tr>
+<tr><td>F11</td><td class="mono">lisphilar/covid19-sir</td><td>L. Sasaki</td><td>113</td><td>Python</td><td>2026-10</td><td>全球</td><td>SIR 派生 ODE 疫情分析库（CovsirPhy，阶段化建模）</td><td><a href="https://github.com/lisphilar/covid19-sir">github.com/lisphilar/covid19-sir</a></td><td>Apache-2.0</td><td>已验证可下载</td><td>传染病动力学建模</td></tr>
+<tr><td>F12</td><td class="mono">bsspirit/infect</td><td>bsspirit</td><td>14</td><td>R</td><td>2022-12</td><td>全球</td><td>用 R 语言解读传染病传播模型（中文教材/代码）</td><td><a href="https://github.com/bsspirit/infect">github.com/bsspirit/infect</a></td><td>见仓库</td><td>已验证可下载</td><td>中文教学</td></tr>
+<tr><td>F13</td><td class="mono">MaxMLang/spatial-epi-101</td><td>Max M. Lang</td><td>0</td><td>R</td><td>2026-06</td><td>全球</td><td>空间流行病学 R 课程（分析/可视化/解读全栈）</td><td><a href="https://github.com/MaxMLang/spatial-epi-101">github.com/MaxMLang/spatial-epi-101</a></td><td>见仓库</td><td>已验证可下载</td><td>空间流病课程</td></tr>
+<tr><td>F14</td><td class="mono">alejandroh3005/spatial-analysis</td><td>A. H. (UW CS&amp;SS 554)</td><td>2</td><td>Stata</td><td>2025-03</td><td>全球</td><td>Jon Wakefield《空间数据统计方法》课程仓库（贝叶斯推断/小域估计/疾病制图）</td><td><a href="https://github.com/alejandroh3005/spatial-analysis">github.com/alejandroh3005/spatial-analysis</a></td><td>见仓库</td><td>已验证可下载</td><td>名校课程材料</td></tr>
+<tr><td>F15</td><td class="mono">julianfaraway/rexamples</td><td>Julian Faraway</td><td>121</td><td>R</td><td>2024-10</td><td>全球</td><td>Faraway 的 R 统计实例集（含 INLA/brms/Stan 贝叶斯示例）</td><td><a href="https://github.com/julianfaraway/rexamples">github.com/julianfaraway/rexamples</a></td><td>见仓库</td><td>已验证可下载</td><td>贝叶斯/R 练习素材</td></tr>
+<tr><td>F16</td><td class="mono">Andrew9Lawson/Bayesian-DM-code-examples</td><td>Andrew Lawson</td><td>27</td><td>R</td><td>2019-08</td><td>全球</td><td>《Bayesian Disease Mapping》教材配套代码（WinBUGS/CARBayes/INLA/NIMBLE）</td><td><a href="https://github.com/Andrew9Lawson/Bayesian-DM-code-examples">github.com/Andrew9Lawson/Bayesian-DM-code-examples</a></td><td>见仓库</td><td>已验证可下载</td><td>疾病制图教材代码</td></tr>
+<tr><td>F17</td><td class="mono">dreji18/Bio-Epidemiology-NER</td><td>dreji18</td><td>134</td><td>Python</td><td>持续</td><td>全球</td><td>从文本语料识别生物医学实体（命名实体识别 NER），服务于流行病学文献挖掘</td><td><a href="https://github.com/dreji18/Bio-Epidemiology-NER">github.com/dreji18/Bio-Epidemiology-NER</a></td><td>见仓库</td><td>已验证可下载</td><td>文献文本挖掘</td></tr>
+<tr><td>F18</td><td class="mono">michelacameletti/Spatial-and-Spatio-Temporal-Bayesian-Models-with-R-INLA</td><td>M. Cameletti</td><td>15</td><td>R</td><td>2025-09</td><td>全球</td><td>《Spatial and Spatio-temporal Bayesian Models with R-INLA》教材代码与数据</td><td><a href="https://github.com/michelacameletti/Spatial-and-Spatio-Temporal-Bayesian-Models-with-R-INLA">github.com/michelacameletti/Spatial-and-Spatio-Temporal-Bayesian-Models-with-R-INLA</a></td><td>见仓库</td><td>已验证可下载</td><td>INLA 教材代码</td></tr>
+<tr><td>F19</td><td class="mono">martablangiardo/INLA-Workshop-Glasgow2019</td><td>M. Blangiardo</td><td>15</td><td>HTML</td><td>2019-08</td><td>全球</td><td>INLA 空间与时空建模工作坊材料（Glasgow 2019）</td><td><a href="https://github.com/martablangiardo/INLA-Workshop-Glasgow2019">github.com/martablangiardo/INLA-Workshop-Glasgow2019</a></td><td>见仓库</td><td>已验证可下载</td><td>INLA 教学/教材代码</td></tr>
+<tr><td>F20</td><td class="mono">jmartinez-minaya/Be-Bayesian-my-friend-2.0</td><td>J. Martinez-Minaya</td><td>7</td><td>HTML</td><td>2026-04</td><td>全球</td><td>健康领域贝叶斯推断入门仓库（spatial/bayesian/brms/inla/jags）</td><td><a href="https://github.com/jmartinez-minaya/Be-Bayesian-my-friend-2.0">github.com/jmartinez-minaya/Be-Bayesian-my-friend-2.0</a></td><td>见仓库</td><td>已验证可下载</td><td>贝叶斯健康统计教学</td></tr>
+<tr><td>F21</td><td class="mono">Hossein-Zamaninasab/AI-PubMed-Mesh-Optimizer</td><td>H. Zamaninasab</td><td>1</td><td>PHP</td><td>2026-02</td><td>全球</td><td>用 LLM 将自然语言主题转为标准 MeSH 查询以检索 PubMed（文献检索自动化）</td><td><a href="https://github.com/Hossein-Zamaninasab/AI-PubMed-Mesh-Optimizer">github.com/Hossein-Zamaninasab/AI-PubMed-Mesh-Optimizer</a></td><td>见仓库</td><td>已验证可下载</td><td>文献检索自动化(卫生统计)</td></tr>
+<tr><td>F22</td><td class="mono">DrSeed/sir-epidemic-model-fitting</td><td>DrSeed</td><td>0</td><td>Python</td><td>2026-11</td><td>全球</td><td>用似然拟合 SIR 模型到病例计数，演示&quot;早期暴发数据锁定增长率而非 R0&quot;的参数可识别性（教学案例）</td><td><a href="https://github.com/DrSeed/sir-epidemic-model-fitting">github.com/DrSeed/sir-epidemic-model-fitting</a></td><td>见仓库</td><td>已验证可下载</td><td>传播动力学/参数估计教学(本周新晋)</td></tr>
+<tr><td>F23</td><td class="mono">snovaisg/ICD-Mappings</td><td>S. Novais</td><td>47</td><td>Python</td><td>2026-06</td><td>全球</td><td>ICD 编码多向映射工具（ICD-9/10/11 与其他医学概念互转，健康统计标准化）</td><td><a href="https://github.com/snovaisg/ICD-Mappings">github.com/snovaisg/ICD-Mappings</a></td><td>见仓库</td><td>已验证可下载</td><td>ICD 编码映射(健康统计底座,新晋)</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+<section id="ideas">
+  <h2>高赞数据分析思路推荐</h2>
+  
+<div class="idea">
+  <div class="idea-no">1</div>
+  <div class="idea-body">
+    <h3>实时再生数 Rt + Nowcasting（最热、最刚需）</h3>
+    <ul><li>思路：用报告病例曲线反推时变 Rt、增长率、倍增时间，并对&quot;已发生未报告&quot;做 nowcast。</li><li>数据：周/月传染病计数（HFRS 可用省级月度发病数）。</li><li>工具：`epiforecasts/EpiNow2`（A1）+ `epinowcast/epinowcast`（A11，模块化贝叶斯）+ `mrc-ide/EpiEstim`（A2）；Python 用户走 `lo-hfk/epyestim`（A18，EpiEstim 的 Python 移植）或 `CDCgov/PyRenew`（A13）；`covid-19-Re/estimateR`（A26，有效 Rt 估计监测）作轻量补充；选型参考 `epistorm/RtEval`（A20，各 Rt 软件基准评估），结果可对照 `epiforecasts/covid-rt-estimates`（A19）既有估计。传播动力学模拟可上 `BioDynaMo/biodynamo`（A24）或 `thoughtworks/epirust`（A25）做 ABM；时序 SIR 反演用 `adbecker/tsiR`（A27，本轮新晋），新发/再现传染病建模素材本周扩容：`cidgoh/pathogen-genomics-package`（A28，病原体基因组标准化）、`seabbs/ModelTBBCGEngland`（A29，TB 传播）、`infectiousvibes/california-hpai-dissertation-code`（A30，H5N1 one-health）、`gorkira28/pertussis-2025-surveillance-priorities`（A31，百日咳监测）；暴发监测前端情报管线可补 `dteichrow/epi-dossier`（A32，官方信号自动采集-过滤-打分-简报）；官方数字公共卫生侧可参考 `WorldHealthOrganization/app`（A35，WHO 官方 COVID App，本周新晋）；Rt 的 Julia 实现补 `ResearchLuxembourg/restimator`（A36，本轮新晋）；气候驱动传播动力学可看 `mayavchung/enso-disease`（A37，ENSO-SIRS + MERRA-2，本轮新晋）。</li><li>优先级：★★★★★（你的 HFRS 监测直接可用）。</li><li>本周扩容：气候-疾病 one-health 与新兴人畜共患病地理制图素材新增 `khalilurrrahmanridoykhan/bangladesh-climate-disease-synthesis`（A33，孟加拉气候-疾病综合：CRU 趋势 + 跨疾病季节历 + 冰川融水-洪水路径）与 `izabelalvares/MarburgVirus`（A34，马尔堡病毒传播制图，高致死人畜共患病）；本周(11-30)新晋官方 Rt 实现 `phac-nml-phrsd/ern`（A39，加拿大公共卫生署 NML-PHRS D 维护，2026-11-26 仍活跃），可作为 EpiEstim 之外的官方机构实现对照。</li></ul>
+  </div>
+</div>
+<div class="idea">
+  <div class="idea-no">2</div>
+  <div class="idea-body">
+    <h3>贝叶斯疾病制图（BYM2 / Leroux 小区域平滑 + 时空扩展）</h3>
+    <ul><li>思路：对率做空间平滑，解决小样本地区估计不稳；输出风险面；时空版本进一步刻画传播动态。</li><li>工具：`hrue/r-inla`（B1）做 BYM2；`inlabru-org/inlabru`（B8，INLA 生态：点过程/SPDE 连续面/空间协变量）；`becarioprecario/INLAMSM`（B12，多元空间响应联合建模）+ `eliaskrainski/INLAspacetime`（B13，时空潜变量模型，INLA 核心开发者维护）扩展 INLA 能力；`statguy/SpaceTimeModels`（B14，INLA 参数化时空建模 R 包）补时空建模路线；`duncanplee/CARBayes`（B2）做面单元 CAR；`duncanplee/CARBayesST`（B9，时空 CAR 混合模型）；CARBayes 家族多元扩展 `MoooooLee/CARBayesCopula`（B18，CAR-Copula 多元空间联合建模，本轮新晋）；`ConnorDonegan/geostan`（B5）R 轻量贝叶斯路线；`spatialstatisticsupna/bigDM`（B6）高维可扩展建模；虫媒贝叶斯时空可参考 `ehm-lab/hydromet_dengue`（B15）；真实登记数据制图范例看 `a-janssens/case_study`（B16）；入门教材 `martablangiardo/INLA-Workshop-Glasgow2019`（F19）+ `jmartinez-minaya/Be-Bayesian-my-friend-2.0`（F20）。</li><li>优先级：★★★★★（空间流行病学核心方法）。</li><li>本周(11-30)新晋：`NellyRo/nigeria-bayesian-spatial-epi`（B19，Moran&#x27;s I/LISA + PyMC BYM2 + Streamlit，11-28 新建）给出非 R 的 Python/PyMC BYM2 完整路线，方法贴合度极高；做 HFRS 网格 BYM2 时既可沿用 r-inla，也可参考其 PyMC 实现做交叉验证。</li></ul>
+  </div>
+</div>
+<div class="idea">
+  <div class="idea-no">3</div>
+  <div class="idea-body">
+    <h3>多尺度局部回归：MGWR / GTWR / GNNWR（局部效应 + 尺度诊断）</h3>
+    <ul><li>思路：环境/社会暴露对健康结局的局部系数，且允许各变量有不同空间尺度（MGWR）；GNNWR 进一步用神经网络学权。</li><li>工具：`pysal/mgwr`（C7，含 MGWR 多尺度带宽）；`zjuwss/gnnwr`（D14）；R 侧 `GWmodel` / `gtwr`。</li><li>优先级：★★★★★（健康不平等、环境暴露局部效应）。</li></ul>
+  </div>
+</div>
+<div class="idea">
+  <div class="idea-no">4</div>
+  <div class="idea-body">
+    <h3>时空点过程 + endemic-epidemic 模型 + 季节性基线</h3>
+    <ul><li>思路：`surveillance` 的 `hhh4`（面单元计数时空）、`twinstim`（时空点过程，含空间交互检验）、`twinSIR`（固定人群 SIR）；季节性基线用 endemic channel（流行渠道带）判断异常升高。</li><li>数据：带时空坐标的个例或地区计数。</li><li>工具：`cran/surveillance`（A6）+ `denisecammarota/endemic.channels`（A17，本轮新晋）；联系邻接 vs 移动邻接建模可参考 `iprincegh/covid-end-epi-neighbours`（A40，本周 11-30 新晋，hhh4 + 边界邻接/出行邻接对比）。</li><li>优先级：★★★★☆。</li></ul>
+  </div>
+</div>
+<div class="idea">
+  <div class="idea-no">5</div>
+  <div class="idea-body">
+    <h3>空间自相关 + 地理探测器 + 时空扫描（热点与归因）</h3>
+    <ul><li>思路：Moran&#x27;s I 探全局/局部聚集；地理探测器(q 统计量)做因子解释力与交互；时空扫描统计量(Kulldorff)探聚集簇。</li><li>工具：本机可用 `scipy`/`statsmodels` 自写（见你环境备忘：pyproj/GDAL 被 AppLocker 拦，但 `geopandas.plot()`、自写 Snyder Albers 可用）；或 Python 装 PySAL/`esda`；扫描统计量参考 `tiwowi/wowi`（C14，SaTScan 路线），轻量替代可用 `t-pollington/tau-statistic-speedup`（C18，tau 统计量，本轮新晋）做空间聚集/升高患病率检测；全流程模板抄 `rohans11/metabolic-trends`（C15，Moran&#x27;s I/LISA）+ `ynganatra/houston-census-tract-analysis`（E20，慢性病 tract 级空间聚类工作流，本轮新晋）；空间扫描统计轻量加速可用 `foadnamjoo/sampling-region-scan`（C20，区域聚合扫描统计，比 FlexScan 快约 3000×，本轮新晋）替代 SaTScan。</li><li>优先级：★★★★☆（热点探测 + 风险因子归因标配）。</li><li>本周扩容：生产级空间流病 GIS 自动化可参考 `spatial-epidemiology/spatial-epidemiology`（C21，疾病聚类 + 医疗可及性 + 差分隐私管线）；空间自相关应用范例补 `halil-tosun/FMD-Multispecies-Economics-Samsun`（C22，口蹄疫多物种经济负担 + Moran&#x27;s I）；实时空间底座/通用空间引擎本周高星集中涌现：`bilawalsidhu/gods-eye-view`（C23，65.1k★ 浏览器 OSINT 3D 地球，可做时空传播动态可视化）、`Turfjs/turf`（C24，10.5k★ 模块化 GeoJSON 空间运算引擎）、`tidwall/tile38`（C25，9.8k★ 实时地理空间/地理围栏数据库，可做 exposome 实时订阅）。</li></ul>
+  </div>
+</div>
+<div class="idea">
+  <div class="idea-no">6</div>
+  <div class="idea-body">
+    <h3>GeoAI：地理空间基础模型（GFM）+ 遥感做暴露与媒介栖息地制图</h3>
+    <ul><li>思路：用 Prithvi/Clay/DOFA 等基础模型微调，做土地利用、建成环境、热脆弱性、水体/植被提取，反推媒介栖息地或人群暴露面；协变量链用 GEE 教程与光谱指数大全补全。</li><li>工具：`torchgeo/terratorch`（D10，GFM 微调）+ `zhu-xlab/DOFA`（D13）+ `opengeos/segment-geospatial`（D3）+ `gee-community/geemap`（D4）+ `giswqs/earthengine-py-notebooks`（D20，360+ GEE 示例）+ `awesome-spectral-indices`（D21，NDVI/NDWI 等指数速查）；GEE 资源全集：`opengeos/Awesome-GEE`（D24）、`samapriya/awesome-gee-community-datasets`（D26）、`acgeospatial/awesome-earthobservation-code`（D25）、`satellite-image-deep-learning/datasets`（D27）；通用 GIS 引擎与底图：`opengeos/RustGIS`（D23，本周 1.6k→3k★ 翻倍，Rust 系高速 GIS 关注度飙升）、`hyperknot/openfreemap`（D28）、`sshuair/awesome-gis`（D22）；大图推理用 `obss/sahi`（D11）；`land4health`（E2）对接传染病数据做 zonal stats。GeoAI&quot;造数据→训练→评测&quot;闭环：`michaeltrs/DeepSatData`（D29）制备训练样本，`DPIRD-DMA/OmniWaterMask`（D30）做媒介栖息地/湿地提取，`biasvariancelabs/aitlas-arena`（D31）做模型横向对比；入门教材补 `mmann1123/pyGIS`（C17）+ `healthinnovation/epi-rgee`（C19）；GFM 鲁棒性评测新角度：`kerner-lab/earthshift`（D32，5 类分布偏移下域外泛化平均低约 20%）提示暴露/媒介栖息地制图落地前需做分布偏移评测。</li><li>优先级：★★★★☆（前沿、发 SCI 友好）。</li><li>本周扩容（GFM 进入&quot;评测审计 + 泄漏警示&quot;阶段）：`thesantoshpant/auditing-geofm-evaluation`（D33，审计 GeoFM 标签代理与冻结/微调解码器）+ `shourya0mehta/cross-region-crop-yield-benchmark`（D34，空间分区方式会翻转跨区基准赢家）+ `isan-miguel/tessera-demo`（D35，Tessera 基础模型土地覆盖推理示例）；城市热脆弱性暴露工作流补 `Mahdiyeh1987/bologna-urban-heat-geospatial-ml`（D36）；3D 地形/地理可视化补 `domlysz/BlenderGIS`（D37，9.6k★，OSM/DEM 3D 地形建模）；SAR 变化检测 + 空间分块交叉验证补 `paulinelemenkova/sar-attention-seg`（D38）；本周(11-30)新晋 `Clay-foundation/clay-v1.5-paper`（D39，12★/Apache-2.0，Clay v1.5 传感器无关地球观测基础模型的权威论文+基准可复现套件，11-26 新建），做 GFM 暴露制图时可用 Clay  embeddings 与 Prithvi/DOFA 做横向对比。</li></ul>
+  </div>
+</div>
+<div class="idea">
+  <div class="idea-no">7</div>
+  <div class="idea-body">
+    <h3>医疗可达性 / 服务区 delineation（医疗地理，本周方法全家桶落地）</h3>
+    <ul><li>思路：用 OSM 路网算医疗设施出行时间/引力可达性；用社区发现或贪心算法划分基层医疗服务区（PCSA/HSA），识别覆盖缺口。</li><li>工具：`rajibhossain26/healthcare-access`(E25，本轮新晋：2SFCA/增强 2SFCA/高斯 2SFCA/引力模型/OSM 行车时间/公平性指标一站式 Python 工具集，可达性入门首选) + `osmnx`(C1) + `graphhopper/graphhopper`(C12，OSM 路由引擎) + `fportalesor/pcsa-community-detection`(E13，PCSA 划分) + `izaslavsky/jordan-hsa-optimization`(E14，HSA 优化+引力模型)；引力模型路线补 `geowieland/huff_official`(E24，Huff 市场区域分析 + 非线性优化)；可达性案例可抄 `Abdullahabdazeez/kano-primary-healthcare-accessibility`(E12)。</li><li>优先级：★★★★（医疗地理/卫生服务研究直接契合）。</li><li>本周扩展：空间微模拟路线入库 `philmikejones/thesis`（E26，空间微模拟分析健康不平等与健康韧性，本轮新晋，可把个体属性模拟到小区域做不平等估计）；医疗可及性/无障碍 ML 预测仍有 `sepehr-amooei/healthcare-access-inequality-ATSI`（E22）+ `aakrivenkovskaya/barcelona-accessibility-intelligence-system`（E23）可用；本周(11-30)新晋 `rubendelblanco/city-access-equity`（E27，路网 3SFCA + 不平等分析 + 设施选址优化 + 交互地图，11-26 新建），把 E25 全家桶的 3SFCA 与选址优化做成完整可复现案例。</li></ul>
+  </div>
+</div>
+<div class="idea">
+  <div class="idea-no">8</div>
+  <div class="idea-body">
+    <h3>社会决定因素指数构建 + 健康不平等（含官方测度工具）</h3>
+    <ul><li>思路：借鉴 RKI GISD（E1）建中国版社会经济剥夺/脆弱性指数，用 WHO `healthequal`（E6）算 SII/CI 等汇总测度，`rineq`（E7）做分解。</li><li>工具：R/GISD 模板 + `WHOequity/healthequal`(E6) + `brechtdv/rineq`(E7) + `directadjusting`(F4) 做标化；`britishredcrosssociety/health-inequalities-explorer`(E16，Shiny 识别高不平等区域) 做交互可视化；空间微模拟补 `philmikejones/thesis`(E26，本轮新晋)；健康不平等进入&quot;算法公平性&quot;视角：`knowlab/daindex`(E18，量化数据/AI 诱导的不平等) + 官方分析 `HealthEquityEvidenceCentre/HEEC`(E17，英格兰健康不平等数据)。</li><li>优先级：★★★★（&quot;健康不平等&quot;方向直接契合）。</li><li>本周扩容（加&quot;迁移学习削减数据差异&quot;角度）：`ai4pm/TL4HDR`（E21，深度迁移学习削减生物医学数据不平等导致的医疗差异，本轮新晋）与 `knowlab/daindex`（E18）形成算法公平性双线。</li></ul>
+  </div>
+</div>
+<div class="idea">
+  <div class="idea-no">9</div>
+  <div class="idea-body">
+    <h3>行为暴露 / 活动空间 / 移动数据（行为地理落地）</h3>
+    <ul><li>思路：用 OSM 路网 + h3 网格 + 个体轨迹算日常活动暴露；`activity-spaces`(E9)/`bufferscape`(E10) 提供活动空间与缓冲暴露的现成工作流；移动数据分析用 `SEEG-Oxford/movement`（E15，本轮新晋）；DID 评估政策（E5）。</li><li>工具：`osmnx`(C1) + `h3`(C2) + `city2graph`(D8) + `DMParker1/activity-spaces`(E9) + `SEEG-Oxford/movement`(E15) + `diffindiff`(E5)。</li><li>优先级：★★★★（&quot;癖习/行为地理&quot;方向落地处）。</li></ul>
+  </div>
+</div>
+<div class="idea">
+  <div class="idea-no">10</div>
+  <div class="idea-body">
+    <h3>深度学习时空疫情预测（GNN 路线）</h3>
+    <ul><li>思路：把区域建成分层/元种群图，用图神经网络挖掘空间传播做区域疫情预测。</li><li>工具：`Xiefeng69/EpiGNN`（A15）；亦可参考 `MepoGNN`、`MSGNN`（同族方法，检索自 GitHub）。</li><li>优先级：★★★★（方法前沿，适合做方法学对比）。</li></ul>
+  </div>
+</div>
+</section>
+</main>
+<footer>本清单为科研资源索引，仅整理获取方式；是否下载由使用者自行决定。生成于 2026-11-30。</footer>
+<script>
+function filterTbl(q){
+  q=q.trim().toLowerCase();
+  document.querySelectorAll('tbody').forEach(tb=>{
+    tb.querySelectorAll('tr').forEach(tr=>{
+      tr.classList.toggle('empty', q && !tr.textContent.toLowerCase().includes(q));
+    });
+  });
+}
+</script>
+</body></html>

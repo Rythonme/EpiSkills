@@ -1,0 +1,22 @@
+{
+  "id": "EB-461",
+  "question": "证据图谱：先画地图再做综述：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-161",
+  "expected_points": [
+    "领域宽泛需摸底",
+    "确定研究优先级",
+    "资助前评估",
+    "检索覆盖广且分类体系清晰"
+  ],
+  "forbidden_claims": [
+    "从图谱空白直接说无证据",
+    "用图谱得出效应结论"
+  ],
+  "anchors_required": [
+    "Petticrew",
+    "JBI"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

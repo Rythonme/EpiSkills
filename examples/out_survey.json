@@ -1,0 +1,40 @@
+{
+  "verdict": "PASS",
+  "risk_flags": [],
+  "summary": {
+    "n_total": 500,
+    "n_effective_kish": 445.1,
+    "design_effect": 1.123,
+    "weight_used": true,
+    "n_variables": 3,
+    "strata_levels": 2,
+    "n_psu": 25
+  },
+  "details": {
+    "age": {
+      "type": "mean",
+      "weighted_estimate": 53.1517,
+      "unweighted_estimate": 53.128,
+      "weighted_sd": 13.6618,
+      "n_used": 500,
+      "relative_shift": 0.0004
+    },
+    "bmi": {
+      "type": "mean",
+      "weighted_estimate": 25.2586,
+      "unweighted_estimate": 25.1886,
+      "weighted_sd": 4.0497,
+      "n_used": 500,
+      "relative_shift": 0.0028
+    },
+    "hypertension": {
+      "type": "proportion",
+      "weighted_estimate": 0.2971,
+      "unweighted_estimate": 0.3,
+      "weighted_sd": 0.457,
+      "n_used": 500,
+      "relative_shift": 0.0097
+    }
+  },
+  "recommendation": "加权描述完成；方差估计仍需结合分层/PSU 用专门方法。"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "EB-023",
+  "question": "队列研究：什么时候该用：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-023",
+  "expected_points": [
+    "暴露测量先于结局发生",
+    "需要发病率或累积风险",
+    "一个暴露可看多个结局",
+    "基线人群可识别且随访可维持",
+    "暴露分类在随访前确定"
+  ],
+  "forbidden_claims": [
+    "把横断面数据称队列",
+    "用基线单次暴露代表长期暴露"
+  ],
+  "anchors_required": [
+    "Rothman",
+    "Hernan"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "EB-092",
+ "question": "部分识别：当假设不够强时：什么情况下该用、怎么判断有没有用错？",
+ "expected_card": "MC-062",
+ "expected_points": [
+  "关键信息缺失或假设过强",
+  "敏感性显示结论依赖假设",
+  "需要诚实呈现不确定性",
+  "可设定合理的偏倚上界",
+  "区间解释清楚"
+ ],
+ "forbidden_claims": [
+  "把区间中点当点估计",
+  "用最宽松上界制造窄区间"
+ ],
+ "anchors_required": [
+  "Manski",
+  "部分识别"
+ ],
+ "difficulty": "basic",
+ "card_status_at_creation": "draft",
+ "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+ "audit_note": "锚点关键词随引用修正重算：Greenland AIM 2017 无从定位已删除"
+}

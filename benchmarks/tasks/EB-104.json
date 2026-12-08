@@ -1,0 +1,24 @@
+{
+  "id": "EB-104",
+  "question": "重复测量与信度：ICC 不是越高越好：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-074",
+  "expected_points": [
+    "同一指标多人测量",
+    "评估量表或仪器稳定性",
+    "决定是否需要重复测量",
+    "重复间真实值稳定",
+    "测量者独立"
+  ],
+  "forbidden_claims": [
+    "ICC>0.8 就说测量准确",
+    "用 Pearson 相关代替 ICC"
+  ],
+  "anchors_required": [
+    "Koo",
+    "Portney"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

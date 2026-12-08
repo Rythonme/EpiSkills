@@ -1,0 +1,23 @@
+{
+  "id": "EB-312",
+  "question": "MCMC 诊断：收敛不等于没问题：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-132",
+  "expected_points": [
+    "运行 MCMC 后准备报告",
+    "模型收敛慢",
+    "结果不稳定",
+    "多条链从不同初值启动"
+  ],
+  "forbidden_claims": [
+    "只看 Rhat<1.1",
+    "忽略发散"
+  ],
+  "anchors_required": [
+    "Gelman",
+    "Vehtari"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

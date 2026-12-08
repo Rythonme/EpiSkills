@@ -1,0 +1,24 @@
+{
+  "id": "EB-042",
+  "question": "双重稳健估计：两个模型至少对一个：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-042",
+  "expected_points": [
+    "担心治疗模型误设",
+    "有结局建模信息",
+    "想提高稳健性",
+    "至少一个模型正确",
+    "无未测混杂与正确时序"
+  ],
+  "forbidden_claims": [
+    "认为双重稳健等于无假设",
+    "用普通回归 SE"
+  ],
+  "anchors_required": [
+    "Robins",
+    "Chernozhukov"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

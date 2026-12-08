@@ -1,0 +1,22 @@
+{
+  "id": "EB-085",
+  "question": "信息性删失：失访不是随机丢失：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-055",
+  "expected_points": [
+    "随访中失访比例高",
+    "失访者与保留者特征不同",
+    "结局影响继续随访意愿",
+    "在测量协变量条件下删失可忽略（MAR）"
+  ],
+  "forbidden_claims": [
+    "直接完整案例分析",
+    "把失访当普通竞争事件"
+  ],
+  "anchors_required": [
+    "Hernan",
+    "Little"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

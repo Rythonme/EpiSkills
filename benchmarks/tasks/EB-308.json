@@ -1,0 +1,24 @@
+{
+  "id": "EB-308",
+  "question": "Rt 估计：实时数值高度依赖假设：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-128",
+  "expected_points": [
+    "疫情监测与政策评估",
+    "需要传播强度指标",
+    "有序列病例数据",
+    "代间隔分布可用",
+    "报告延迟可建模"
+  ],
+  "forbidden_claims": [
+    "把每日 Rt 点估计当精确真值",
+    "忽略报告延迟"
+  ],
+  "anchors_required": [
+    "Cori",
+    "EpiEstim"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

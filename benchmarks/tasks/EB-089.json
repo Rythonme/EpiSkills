@@ -1,0 +1,24 @@
+{
+  "id": "EB-089",
+  "question": "异质性治疗效应 CATE：何时可信：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-059",
+  "expected_points": [
+    "有足够样本与丰富协变量",
+    "目标是分层决策而非单个效应",
+    "用因果森林或 TMLE",
+    "无未测混杂",
+    "交叉拟合避免过拟合"
+  ],
+  "forbidden_claims": [
+    "报告排名最高的亚组效应",
+    "把预测异质性当因果异质性"
+  ],
+  "anchors_required": [
+    "Athey",
+    "Chernozhukov"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

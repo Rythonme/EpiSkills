@@ -1,0 +1,24 @@
+{
+ "id": "EB-082",
+ "question": "未测混杂敏感性：E-value 怎么用：什么情况下该用、怎么判断有没有用错？",
+ "expected_card": "MC-052",
+ "expected_points": [
+  "观察性研究有效应但担心未测混杂",
+  "审稿要求讨论残余混杂",
+  "结果用于政策推断",
+  "效应估计近似 RR 且无其他偏倚",
+  "混杂与暴露结局关联可乘性近似"
+ ],
+ "forbidden_claims": [
+  "E-value 大就宣称因果成立",
+  "对 OR 直接算 E-value"
+ ],
+ "anchors_required": [
+  "VanderWeele",
+  "E-value"
+ ],
+ "difficulty": "basic",
+ "card_status_at_creation": "draft",
+ "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+ "audit_note": "锚点关键词随引用修正重算：Greenland AIM 2017 无从定位已删除，保留已核实的 VanderWeele-Ding"
+}

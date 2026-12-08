@@ -1,0 +1,22 @@
+{
+  "id": "EB-045",
+  "question": "工具变量有效性：三条都要成立：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-045",
+  "expected_points": [
+    "存在影响暴露但不直接影响结局的外生变异",
+    "如随机化鼓励或遗传变异",
+    "未测混杂强",
+    "相关性、独立性、排他性限制成立"
+  ],
+  "forbidden_claims": [
+    "只报 IV 估计不做第一阶段",
+    "把工具当随机化"
+  ],
+  "anchors_required": [
+    "Imbens",
+    "Hernan"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

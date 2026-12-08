@@ -1,0 +1,23 @@
+{
+  "id": "EB-102",
+  "question": "误分类敏感性：灵敏度特异度怎么设：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-072",
+  "expected_points": [
+    "暴露或结局为二分类且可能错分",
+    "有验证数据或文献参数",
+    "审稿要求量化影响",
+    "错分为非差异性或有明确差异性结构"
+  ],
+  "forbidden_claims": [
+    "用单一 guessed 灵敏度",
+    "只校正暴露不校正结局"
+  ],
+  "anchors_required": [
+    "Greenland",
+    "Rothman"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

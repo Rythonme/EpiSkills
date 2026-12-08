@@ -1,0 +1,22 @@
+{
+  "id": "EB-650",
+  "question": "发表后更正与勘误：错误怎么公开：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-200",
+  "expected_points": [
+    "发现已发表论文有统计或数据错误",
+    "被指出复现失败",
+    "伦理审查",
+    "错误可复现且影响可评估"
+  ],
+  "forbidden_claims": [
+    "悄悄改数据不声明",
+    "结论已变却不撤稿"
+  ],
+  "anchors_required": [
+    "ICMJE",
+    "COPE"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

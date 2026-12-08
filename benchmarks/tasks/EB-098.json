@@ -1,0 +1,24 @@
+{
+  "id": "EB-098",
+  "question": "暴露窗口与潜伏期：时间对不上就白测：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-068",
+  "expected_points": [
+    "研究有潜伏期的疾病",
+    "暴露可跨时间变化",
+    "评估既往用药或环境暴露",
+    "潜伏期有外部证据",
+    "暴露测量覆盖关键窗口"
+  ],
+  "forbidden_claims": [
+    "用最近一次暴露代表长期暴露",
+    "事后挑显著性滞后期"
+  ],
+  "anchors_required": [
+    "Checkoway",
+    "Greenland"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

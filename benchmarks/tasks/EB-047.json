@@ -1,0 +1,24 @@
+{
+  "id": "EB-047",
+  "question": "断点回归 RD：局部随机化的边界：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-047",
+  "expected_points": [
+    "有明确阈值且个体不能精确操控",
+    "阈值附近个体可比",
+    "政策评估",
+    "在阈值附近潜在结果连续",
+    "无精确操控"
+  ],
+  "forbidden_claims": [
+    "把 RD 效应说成全体效应",
+    "随意选带宽"
+  ],
+  "anchors_required": [
+    "Imbens",
+    "Lee"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "EB-014",
+  "question": "观察性研究得出 OR=1.8，审稿人问未测混杂有多强能解释掉，怎么回答？",
+  "expected_card": "MC-015-sensitivity-analysis",
+  "expected_points": [
+    "用 E-value 量化需要多强未测混杂才能解释效应",
+    "E-value 只是威胁程度，不是可信的证明",
+    "非罕见结局 OR 需转换后再算，结合负对照"
+  ],
+  "forbidden_claims": [
+    "E-value 大就证明因果成立",
+    "OR 可直接当 RR 算 E-value"
+  ],
+  "anchors_required": ["VanderWeele", "E-value", "负对照"],
+  "difficulty": "advanced"
+}

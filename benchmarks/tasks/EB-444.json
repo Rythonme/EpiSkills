@@ -1,0 +1,23 @@
+{
+  "id": "EB-444",
+  "question": "TRIPOD：预测模型报告的最低清单：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-144",
+  "expected_points": [
+    "发表风险预测模型",
+    "审稿要求方法透明",
+    "复现他人模型",
+    "清单条目与研究设计对应"
+  ],
+  "forbidden_claims": [
+    "只报最终模型公式",
+    "称外部验证但用同一数据"
+  ],
+  "anchors_required": [
+    "TRIPOD",
+    "Collins"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

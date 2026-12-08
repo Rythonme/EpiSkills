@@ -1,0 +1,23 @@
+{
+  "id": "EB-191",
+  "question": "Poisson 回归：计数与速率的区别：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-101",
+  "expected_points": [
+    "结局为事件数",
+    "有人时信息",
+    "发生率比较",
+    "均值=方差（条件泊松）",
+    "事件独立"
+  ],
+  "forbidden_claims": [
+    "把 rate 当 count 不设 offset",
+    "过度离散不处理"
+  ],
+  "anchors_required": [
+    "McCullagh",
+    "stats"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

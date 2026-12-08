@@ -1,0 +1,23 @@
+{
+  "id": "EB-099",
+  "question": "病例定义：敏感性还是特异性优先：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-069",
+  "expected_points": [
+    "爆发调查早期需要发现病例",
+    "登记数据需统一纳排",
+    "比较不同研究时",
+    "诊断标准有外部依据",
+    "误分类方向可估计"
+  ],
+  "forbidden_claims": [
+    "用出院诊断当金标准不核查",
+    "只报最宽松定义"
+  ],
+  "anchors_required": [
+    "CDC.",
+    "Rothman"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

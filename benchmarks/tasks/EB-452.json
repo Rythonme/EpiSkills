@@ -1,0 +1,24 @@
+{
+  "id": "EB-452",
+  "question": "GRADE：从效应估计到证据等级：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-152",
+  "expected_points": [
+    "写指南或证据总结",
+    "为推荐强度提供依据",
+    "审稿要求",
+    "有完整证据 profile",
+    "结局重要性已分级"
+  ],
+  "forbidden_claims": [
+    "RCT 就一定高等级",
+    "只看 p 值定等级"
+  ],
+  "anchors_required": [
+    "Guyatt",
+    "Schünemann"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

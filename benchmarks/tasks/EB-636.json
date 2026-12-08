@@ -1,0 +1,23 @@
+{
+  "id": "EB-636",
+  "question": "CHEERS：经济学评价报告：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-186",
+  "expected_points": [
+    "成本效果分析",
+    "卫生技术评估",
+    "投稿经济学期刊",
+    "成本与效果数据可获取"
+  ],
+  "forbidden_claims": [
+    "只报 ICER 不报视角",
+    "忽略不确定性"
+  ],
+  "anchors_required": [
+    "Husereau",
+    "CHEERS"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

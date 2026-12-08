@@ -1,0 +1,16 @@
+{
+  "id": "EB-015",
+  "question": "五种药没有头对头试验，想用网状 Meta 排序，SUCRA 最高的就是最优吗？",
+  "expected_card": "MC-016-network-meta-assumptions",
+  "expected_points": [
+    "间接比较依赖传递性与一致性假设",
+    "需做节点分裂检验一致性并讨论传递性",
+    "排序含不确定性，结合 CI 与证据质量"
+  ],
+  "forbidden_claims": [
+    "SUCRA 第一就是最优",
+    "不检验一致性可直接合并"
+  ],
+  "anchors_required": ["Lu", "netmeta", "gemtc"],
+  "difficulty": "advanced"
+}

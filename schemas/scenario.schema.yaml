@@ -1,0 +1,45 @@
+# 场景包 Schema v0.1
+# 场景包 = 有序决策卡 ID 列表，把「研究任务」翻译成「判断路径」
+# 由 scripts/skillguard.py 校验
+
+schema_version: "0.1"
+description: "只引用卡片 ID，不复制卡片内容；卡片顺序即判断顺序"
+
+required_fields:
+  - id
+  - name
+  - version
+  - status
+  - trigger_keywords
+  - cards
+
+optional_fields:
+  - trigger_description
+  - decision_points
+  - branches
+  - output_sections
+  - notes
+
+field_rules:
+  id: "scenario- 前缀 + 小写连字符，如 scenario-survival-cohort"
+  version: "SemVer x.y.z"
+  status: "draft | review | published | deprecated"
+  trigger_keywords: "3-8 个中文/英文关键词，用于意图匹配"
+  cards: "2-7 个 MC-XXX 卡片 ID，必须存在于 knowledge-base/methodcards/"
+  decision_points: "可选；每行格式 '卡片ID | 判断问题'，须引用 cards 中的卡"
+  branches: "可选；每行格式 '触发条件 → 追加卡片ID'，须引用存在的卡"
+  output_sections: "可选；输出模板的章节名列表"
+
+constraints:
+  max_cards: 7
+  min_cards: 2
+  no_duplicate_cards: true
+  all_cards_must_exist: true
+  decision_points_must_reference_cards: true
+  branch_cards_must_exist: true
+
+design_principles:
+  - "先排除条件，后诊断方法"
+  - "超过 7 张卡就拆分子场景"
+  - "一个卡可出现在多个场景，但同一场景内不重复"
+  - "场景更新不需要改卡片，卡片更新自动对所有场景生效"

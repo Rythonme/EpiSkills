@@ -1,0 +1,16 @@
+{
+  "id": "EB-012",
+  "question": "治疗随时间变化还受上次治疗影响，只调基线协变量的 Cox 能估计因果效应吗？",
+  "expected_card": "MC-013-gmethods-doubly-robust",
+  "expected_points": [
+    "时变治疗只调基线协变量遗留时间依赖混杂",
+    "应用 g-methods 如 IPW/MSM 或 g-computation",
+    "TMLE/AIPW 双重稳健，两模型之一正确即无偏"
+  ],
+  "forbidden_claims": [
+    "调基线协变量即可去混杂",
+    "双重稳健等于无需假设"
+  ],
+  "anchors_required": ["Hernán", "TMLE", "TrialEmulation"],
+  "difficulty": "advanced"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "EB-315",
+  "question": "效应量与置信区间：比 p 值更重要：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-135",
+  "expected_points": [
+    "写结果部分",
+    "审稿只给 p 值",
+    "解释阴性结果",
+    "效应尺度有领域意义",
+    "CI 方法正确"
+  ],
+  "forbidden_claims": [
+    "只报 p<0.05",
+    "CI 不含 0 就说效应很大"
+  ],
+  "anchors_required": [
+    "American",
+    "STROBE"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

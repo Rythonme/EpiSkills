@@ -1,0 +1,22 @@
+{
+  "id": "EB-644",
+  "question": "随机种子与确定性：结果能不能重跑出来：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-194",
+  "expected_points": [
+    "MCMC/ bootstrap/ 多重插补",
+    "模拟研究",
+    "投稿复现",
+    "随机数来源可控制"
+  ],
+  "forbidden_claims": [
+    "不设 seed 还声称可复现",
+    "只报 seed 不报包版本"
+  ],
+  "anchors_required": [
+    "Gelman",
+    "repropack"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

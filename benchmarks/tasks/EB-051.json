@@ -1,0 +1,23 @@
+{
+  "id": "EB-051",
+  "question": "对撞变量：为什么调整会制造关联：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-051",
+  "expected_points": [
+    "选择病例基于两个原因",
+    "按住院/转诊分层",
+    "审稿质疑选择偏倚",
+    "能识别变量的父节点结构"
+  ],
+  "forbidden_claims": [
+    "把对撞变量当混杂调整",
+    "把医院样本结论外推"
+  ],
+  "anchors_required": [
+    "Hernan",
+    "Greenland"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

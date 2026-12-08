@@ -1,0 +1,24 @@
+{
+  "id": "EB-088",
+  "question": "亚组分析：预设还是数据挖掘：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-058",
+  "expected_points": [
+    "方案预先定义亚组与假设方向",
+    "有足够事件数检验交互",
+    "效应差异有生物学依据",
+    "亚组变量基线测量",
+    "多重性已处理"
+  ],
+  "forbidden_claims": [
+    "亚组内显著就说组间不同",
+    "挑基线不平衡的亚组"
+  ],
+  "anchors_required": [
+    "Sun",
+    "Wang"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

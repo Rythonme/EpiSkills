@@ -1,0 +1,23 @@
+{
+  "id": "EB-320",
+  "question": "聚类随机试验：分析单位不是个体：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-140",
+  "expected_points": [
+    "按学校/社区/诊所随机",
+    "个体结局但干预在群体层面",
+    "样本量设计",
+    "聚类间独立",
+    "ICC 可估计或可假设"
+  ],
+  "forbidden_claims": [
+    "按个体数当独立样本分析",
+    "忽略 ICC"
+  ],
+  "anchors_required": [
+    "Hayes",
+    "CONSORT"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

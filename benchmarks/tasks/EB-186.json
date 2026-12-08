@@ -1,0 +1,22 @@
+{
+  "id": "EB-186",
+  "question": "日期与时间标准化：分析前必做：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-096",
+  "expected_points": [
+    "合并多源数据",
+    "计算随访时间",
+    "跨地区或跨时区数据",
+    "时间语义在源数据中一致"
+  ],
+  "forbidden_claims": [
+    "用字符串排序当时间比较",
+    "忽略 timezone"
+  ],
+  "anchors_required": [
+    "RECORD",
+    "ISO"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

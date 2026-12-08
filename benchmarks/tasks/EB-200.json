@@ -1,0 +1,23 @@
+{
+  "id": "EB-200",
+  "question": "非线性关系：RCS 与分段怎么选：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-110",
+  "expected_points": [
+    "暴露-结局关系可能非线性",
+    "剂量反应评估",
+    "残差有弯曲",
+    "knots 数量与位置预设",
+    "尾部线性约束合理"
+  ],
+  "forbidden_claims": [
+    "按曲线形状事后定阈值",
+    "只报 P-nonlinear"
+  ],
+  "anchors_required": [
+    "Harrell",
+    "rms"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

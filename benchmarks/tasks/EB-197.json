@@ -1,0 +1,23 @@
+{
+  "id": "EB-197",
+  "question": "多状态模型：复发与进展要分开建模：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-107",
+  "expected_points": [
+    "有多个有序或竞争状态",
+    "关注状态转移强度",
+    "复发事件",
+    "Markov 假设或可半参数估计",
+    "状态观测准确"
+  ],
+  "forbidden_claims": [
+    "把复发当独立个体分析",
+    "忽略死亡竞争"
+  ],
+  "anchors_required": [
+    "Andersen",
+    "mstate"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

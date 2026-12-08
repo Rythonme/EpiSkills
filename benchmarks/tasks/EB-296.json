@@ -1,0 +1,24 @@
+{
+  "id": "EB-296",
+  "question": "AUC / C-index：区分度的正确读法：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-116",
+  "expected_points": [
+    "评估风险评分排序能力",
+    "比较模型",
+    "生存结局用 C-index",
+    "结局定义一致",
+    "验证样本独立"
+  ],
+  "forbidden_claims": [
+    "AUC 0.7 就说 70% 预测正确",
+    "训练 AUC 当性能"
+  ],
+  "anchors_required": [
+    "Hanley",
+    "Harrell"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "EB-623",
+  "question": "快速综述：速度换来了什么风险：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-173",
+  "expected_points": [
+    "政策决策有时限",
+    "需要快速证据概览",
+    "资源有限",
+    "简化步骤不影响核心结论（需验证）"
+  ],
+  "forbidden_claims": [
+    "快速综述称系统评价",
+    "省略步骤却不写"
+  ],
+  "anchors_required": [
+    "Hammond",
+    "PRISMA"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

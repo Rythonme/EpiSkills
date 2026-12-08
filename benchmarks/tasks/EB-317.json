@@ -1,0 +1,24 @@
+{
+  "id": "EB-317",
+  "question": "多重比较校正：FDR 还是 FWER：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-137",
+  "expected_points": [
+    "多个结局/亚组/暴露同时检验",
+    "高通量数据",
+    "验证性研究",
+    "检验间独立性或正依赖",
+    "检验数可定义"
+  ],
+  "forbidden_claims": [
+    "只在显著的结果上说已校正",
+    "大量检验却不校正"
+  ],
+  "anchors_required": [
+    "Benjamini",
+    "Holm"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

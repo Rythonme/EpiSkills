@@ -1,0 +1,23 @@
+{
+  "id": "EB-109",
+  "question": "重复记录与去重：计数一旦错全盘错：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-079",
+  "expected_points": [
+    "行政或 EHR 数据按记录计数",
+    "多源合并后",
+    "监测系统中同一事件多次报告",
+    "有可识别重复键",
+    "去重规则可复核"
+  ],
+  "forbidden_claims": [
+    "按姓名机械去重",
+    "删除重复不留日志"
+  ],
+  "anchors_required": [
+    "Rothman",
+    "RECORD"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

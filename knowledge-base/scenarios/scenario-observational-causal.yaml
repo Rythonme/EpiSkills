@@ -1,0 +1,86 @@
+id: scenario-observational-causal
+name: 观察性数据的因果效应估计
+trigger_description: 用观察性数据回答"某干预/政策若实施会怎样"的因果问题
+trigger_keywords: [因果效应, 政策评估, 真实世界数据, 治疗策略, 目标试验, 时变治疗]
+version: 0.1.0
+status: draft
+cards:
+  - MC-001-target-trial-vs-conventional
+  - MC-002-time-zero-grace-period
+  - MC-003-immortal-time-bias
+  - MC-004-dag-identification
+  - MC-013-gmethods-doubly-robust
+  - MC-015-sensitivity-analysis
+  - MC-006-missing-data-method
+  - MC-014-instrumental-variables
+  - MC-017-heterogeneity-subgroup
+  - MC-021-mediation-analysis
+  - MC-022
+  - MC-023
+  - MC-024
+  - MC-027
+  - MC-028
+  - MC-029
+  - MC-030
+  - MC-031
+  - MC-032
+  - MC-033
+  - MC-034
+  - MC-035
+  - MC-036
+  - MC-037
+  - MC-038
+  - MC-039
+  - MC-040
+  - MC-041
+  - MC-042
+  - MC-043
+  - MC-044
+  - MC-045
+  - MC-046
+  - MC-047
+  - MC-048
+  - MC-049
+  - MC-050
+  - MC-051
+  - MC-052
+  - MC-053
+  - MC-054
+  - MC-055
+  - MC-056
+  - MC-057
+  - MC-058
+  - MC-059
+  - MC-060
+  - MC-061
+  - MC-062
+  - MC-063
+  - MC-064
+  - MC-068
+  - MC-070
+  - MC-071
+  - MC-072
+  - MC-087
+  - MC-088
+  - MC-095
+  - MC-130
+  - MC-147
+  - MC-148
+  - MC-170
+  - MC-182
+  - MC-201
+decision_points:
+  - "MC-001-target-trial-vs-conventional → 问题是否干预性？纯描述/预测不走此场景"
+  - "MC-002-time-zero-grace-period → 能否为所有人定义共同 time zero？"
+  - "MC-003-immortal-time-bias → 治疗资格是否要求活到某时点？"
+  - "MC-004-dag-identification → 调整集由因果结构而非 p 值决定"
+  - "MC-013-gmethods-doubly-robust → 治疗是否随时间变化？是则用 g-methods"
+  - "MC-015-sensitivity-analysis → 结论对未测混杂有多稳健？"
+branches:
+  - "需要解释机制 → MC-021-mediation-analysis"
+  - "有符合条件的相关性工具且未测混杂严重 → MC-014-instrumental-variables（须验证排除限制）"
+output_sections: [场景识别, 六要素协议, 时间性排查, 调整集确认, 效应估计, 敏感性, 人工确认]
+notes: "这是 EpiSkills 的主路径；所有数字须由 R 脚本产出。"
+
+# 场景包只存卡片 ID 列表与判断顺序，不复制卡片内容。
+# 卡片更新后本场景自动生效；新增卡片只需在此追加 ID。

@@ -1,0 +1,23 @@
+{
+  "id": "EB-305",
+  "question": "空间滞后与误差模型：两种空间依赖：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-125",
+  "expected_points": [
+    "回归残差存在空间自相关",
+    "研究区域层面结局",
+    "区分扩散与混杂",
+    "权重矩阵合理",
+    "模型可识别"
+  ],
+  "forbidden_claims": [
+    "看 Moran 显著就一律空间滞后",
+    "忽略空间依赖直接 OLS"
+  ],
+  "anchors_required": [
+    "Anselin",
+    "spdep"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

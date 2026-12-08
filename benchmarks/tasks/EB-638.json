@@ -1,0 +1,22 @@
+{
+  "id": "EB-638",
+  "question": "统计方法部分：写到可复现的程度：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-188",
+  "expected_points": [
+    "写论文方法",
+    "审稿要求细节",
+    "复现他人研究",
+    "分析过程有记录"
+  ],
+  "forbidden_claims": [
+    "只写用 SPSS 分析",
+    "不写如何处理缺失"
+  ],
+  "anchors_required": [
+    "STROBE",
+    "repropack"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

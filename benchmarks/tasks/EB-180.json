@@ -1,0 +1,23 @@
+{
+  "id": "EB-180",
+  "question": "设计效应与有效样本量：n 大不等于精度高：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-090",
+  "expected_points": [
+    "整群或分层抽样",
+    "样本量看似很大",
+    "设计功效评估",
+    "设计变量完整",
+    "可估计组内相关"
+  ],
+  "forbidden_claims": [
+    "用名义 n 算 CI",
+    "忽略整群效应"
+  ],
+  "anchors_required": [
+    "Lohr",
+    "survey"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "EB-103",
+  "question": "验证子集：没有金标准也能估计误差：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-073",
+  "expected_points": [
+    "主研究测量便宜但不精确",
+    "有昂贵金标准方法",
+    "需要量化错分",
+    "验证样本代表主样本",
+    "金标准足够准确"
+  ],
+  "forbidden_claims": [
+    "只挑可疑样本验证",
+    "忽略验证样本权重"
+  ],
+  "anchors_required": [
+    "Carroll",
+    "Greenland"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

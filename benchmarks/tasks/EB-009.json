@@ -1,0 +1,16 @@
+{
+  "id": "EB-009",
+  "question": "暴露与结局线性检验 p>0.05，能说没有剂量反应关系吗？想看是否有阈值。",
+  "expected_card": "MC-010-dose-response-spline",
+  "expected_points": [
+    "线性不显著不能排除非线性，需直接拟合样条",
+    "探索形状用限制三次样条并检验非线性",
+    "折点应由先验或交叉验证定，不可反复试探"
+  ],
+  "forbidden_claims": [
+    "线性检验不显著即无关系",
+    "曲线最低点就是安全剂量"
+  ],
+  "anchors_required": ["Greenland", "Desquilbet", "rms"],
+  "difficulty": "intermediate"
+}

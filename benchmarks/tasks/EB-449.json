@@ -1,0 +1,24 @@
+{
+  "id": "EB-449",
+  "question": "亚组与元回归：生态偏倚风险：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-149",
+  "expected_points": [
+    "异质性明显且怀疑来源",
+    "研究数足够（≥10）",
+    "预设亚组变量",
+    "亚组预设",
+    "效应量可比"
+  ],
+  "forbidden_claims": [
+    "亚组内显著就说亚组间不同",
+    "把研究均剂量当个体剂量"
+  ],
+  "anchors_required": [
+    "Higgins",
+    "Greenland"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

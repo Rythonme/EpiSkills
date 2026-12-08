@@ -1,0 +1,23 @@
+{
+  "id": "EB-455",
+  "question": "贝叶斯网络 Meta：先验与收敛：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-155",
+  "expected_points": [
+    "网络结构复杂",
+    "需要排序概率",
+    "有异构研究设计",
+    "模型收敛",
+    "先验影响可评估"
+  ],
+  "forbidden_claims": [
+    "只看排名不看诊断",
+    "用很强先验固定异质性"
+  ],
+  "anchors_required": [
+    "Dias",
+    "gemtc"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

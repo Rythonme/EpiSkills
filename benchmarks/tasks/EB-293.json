@@ -1,0 +1,22 @@
+{
+  "id": "EB-293",
+  "question": "残差诊断：线性模型最容易被跳过的步骤：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-113",
+  "expected_points": [
+    "拟合回归后准备解释结果",
+    "审稿质疑模型设定",
+    "预测表现异常",
+    "残差可计算且模型已收敛"
+  ],
+  "forbidden_claims": [
+    "只看 R² 和 p 值",
+    "删残差大的点让图好看"
+  ],
+  "anchors_required": [
+    "Faraway",
+    "stats"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

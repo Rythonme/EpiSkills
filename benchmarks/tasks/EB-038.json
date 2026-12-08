@@ -1,0 +1,23 @@
+{
+  "id": "EB-038",
+  "question": "边际结构模型 MSM：适用与建模：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-038",
+  "expected_points": [
+    "存在治疗-混杂反馈",
+    "需要估计治疗策略的总体效应",
+    "有重复测量的混杂",
+    "序贯可忽略性成立",
+    "权重模型正确"
+  ],
+  "forbidden_claims": [
+    "把权重当协变量放进普通模型",
+    "不报告权重诊断"
+  ],
+  "anchors_required": [
+    "Hernan",
+    "ipw"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

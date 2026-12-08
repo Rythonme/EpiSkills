@@ -1,0 +1,16 @@
+{
+  "id": "EB-018",
+  "question": "病例对照研究投稿被要求按 STROBE 核对，勾选清单就算合规了吗？",
+  "expected_card": "MC-019-reporting-guideline",
+  "expected_points": [
+    "报告指南是透明度底线，不保证研究质量",
+    "需逐项写实质内容而非形式勾选",
+    "方法描述要与实际分析和 manifest 一致"
+  ],
+  "forbidden_claims": [
+    "勾选清单即合规",
+    "指南等于研究质量"
+  ],
+  "anchors_required": ["STROBE", "RECORD", "EQUATOR"],
+  "difficulty": "basic"
+}

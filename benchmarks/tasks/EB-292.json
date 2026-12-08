@@ -1,0 +1,23 @@
+{
+  "id": "EB-292",
+  "question": "多重共线性：什么时候才需要处理：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-112",
+  "expected_points": [
+    "系数符号反常或 SE 异常大",
+    "解释单个变量效应",
+    "变量高度相关",
+    "相关结构可被识别",
+    "有领域知识判断哪些变量保留"
+  ],
+  "forbidden_claims": [
+    "VIF 高就机械删变量",
+    "只看相关系数"
+  ],
+  "anchors_required": [
+    "Harrell",
+    "rms"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

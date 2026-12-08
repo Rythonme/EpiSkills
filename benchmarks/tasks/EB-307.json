@@ -1,0 +1,24 @@
+{
+  "id": "EB-307",
+  "question": "时空扫描统计：警报不等于因果：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-127",
+  "expected_points": [
+    "监测数据寻找异常聚集",
+    "爆发早期预警",
+    "评估干预后变化",
+    "时空窗口预设",
+    "人口基线准确"
+  ],
+  "forbidden_claims": [
+    "只报最高 LLR 不校正 p",
+    "把聚集当病因"
+  ],
+  "anchors_required": [
+    "Kulldorff",
+    "surveillance"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

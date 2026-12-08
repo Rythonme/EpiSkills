@@ -1,0 +1,24 @@
+{
+  "id": "EB-456",
+  "question": "剂量反应 Meta：两步法与线性假设：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-156",
+  "expected_points": [
+    "多项研究有不同剂量水平",
+    "评估暴露-结局形状",
+    "制定参考限值",
+    "剂量尺度一致",
+    "研究内斜率可估计"
+  ],
+  "forbidden_claims": [
+    "用各研究组均值做普通 Meta 回归",
+    "无依据外推到零剂量"
+  ],
+  "anchors_required": [
+    "Greenland",
+    "Orsini"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

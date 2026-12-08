@@ -1,0 +1,24 @@
+{
+  "id": "EB-460",
+  "question": "叙述性综合：什么时候不能做 Meta：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-160",
+  "expected_points": [
+    "研究设计或干预差异大",
+    "数据无法提取",
+    "结局定义不同",
+    "综合方法预先说明",
+    "不选择性地叙述"
+  ],
+  "forbidden_claims": [
+    "强行合并异质研究",
+    "叙述性综合却只挑支持性研究"
+  ],
+  "anchors_required": [
+    "Higgins",
+    "PRISMA"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

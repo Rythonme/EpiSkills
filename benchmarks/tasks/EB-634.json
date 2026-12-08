@@ -1,0 +1,23 @@
+{
+  "id": "EB-634",
+  "question": "PRISMA：系统评价报告清单：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-184",
+  "expected_points": [
+    "发表系统评价",
+    "投稿前检查",
+    "更新综述",
+    "检索与筛选有完整记录"
+  ],
+  "forbidden_claims": [
+    "用旧版清单投稿",
+    "流程图数字前后不一致"
+  ],
+  "anchors_required": [
+    "Page",
+    "PRISMA"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

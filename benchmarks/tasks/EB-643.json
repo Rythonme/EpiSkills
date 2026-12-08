@@ -1,0 +1,22 @@
+{
+  "id": "EB-643",
+  "question": "代码版本控制：分析也要可追溯：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-193",
+  "expected_points": [
+    "多人协作分析",
+    "投稿需复现",
+    "长期项目",
+    "有版本控制工具可用"
+  ],
+  "forbidden_claims": [
+    "只发最终脚本无历史",
+    "手动改数字不改脚本"
+  ],
+  "anchors_required": [
+    "Wilson",
+    "repropack"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "EB-093",
+  "question": "移植性：试验结论能外推吗：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-063",
+  "expected_points": [
+    "RCT 人群窄而目标人群广",
+    "用试验数据做政策决策",
+    "有目标人群协变量分布",
+    "效应修饰变量在两人群均测量",
+    "条件可移植性成立"
+  ],
+  "forbidden_claims": [
+    "把 RCT 平均效应直接用于全体人群",
+    "用所有基线变量加权"
+  ],
+  "anchors_required": [
+    "Tipton",
+    "Dahabreh"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}

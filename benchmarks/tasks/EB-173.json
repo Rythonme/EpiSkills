@@ -1,0 +1,24 @@
+{
+ "id": "EB-173",
+ "question": "多重插补 m 的选择：不是越多越好：什么情况下该用、怎么判断有没有用错？",
+ "expected_card": "MC-083",
+ "expected_points": [
+  "缺失比例 5%-50%",
+  "使用多重插补",
+  "需要合并结果",
+  "MAR 成立",
+  "插补模型包含结局与预测变量"
+ ],
+ "forbidden_claims": [
+  "m=5 处理 50% 缺失",
+  "插补后取均值当完整数据"
+ ],
+ "anchors_required": [
+  "Rubin",
+  "Sterne"
+ ],
+ "difficulty": "basic",
+ "card_status_at_creation": "draft",
+ "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+ "audit_note": "锚点关键词随引用修正重算：White d3958→Sterne b2393（round3确证修正）"
+}

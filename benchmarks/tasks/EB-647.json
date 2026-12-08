@@ -1,0 +1,22 @@
+{
+  "id": "EB-647",
+  "question": "数据脱敏与共享：合规前提下可复现：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-197",
+  "expected_points": [
+    "涉及个人信息的数据",
+    "期刊要求数据可用",
+    "伦理限制",
+    "伦理与法律要求已明确"
+  ],
+  "forbidden_claims": [
+    "删掉姓名就说脱敏",
+    "承诺共享却不给途径"
+  ],
+  "anchors_required": [
+    "ICMJE",
+    "GDPR"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

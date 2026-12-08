@@ -1,0 +1,23 @@
+{
+  "id": "EB-033",
+  "question": "宽限期 grace period：如何处理治疗启动延迟：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-033",
+  "expected_points": [
+    "治疗启动需时间准备",
+    "短期延迟不影响药效",
+    "想保留更多遵循者",
+    "宽限期内暴露状态不改变结局风险结构",
+    "延迟长度可预先临床定义"
+  ],
+  "forbidden_claims": [
+    "根据结果挑宽限期长度",
+    "把宽限期内停药者当始终遵循"
+  ],
+  "anchors_required": [
+    "Hernan",
+    "TrialEmulation"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）"
+}

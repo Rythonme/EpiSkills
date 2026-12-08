@@ -1,0 +1,23 @@
+{
+  "id": "EB-457",
+  "question": "诊断准确性 Meta：二维异质性：什么情况下该用、怎么判断有没有用错？",
+  "expected_card": "MC-157",
+  "expected_points": [
+    "评价诊断试验",
+    "比较不同检测手段",
+    "指南证据",
+    "阈值效应是异质性主要来源"
+  ],
+  "forbidden_claims": [
+    "分别合并敏感度和特异度",
+    "只报 AUC"
+  ],
+  "anchors_required": [
+    "Rutter",
+    "metafor"
+  ],
+  "difficulty": "basic",
+  "card_status_at_creation": "draft",
+  "note": "自动生成金标准任务，语义质量需人工复核（needs_human）",
+  "audit_note": "锚点关键词已按合并后文献重算（2026-12-07）"
+}
